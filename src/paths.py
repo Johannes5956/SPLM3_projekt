@@ -36,6 +36,9 @@ BEVOKSNING_ARTER = INTERIM / "bevoksning_arter.csv"   # trin 1: én række pr. a
 BEVOKSNINGER_V = INTERIM / "bevoksninger_vedmasse.gpkg"  # trin 2: trin 1 + vedmasse for alle
 PUNKTSKYER = INTERIM / "punktskyer"                       # trin 3: én .npz pr. bevoksning
 PUNKTSKY_INDEX = PUNKTSKYER / "index.csv"                 # trin 3: oversigt over .npz-filerne
+SPLITS = CONFIGS / "splits.yaml"                          # trin 4: train/val/test pr. område
+SPLIT_TABEL = INTERIM / "splits.csv"                      # trin 4: split pr. bevoksning
+SPLIT_OMRAADER = INTERIM / "split_omraader.gpkg"          # trin 4: områderne på kort (til QGIS)
 
 # ---- output ----
 RESULTS = OUTPUTS / "results"
