@@ -1,3 +1,79 @@
-train: [skov_nomi]
-val: [ryde_plantage]
-test: [stenrevlen]
+# Fordeling af områder på train/val/test. Lavet af s04_splits.py.
+# Et område er altid helt i ét split. Flyt en linje for at flytte et område.
+# Sæt laast: true, når du er tilfreds. Så ændrer s04 aldrig filen igen.
+# Kommentaren viser kommune, antal bevoksninger (med vedmasse) og andel nåletræ.
+
+laast: true
+
+train:
+  - aarhus_afd27                     # aarhus     505 ( 505)  nål  12%
+  - aarhus_afd119                    # aarhus     277 ( 276)  nål   9%
+  - aarhus_afd247                    # aarhus      74 (  74)  nål   8%
+  - aarhus_afd550                    # aarhus      38 (  38)  nål   5%
+  - aarhus_afd485                    # aarhus      11 (  11)  nål  18%
+  - aarhus_afd440                    # aarhus       7 (   7)  nål  14%
+  - aarhus_afd561                    # aarhus       7 (   7)  nål   0%
+  - aarhus_afd260                    # aarhus       6 (   6)  nål  17%
+  - aarhus_afd420                    # aarhus       6 (   6)  nål   0%
+  - aarhus_afd263                    # aarhus       4 (   4)  nål  25%
+  - aarhus_afd481                    # aarhus       4 (   4)  nål   0%
+  - aarhus_afd431                    # aarhus       3 (   3)  nål  33%
+  - aarhus_afd264                    # aarhus       2 (   2)  nål   0%
+  - aarhus_afd480                    # aarhus       2 (   2)  nål  50%
+  - aarhus_afd507                    # aarhus       2 (   2)  nål 100%
+  - aarhus_afd280                    # aarhus       1 (   1)  nål   0%
+  - aarhus_afd577                    # aarhus       1 (   1)  nål   0%
+  - Ulfborg-Vemb plantage            # holstebro   84 (  65)  nål  90%
+  - Vestre plantage                  # holstebro   62 (  61)  nål  65%
+  - Tvis_kloster_moelle              # holstebro   36 (  32)  nål  42%
+  - Oestre_plantage                  # holstebro   33 (  31)  nål  51%
+  - Tvis Nordre plantage             # holstebro   33 (  30)  nål  77%
+  - Ryde plantage                    # holstebro   22 (  22)  nål  68%
+  - Trandum_plantage                 # holstebro   25 (  20)  nål  76%
+  - Ejsing plantage                  # holstebro   19 (  18)  nål  70%
+  - Østerlund plantage               # holstebro   19 (  18)  nål  86%
+  - Nørhede plantage                 # holstebro   16 (  15)  nål  56%
+  - Høstruphus plantage              # holstebro    7 (   7)  nål  60%
+  - Burlund plantage                 # holstebro    7 (   6)  nål  74%
+  - Sahl kommuneplantage             # holstebro   37 (   6)  nål  59%
+  - Skov v. Bur skole                # holstebro    4 (   4)  nål  46%
+  - Vilhelmsborgskoven               # holstebro    6 (   4)  nål  95%
+  - Krunderupskoven                  # holstebro    7 (   3)  nål  34%
+  - Den nordlige skovafrunding       # holstebro    4 (   0)  nål   0%
+  - Poppelforsøg Skave               # holstebro    3 (   0)  nål   0%
+
+val:
+  - aarhus_afd1                      # aarhus      72 (  72)  nål   4%
+  - aarhus_afd430                    # aarhus      38 (  38)  nål  26%
+  - aarhus_afd540                    # aarhus      34 (  34)  nål  18%
+  - aarhus_afd630                    # aarhus      24 (  21)  nål   8%
+  - aarhus_afd475                    # aarhus      11 (  11)  nål   0%
+  - aarhus_afd535                    # aarhus       9 (   9)  nål  11%
+  - aarhus_afd520                    # aarhus       6 (   6)  nål  17%
+  - aarhus_afd530                    # aarhus       3 (   3)  nål   0%
+  - aarhus_afd410                    # aarhus       2 (   2)  nål   0%
+  - aarhus_afd445                    # aarhus       2 (   2)  nål   0%
+  - aarhus_afd510                    # aarhus       2 (   2)  nål   0%
+  - aarhus_afd661                    # aarhus       3 (   2)  nål   0%
+  - aarhus_afd523                    # aarhus       1 (   1)  nål   0%
+  - aarhus_afd539                    # aarhus       1 (   1)  nål   0%
+  - aarhus_afd652                    # aarhus       3 (   1)  nål   0%
+  - Raasted_plantage                 # holstebro   53 (  50)  nål  90%
+  - Spillemands plantage             # holstebro   12 (  12)  nål  57%
+  - Alstup klimaskov                 # holstebro    4 (   0)  nål  25%
+  - Skov v. NOMI                     # holstebro    8 (   0)  nål   0%
+  - Stenrevlen                       # holstebro    4 (   0)  nål  14%
+
+test:
+  - aarhus_afd230                    # aarhus      89 (  89)  nål   3%
+  - aarhus_afd450                    # aarhus      88 (  88)  nål  20%
+  - aarhus_afd205                    # aarhus      21 (  21)  nål  10%
+  - aarhus_afd470                    # aarhus       5 (   5)  nål   0%
+  - aarhus_afd196                    # aarhus       3 (   3)  nål   0%
+  - aarhus_afd281                    # aarhus       1 (   1)  nål   0%
+  - Bur_kommuneplantage              # holstebro   36 (  31)  nål  84%
+  - Nibsbjerg plantage               # holstebro   17 (  16)  nål  47%
+  - Sevel kommuneplantage            # holstebro   15 (  12)  nål  87%
+  - P. Jensens plantage              # holstebro   10 (   9)  nål  47%
+  - Staby sparekasse                 # holstebro    5 (   5)  nål  16%
+  - Syrach Larsens plantage          # holstebro    5 (   3)  nål  44%

@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 CONFIGS = ROOT / "01configs"
 OMRAADER = CONFIGS / "omraader.yaml"             # alle områder: med / udeluk
+BAAND_KOMB = CONFIGS / "baandkombinationer.csv"  # bånd og indeks (formler)
 DATA = ROOT / "02data"
 OUTPUTS = ROOT / "03outputs"
 
@@ -39,6 +40,8 @@ PUNKTSKY_INDEX = PUNKTSKYER / "index.csv"                 # trin 3: oversigt ove
 SPLITS = CONFIGS / "splits.yaml"                          # trin 4: train/val/test pr. område
 SPLIT_TABEL = INTERIM / "splits.csv"                      # trin 4: split pr. bevoksning
 SPLIT_OMRAADER = INTERIM / "split_omraader.gpkg"          # trin 4: områderne på kort (til QGIS)
+BAAND_DIR = INTERIM / "baand"                             # trin 5: bånd pr. punkt (én .npz pr. bevoksning)
+VALGT_VINDUE = BAAND_DIR / "valgt_vindue.json"            # trin 5: det vindue, der bruges videre
 
 # ---- output ----
 RESULTS = OUTPUTS / "results"
