@@ -17,6 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 CONFIGS = ROOT / "01configs"
+UDELUK = CONFIGS / "udeluk.yaml"                 # områder/bevoksninger/fliser der holdes ude
 DATA = ROOT / "02data"
 OUTPUTS = ROOT / "03outputs"
 
@@ -33,6 +34,8 @@ INTERIM = DATA / "interim"
 BEVOKSNINGER = INTERIM / "bevoksninger.gpkg"          # trin 1: én række pr. bevoksning
 BEVOKSNING_ARTER = INTERIM / "bevoksning_arter.csv"   # trin 1: én række pr. art i bevoksning
 BEVOKSNINGER_V = INTERIM / "bevoksninger_vedmasse.gpkg"  # trin 2: trin 1 + vedmasse for alle
+PUNKTSKYER = INTERIM / "punktskyer"                       # trin 3: én .npz pr. bevoksning
+PUNKTSKY_INDEX = PUNKTSKYER / "index.csv"                 # trin 3: oversigt over .npz-filerne
 
 # ---- output ----
 RESULTS = OUTPUTS / "results"

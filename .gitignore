@@ -1,14 +1,30 @@
-# Python
+# ---------- Python ----------
 __pycache__/
 *.pyc
 
-# Virtual environments
+# ---------- Miljøer ----------
 venv/
 .venv/
 
-# Data
-02data/
-grovsortering/
-
-# VS Code
+# ---------- Editor ----------
 .vscode/
+
+# ---------- Data ----------
+# Mapperne kommer med (via en tom .gitkeep-fil), men ikke filerne i dem.
+02data/**
+!02data/**/
+!02data/**/.gitkeep
+
+# grovsortering: koden og oversigts-csv'erne kommer med, data gør ikke.
+grovsortering/**
+!grovsortering/**/
+!grovsortering/*.py
+!grovsortering/*.csv
+!grovsortering/**/.gitkeep
+
+# ---------- Output ----------
+# Små resultattabeller kommer med; modeller og forudsigelser gør ikke.
+03outputs/**
+!03outputs/**/
+!03outputs/**/.gitkeep
+!03outputs/results/*.csv

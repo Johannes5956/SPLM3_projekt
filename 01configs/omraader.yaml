@@ -1,0 +1,52 @@
+# Alle områder i projektet. Flyt en linje fra "med" til "udeluk" for at holde
+# området ude, og tilbage igen for at tage det med. Kør derefter s01 og s02 igen.
+# Navnet er polygonfilens navn uden endelse (Aarhus hedder "aarhus").
+# Tallet i kommentaren er antal bevoksninger.
+
+omraader:
+  med:
+    # --- Aarhus ---
+    - aarhus                        # 1368
+    # --- Holstebro ---
+    - Alstup klimaskov              # 4
+    - Bur_kommuneplantage           # 36
+    - Burlund plantage              # 7
+    - Den nordlige skovafrunding    # 4
+    - Ejsing plantage               # 19
+    - Høstruphus plantage           # 7
+    - Krunderupskoven               # 7
+    - Nibsbjerg plantage            # 17
+    - Nybohoejene_plantage          # 38  (17 ligger i flise 6244_477)
+    - Nørhede plantage              # 16
+    - Oestre_plantage               # 33
+    - P. Jensens plantage           # 10
+    - Poppelforsøg Skave            # 3
+    - Raasted_plantage              # 53
+    - Ryde plantage                 # 22
+    - Sahl kommuneplantage          # 37
+    - Sevel kommuneplantage         # 15
+    - Skov v. Bur skole             # 4
+    - Skov v. NOMI                  # 8
+    - Skovlund_plantage             # 97  (4 ligger i flise 6244_477)
+    - Spillemands plantage          # 12
+    - Staby sparekasse              # 5
+    - Stenrevlen                    # 4
+    - Syrach Larsens plantage       # 5
+    - Søndre plantage               # 36  (34 ligger i flise 6244_477)
+    - Trandum_plantage              # 25
+    - Tvis Nordre plantage          # 33
+    - Tvis_kloster_moelle           # 36
+    - Ulfborg-Vemb plantage         # 84
+    - Vestre plantage               # 62
+    - Vilhelmsborgskoven            # 6
+    - Østerlund plantage            # 19
+
+  udeluk: []
+
+# Enkelte bevoksninger, der skal holdes ude (s01). Brug bevoksning_id.
+bevoksninger_udeluk: []
+#  - holstebro|Ryde plantage|3d
+
+# LiDAR-fliser, der ikke må bruges (s03). Skriv "<N>_<E>" i anførselstegn.
+lidar_fliser_udeluk:
+  - "6244_477"    # ufuldstændig download fra Dataforsyningen, hent igen

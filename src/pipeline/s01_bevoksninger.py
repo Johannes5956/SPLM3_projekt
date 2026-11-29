@@ -21,6 +21,9 @@ Kolonner i bevoksninger.gpkg:
     v_kilde         "målt" eller tom. Trin 2 tilføjer "beregnet".
     areal_ha        polygonens areal
 
+Områder under "udeluk" og bevoksninger under "bevoksninger_udeluk" i
+01configs/omraader.yaml kommer ikke med.
+
 Kør fra projektmappen:  python -m src.pipeline.s01_bevoksninger
 """
 
@@ -34,7 +37,7 @@ import pandas as pd
 from shapely import make_valid
 from shapely.geometry import shape
 
-from src import paths
+from src import omraader, paths
 from src.arter import AARHUS, ARTSGRUPPER, HOLSTEBRO
 
 CRS = "EPSG:25832"
@@ -101,7 +104,7 @@ def summarize(bev_id, komp):
 
 # ------------------------------------------------------------------ Holstebro
 def load_holstebro(polygon_dir, unknown):
-    rows, comps = [], []
+    rows, comps, seen = [], [], {}
     files = sorted(polygon_dir.glob("*.json")) + sorted(polygon_dir.glob("*.geojson"))
     files = [f for f in files if f.resolve() != paths.AARHUS_FILE.resolve()]
 
@@ -119,6 +122,9 @@ def load_holstebro(polygon_dir, unknown):
                 continue
             section = parse_list(p.get("section"))
             bev_id = f"holstebro|{omraade}|{''.join(map(str, section)) or p.get('id')}"
+            seen[bev_id] = seen.get(bev_id, 0) + 1
+            if seen[bev_id] > 1:          # samme afdeling/litra to gange i én fil
+                bev_id += f"|{seen[bev_id] - 1}"
 
             komp = []
             for s in parse_list(p.get("stands")):
@@ -206,12 +212,29 @@ def main():
                "areal_ha", "kilde_id", "geometry"])
     bev = bev[cols]
 
-    dup = bev["bevoksning_id"].duplicated(keep=False)
-    if dup.any():
-        # fx to polygoner med samme afdeling/litra i én Holstebro-fil
-        bev.loc[dup, "bevoksning_id"] += "|" + bev.loc[dup].groupby("bevoksning_id").cumcount().astype(str)
+    if bev["bevoksning_id"].duplicated().any():
+        raise ValueError("bevoksning_id er ikke unik")
 
     arter = pd.DataFrame(h_comps + a_comps)
+
+    # områder og bevoksninger fra 01configs/omraader.yaml
+    cfg = omraader.load()
+    fundet = set(bev["omraade"])
+    nye = fundet - cfg["med"] - cfg["udeluk"]
+    if nye:
+        print(f"Advarsel: nye områder, der ikke står i omraader.yaml (tages med): {sorted(nye)}")
+    forsvundet = (cfg["med"] | cfg["udeluk"]) - fundet
+    if forsvundet:
+        print(f"Advarsel: står i omraader.yaml, men findes ikke i data: {sorted(forsvundet)}")
+    ukendte_bev = cfg["bevoksninger_udeluk"] - set(bev["bevoksning_id"])
+    if ukendte_bev:
+        print(f"Advarsel: bevoksninger_udeluk findes ikke: {sorted(ukendte_bev)}")
+    drop = bev["omraade"].isin(cfg["udeluk"]) | bev["bevoksning_id"].isin(cfg["bevoksninger_udeluk"])
+    if drop.any():
+        print(f"Udelukket via omraader.yaml: {int(drop.sum())} bevoksninger "
+              f"({', '.join(sorted(bev.loc[drop, 'omraade'].unique()))})")
+    bev = bev[~drop].reset_index(drop=True)
+    arter = arter[arter["bevoksning_id"].isin(bev["bevoksning_id"])].reset_index(drop=True)
 
     paths.INTERIM.mkdir(parents=True, exist_ok=True)
     bev.to_file(paths.BEVOKSNINGER, layer="bevoksninger", driver="GPKG", mode="w")
