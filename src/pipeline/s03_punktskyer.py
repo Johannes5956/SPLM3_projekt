@@ -28,7 +28,7 @@ lidar_fliser_udeluk i 01configs/omraader.yaml, springes over (status i index.csv
 så der aldrig gemmes halve punktskyer. Allerede lavede filer springes over;
 slet en .npz (eller hele mappen) for at lave den igen.
 
-Kør fra projektmappen:  python -m src.pipeline.s03_punktskyer
+Kør med ▷ i VS Code, eller fra projektmappen:  python -m src.pipeline.s03_punktskyer
 """
 
 import re
@@ -40,6 +40,12 @@ import laspy
 import numpy as np
 import pandas as pd
 import shapely
+
+import sys
+from pathlib import Path
+
+# Gør det muligt også at køre filen direkte (▷ i VS Code), ikke kun med python -m
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from src import omraader, paths
 

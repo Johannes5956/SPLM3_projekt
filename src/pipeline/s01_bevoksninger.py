@@ -24,7 +24,7 @@ Kolonner i bevoksninger.gpkg:
 Områder under "udeluk" og bevoksninger under "bevoksninger_udeluk" i
 01configs/omraader.yaml kommer ikke med.
 
-Kør fra projektmappen:  python -m src.pipeline.s01_bevoksninger
+Kør med ▷ i VS Code, eller fra projektmappen:  python -m src.pipeline.s01_bevoksninger
 """
 
 import ast
@@ -36,6 +36,12 @@ import numpy as np
 import pandas as pd
 from shapely import make_valid
 from shapely.geometry import shape
+
+import sys
+from pathlib import Path
+
+# Gør det muligt også at køre filen direkte (▷ i VS Code), ikke kun med python -m
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from src import omraader, paths
 from src.arter import AARHUS, ARTSGRUPPER, HOLSTEBRO

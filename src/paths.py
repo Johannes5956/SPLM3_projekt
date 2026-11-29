@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 CONFIGS = ROOT / "01configs"
-UDELUK = CONFIGS / "udeluk.yaml"                 # områder/bevoksninger/fliser der holdes ude
+OMRAADER = CONFIGS / "omraader.yaml"             # alle områder: med / udeluk
 DATA = ROOT / "02data"
 OUTPUTS = ROOT / "03outputs"
 

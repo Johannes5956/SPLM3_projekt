@@ -24,12 +24,18 @@ Aarhus: vedmassen er målt (fra trin 1) og ændres ikke.
 Konsistenstjek: log V ~ log H + log D + art fittes på Aarhus og bruges på
 Holstebro. Er forskellen til app-formlen lille, måler de to kilder det samme.
 
-Kør fra projektmappen:  python -m src.pipeline.s02_vedmasse
+Kør med ▷ i VS Code, eller fra projektmappen:  python -m src.pipeline.s02_vedmasse
 """
 
 import geopandas as gpd
 import numpy as np
 import pandas as pd
+
+import sys
+from pathlib import Path
+
+# Gør det muligt også at køre filen direkte (▷ i VS Code), ikke kun med python -m
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from src import paths
 from src.arter import ARTSGRUPPER

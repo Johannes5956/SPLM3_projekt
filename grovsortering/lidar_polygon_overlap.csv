@@ -1,140 +1,214 @@
-fil,polygon_id
-PUNKTSKY_1km_6264_489.laz,1
-PUNKTSKY_1km_6264_490.laz,1
-PUNKTSKY_1km_6265_489.laz,1
-PUNKTSKY_1km_6265_490.laz,1
-PUNKTSKY_1km_6261_488.laz,2
-PUNKTSKY_1km_6261_489.laz,2
-PUNKTSKY_1km_6261_490.laz,2
-PUNKTSKY_1km_6261_491.laz,2
-PUNKTSKY_1km_6262_488.laz,2
-PUNKTSKY_1km_6262_489.laz,2
-PUNKTSKY_1km_6262_490.laz,2
-PUNKTSKY_1km_6262_491.laz,2
-PUNKTSKY_1km_6263_488.laz,2
-PUNKTSKY_1km_6263_489.laz,2
-PUNKTSKY_1km_6263_490.laz,2
-PUNKTSKY_1km_6263_491.laz,2
-PUNKTSKY_1km_6254_497.laz,3
-PUNKTSKY_1km_6254_498.laz,3
-PUNKTSKY_1km_6255_497.laz,3
-PUNKTSKY_1km_6255_498.laz,3
-PUNKTSKY_1km_6253_496.laz,4
-PUNKTSKY_1km_6254_495.laz,4
-PUNKTSKY_1km_6254_496.laz,4
-PUNKTSKY_1km_6254_497.laz,4
-PUNKTSKY_1km_6253_490.laz,5
-PUNKTSKY_1km_6253_491.laz,5
-PUNKTSKY_1km_6252_487.laz,6
-PUNKTSKY_1km_6252_488.laz,6
-PUNKTSKY_1km_6253_487.laz,6
-PUNKTSKY_1km_6253_488.laz,6
-PUNKTSKY_1km_6254_487.laz,6
-PUNKTSKY_1km_6254_488.laz,6
-PUNKTSKY_1km_6249_486.laz,7
-PUNKTSKY_1km_6249_487.laz,7
-PUNKTSKY_1km_6242_483.laz,8
-PUNKTSKY_1km_6242_484.laz,8
-PUNKTSKY_1km_6242_485.laz,8
-PUNKTSKY_1km_6243_483.laz,8
-PUNKTSKY_1km_6243_484.laz,8
-PUNKTSKY_1km_6243_485.laz,8
-PUNKTSKY_1km_6243_480.laz,9
-PUNKTSKY_1km_6244_478.laz,9
-PUNKTSKY_1km_6244_479.laz,9
-PUNKTSKY_1km_6244_480.laz,9
-PUNKTSKY_1km_6244_481.laz,9
-PUNKTSKY_1km_6245_478.laz,9
-PUNKTSKY_1km_6245_479.laz,9
-PUNKTSKY_1km_6245_480.laz,9
-PUNKTSKY_1km_6245_481.laz,9
-PUNKTSKY_1km_6245_477.laz,10
-PUNKTSKY_1km_6245_478.laz,10
-PUNKTSKY_1km_6246_477.laz,10
-PUNKTSKY_1km_6246_478.laz,10
-PUNKTSKY_1km_6244_476.laz,11
-PUNKTSKY_1km_6244_477.laz,11
-PUNKTSKY_1km_6244_478.laz,11
-PUNKTSKY_1km_6245_477.laz,11
-PUNKTSKY_1km_6243_477.laz,12
-PUNKTSKY_1km_6244_476.laz,12
-PUNKTSKY_1km_6244_477.laz,12
-PUNKTSKY_1km_6242_476.laz,13
-PUNKTSKY_1km_6242_477.laz,13
-PUNKTSKY_1km_6242_478.laz,13
-PUNKTSKY_1km_6243_476.laz,13
-PUNKTSKY_1km_6243_477.laz,13
-PUNKTSKY_1km_6243_478.laz,13
-PUNKTSKY_1km_6244_476.laz,13
-PUNKTSKY_1km_6244_477.laz,13
-PUNKTSKY_1km_6243_474.laz,14
-PUNKTSKY_1km_6243_475.laz,14
-PUNKTSKY_1km_6243_476.laz,14
-PUNKTSKY_1km_6244_473.laz,14
-PUNKTSKY_1km_6244_474.laz,14
-PUNKTSKY_1km_6244_475.laz,14
-PUNKTSKY_1km_6244_476.laz,14
-PUNKTSKY_1km_6245_474.laz,14
-PUNKTSKY_1km_6245_475.laz,14
-PUNKTSKY_1km_6244_474.laz,15
-PUNKTSKY_1km_6244_475.laz,15
-PUNKTSKY_1km_6244_476.laz,15
-PUNKTSKY_1km_6245_474.laz,15
-PUNKTSKY_1km_6245_475.laz,15
-PUNKTSKY_1km_6245_473.laz,16
-PUNKTSKY_1km_6245_474.laz,16
-PUNKTSKY_1km_6246_473.laz,16
-PUNKTSKY_1km_6246_474.laz,16
-PUNKTSKY_1km_6249_476.laz,17
-PUNKTSKY_1km_6250_476.laz,17
-PUNKTSKY_1km_6249_475.laz,18
-PUNKTSKY_1km_6249_472.laz,19
-PUNKTSKY_1km_6249_473.laz,19
-PUNKTSKY_1km_6250_472.laz,19
-PUNKTSKY_1km_6250_473.laz,19
-PUNKTSKY_1km_6249_471.laz,20
-PUNKTSKY_1km_6249_472.laz,20
-PUNKTSKY_1km_6250_471.laz,20
-PUNKTSKY_1km_6250_472.laz,20
-PUNKTSKY_1km_6247_471.laz,21
-PUNKTSKY_1km_6247_472.laz,21
-PUNKTSKY_1km_6248_471.laz,21
-PUNKTSKY_1km_6248_472.laz,21
-PUNKTSKY_1km_6247_465.laz,22
-PUNKTSKY_1km_6247_466.laz,22
-PUNKTSKY_1km_6247_467.laz,22
-PUNKTSKY_1km_6245_466.laz,23
-PUNKTSKY_1km_6246_463.laz,24
-PUNKTSKY_1km_6246_464.laz,24
-PUNKTSKY_1km_6247_464.laz,24
-PUNKTSKY_1km_6241_463.laz,25
-PUNKTSKY_1km_6241_464.laz,25
-PUNKTSKY_1km_6241_465.laz,25
-PUNKTSKY_1km_6242_463.laz,25
-PUNKTSKY_1km_6242_464.laz,25
-PUNKTSKY_1km_6242_465.laz,25
-PUNKTSKY_1km_6243_463.laz,25
-PUNKTSKY_1km_6243_464.laz,25
-PUNKTSKY_1km_6234_459.laz,26
-PUNKTSKY_1km_6234_460.laz,26
-PUNKTSKY_1km_6234_461.laz,26
-PUNKTSKY_1km_6235_459.laz,26
-PUNKTSKY_1km_6235_460.laz,26
-PUNKTSKY_1km_6235_461.laz,26
-PUNKTSKY_1km_6236_459.laz,26
-PUNKTSKY_1km_6236_460.laz,26
-PUNKTSKY_1km_6236_461.laz,26
-PUNKTSKY_1km_6237_459.laz,26
-PUNKTSKY_1km_6237_460.laz,26
-PUNKTSKY_1km_6237_461.laz,26
-PUNKTSKY_1km_6234_457.laz,27
-PUNKTSKY_1km_6235_457.laz,27
-PUNKTSKY_1km_6235_456.laz,28
-PUNKTSKY_1km_6235_457.laz,28
-PUNKTSKY_1km_6236_457.laz,28
-PUNKTSKY_1km_6236_457.laz,29
-PUNKTSKY_1km_6234_452.laz,30
-PUNKTSKY_1km_6235_452.laz,30
-PUNKTSKY_1km_6235_453.laz,30
-PUNKTSKY_1km_6241_450.laz,31
-PUNKTSKY_1km_6241_451.laz,31
+fil,omraade
+PUNKTSKY_1km_6211_574.laz,Aarhus_skov
+PUNKTSKY_1km_6211_575.laz,Aarhus_skov
+PUNKTSKY_1km_6211_578.laz,Aarhus_skov
+PUNKTSKY_1km_6212_572.laz,Aarhus_skov
+PUNKTSKY_1km_6212_574.laz,Aarhus_skov
+PUNKTSKY_1km_6212_575.laz,Aarhus_skov
+PUNKTSKY_1km_6212_578.laz,Aarhus_skov
+PUNKTSKY_1km_6213_574.laz,Aarhus_skov
+PUNKTSKY_1km_6213_575.laz,Aarhus_skov
+PUNKTSKY_1km_6213_577.laz,Aarhus_skov
+PUNKTSKY_1km_6213_578.laz,Aarhus_skov
+PUNKTSKY_1km_6214_573.laz,Aarhus_skov
+PUNKTSKY_1km_6214_574.laz,Aarhus_skov
+PUNKTSKY_1km_6214_575.laz,Aarhus_skov
+PUNKTSKY_1km_6214_577.laz,Aarhus_skov
+PUNKTSKY_1km_6214_578.laz,Aarhus_skov
+PUNKTSKY_1km_6215_574.laz,Aarhus_skov
+PUNKTSKY_1km_6215_576.laz,Aarhus_skov
+PUNKTSKY_1km_6215_577.laz,Aarhus_skov
+PUNKTSKY_1km_6215_578.laz,Aarhus_skov
+PUNKTSKY_1km_6216_569.laz,Aarhus_skov
+PUNKTSKY_1km_6216_573.laz,Aarhus_skov
+PUNKTSKY_1km_6216_574.laz,Aarhus_skov
+PUNKTSKY_1km_6216_575.laz,Aarhus_skov
+PUNKTSKY_1km_6216_576.laz,Aarhus_skov
+PUNKTSKY_1km_6216_577.laz,Aarhus_skov
+PUNKTSKY_1km_6217_569.laz,Aarhus_skov
+PUNKTSKY_1km_6217_570.laz,Aarhus_skov
+PUNKTSKY_1km_6217_575.laz,Aarhus_skov
+PUNKTSKY_1km_6217_576.laz,Aarhus_skov
+PUNKTSKY_1km_6217_577.laz,Aarhus_skov
+PUNKTSKY_1km_6218_569.laz,Aarhus_skov
+PUNKTSKY_1km_6218_570.laz,Aarhus_skov
+PUNKTSKY_1km_6218_576.laz,Aarhus_skov
+PUNKTSKY_1km_6218_577.laz,Aarhus_skov
+PUNKTSKY_1km_6219_568.laz,Aarhus_skov
+PUNKTSKY_1km_6219_575.laz,Aarhus_skov
+PUNKTSKY_1km_6219_576.laz,Aarhus_skov
+PUNKTSKY_1km_6220_563.laz,Aarhus_skov
+PUNKTSKY_1km_6220_564.laz,Aarhus_skov
+PUNKTSKY_1km_6220_569.laz,Aarhus_skov
+PUNKTSKY_1km_6220_570.laz,Aarhus_skov
+PUNKTSKY_1km_6220_574.laz,Aarhus_skov
+PUNKTSKY_1km_6220_575.laz,Aarhus_skov
+PUNKTSKY_1km_6220_576.laz,Aarhus_skov
+PUNKTSKY_1km_6221_569.laz,Aarhus_skov
+PUNKTSKY_1km_6221_570.laz,Aarhus_skov
+PUNKTSKY_1km_6221_571.laz,Aarhus_skov
+PUNKTSKY_1km_6221_573.laz,Aarhus_skov
+PUNKTSKY_1km_6221_574.laz,Aarhus_skov
+PUNKTSKY_1km_6221_575.laz,Aarhus_skov
+PUNKTSKY_1km_6222_569.laz,Aarhus_skov
+PUNKTSKY_1km_6222_570.laz,Aarhus_skov
+PUNKTSKY_1km_6222_571.laz,Aarhus_skov
+PUNKTSKY_1km_6222_574.laz,Aarhus_skov
+PUNKTSKY_1km_6223_566.laz,Aarhus_skov
+PUNKTSKY_1km_6223_567.laz,Aarhus_skov
+PUNKTSKY_1km_6223_569.laz,Aarhus_skov
+PUNKTSKY_1km_6223_570.laz,Aarhus_skov
+PUNKTSKY_1km_6223_571.laz,Aarhus_skov
+PUNKTSKY_1km_6224_570.laz,Aarhus_skov
+PUNKTSKY_1km_6224_571.laz,Aarhus_skov
+PUNKTSKY_1km_6225_570.laz,Aarhus_skov
+PUNKTSKY_1km_6225_571.laz,Aarhus_skov
+PUNKTSKY_1km_6225_575.laz,Aarhus_skov
+PUNKTSKY_1km_6225_576.laz,Aarhus_skov
+PUNKTSKY_1km_6226_570.laz,Aarhus_skov
+PUNKTSKY_1km_6226_571.laz,Aarhus_skov
+PUNKTSKY_1km_6226_575.laz,Aarhus_skov
+PUNKTSKY_1km_6226_576.laz,Aarhus_skov
+PUNKTSKY_1km_6227_570.laz,Aarhus_skov
+PUNKTSKY_1km_6227_571.laz,Aarhus_skov
+PUNKTSKY_1km_6227_572.laz,Aarhus_skov
+PUNKTSKY_1km_6227_573.laz,Aarhus_skov
+PUNKTSKY_1km_6227_575.laz,Aarhus_skov
+PUNKTSKY_1km_6227_576.laz,Aarhus_skov
+PUNKTSKY_1km_6228_574.laz,Aarhus_skov
+PUNKTSKY_1km_6229_571.laz,Aarhus_skov
+PUNKTSKY_1km_6229_573.laz,Aarhus_skov
+PUNKTSKY_1km_6229_574.laz,Aarhus_skov
+PUNKTSKY_1km_6229_575.laz,Aarhus_skov
+PUNKTSKY_1km_6230_570.laz,Aarhus_skov
+PUNKTSKY_1km_6230_571.laz,Aarhus_skov
+PUNKTSKY_1km_6230_574.laz,Aarhus_skov
+PUNKTSKY_1km_6230_575.laz,Aarhus_skov
+PUNKTSKY_1km_6230_576.laz,Aarhus_skov
+PUNKTSKY_1km_6231_571.laz,Aarhus_skov
+PUNKTSKY_1km_6231_572.laz,Aarhus_skov
+PUNKTSKY_1km_6231_573.laz,Aarhus_skov
+PUNKTSKY_1km_6232_571.laz,Aarhus_skov
+PUNKTSKY_1km_6232_572.laz,Aarhus_skov
+PUNKTSKY_1km_6232_573.laz,Aarhus_skov
+PUNKTSKY_1km_6232_576.laz,Aarhus_skov
+PUNKTSKY_1km_6233_578.laz,Aarhus_skov
+PUNKTSKY_1km_6233_579.laz,Aarhus_skov
+PUNKTSKY_1km_6233_581.laz,Aarhus_skov
+PUNKTSKY_1km_6233_582.laz,Aarhus_skov
+PUNKTSKY_1km_6234_578.laz,Aarhus_skov
+PUNKTSKY_1km_6234_580.laz,Aarhus_skov
+PUNKTSKY_1km_6235_579.laz,Aarhus_skov
+PUNKTSKY_1km_6235_580.laz,Aarhus_skov
+PUNKTSKY_1km_6235_582.laz,Aarhus_skov
+PUNKTSKY_1km_6236_582.laz,Aarhus_skov
+PUNKTSKY_1km_6249_472.laz,Alstup klimaskov
+PUNKTSKY_1km_6249_473.laz,Alstup klimaskov
+PUNKTSKY_1km_6250_472.laz,Alstup klimaskov
+PUNKTSKY_1km_6250_473.laz,Alstup klimaskov
+PUNKTSKY_1km_6247_465.laz,Bur_kommuneplantage
+PUNKTSKY_1km_6247_466.laz,Bur_kommuneplantage
+PUNKTSKY_1km_6247_467.laz,Bur_kommuneplantage
+PUNKTSKY_1km_6245_466.laz,Burlund plantage
+PUNKTSKY_1km_6249_475.laz,Den nordlige skovafrunding
+PUNKTSKY_1km_6264_490.laz,Ejsing plantage
+PUNKTSKY_1km_6265_489.laz,Ejsing plantage
+PUNKTSKY_1km_6265_490.laz,Ejsing plantage
+PUNKTSKY_1km_6235_452.laz,Høstruphus plantage
+PUNKTSKY_1km_6235_453.laz,Høstruphus plantage
+PUNKTSKY_1km_6249_471.laz,Krunderupskoven
+PUNKTSKY_1km_6249_472.laz,Krunderupskoven
+PUNKTSKY_1km_6250_471.laz,Krunderupskoven
+PUNKTSKY_1km_6250_472.laz,Krunderupskoven
+PUNKTSKY_1km_6244_475.laz,Nibsbjerg plantage
+PUNKTSKY_1km_6244_476.laz,Nibsbjerg plantage
+PUNKTSKY_1km_6245_474.laz,Nibsbjerg plantage
+PUNKTSKY_1km_6245_475.laz,Nibsbjerg plantage
+PUNKTSKY_1km_6243_477.laz,Nybohoejene_plantage
+PUNKTSKY_1km_6244_476.laz,Nybohoejene_plantage
+PUNKTSKY_1km_6244_477.laz,Nybohoejene_plantage
+PUNKTSKY_1km_6241_450.laz,Nørhede plantage
+PUNKTSKY_1km_6241_451.laz,Nørhede plantage
+PUNKTSKY_1km_6245_477.laz,Oestre_plantage
+PUNKTSKY_1km_6245_478.laz,Oestre_plantage
+PUNKTSKY_1km_6246_477.laz,Oestre_plantage
+PUNKTSKY_1km_6246_478.laz,Oestre_plantage
+PUNKTSKY_1km_6235_457.laz,P. Jensens plantage
+PUNKTSKY_1km_6249_486.laz,Poppelforsøg Skave
+PUNKTSKY_1km_6249_487.laz,Poppelforsøg Skave
+PUNKTSKY_1km_6242_463.laz,Raasted_plantage
+PUNKTSKY_1km_6242_464.laz,Raasted_plantage
+PUNKTSKY_1km_6242_465.laz,Raasted_plantage
+PUNKTSKY_1km_6243_463.laz,Raasted_plantage
+PUNKTSKY_1km_6243_464.laz,Raasted_plantage
+PUNKTSKY_1km_6253_487.laz,Ryde plantage
+PUNKTSKY_1km_6253_488.laz,Ryde plantage
+PUNKTSKY_1km_6254_487.laz,Ryde plantage
+PUNKTSKY_1km_6262_488.laz,Sahl kommuneplantage
+PUNKTSKY_1km_6262_489.laz,Sahl kommuneplantage
+PUNKTSKY_1km_6262_490.laz,Sahl kommuneplantage
+PUNKTSKY_1km_6263_489.laz,Sahl kommuneplantage
+PUNKTSKY_1km_6263_490.laz,Sahl kommuneplantage
+PUNKTSKY_1km_6254_496.laz,Sevel kommuneplantage
+PUNKTSKY_1km_6246_463.laz,Skov v. Bur skole
+PUNKTSKY_1km_6246_464.laz,Skov v. Bur skole
+PUNKTSKY_1km_6247_464.laz,Skov v. Bur skole
+PUNKTSKY_1km_6249_476.laz,Skov v. NOMI
+PUNKTSKY_1km_6250_476.laz,Skov v. NOMI
+PUNKTSKY_1km_6242_476.laz,Skovlund_plantage
+PUNKTSKY_1km_6242_477.laz,Skovlund_plantage
+PUNKTSKY_1km_6243_476.laz,Skovlund_plantage
+PUNKTSKY_1km_6243_477.laz,Skovlund_plantage
+PUNKTSKY_1km_6243_478.laz,Skovlund_plantage
+PUNKTSKY_1km_6244_476.laz,Skovlund_plantage
+PUNKTSKY_1km_6244_477.laz,Skovlund_plantage
+PUNKTSKY_1km_6234_457.laz,Spillemands plantage
+PUNKTSKY_1km_6235_457.laz,Spillemands plantage
+PUNKTSKY_1km_6236_457.laz,Staby sparekasse
+PUNKTSKY_1km_6253_491.laz,Stenrevlen
+PUNKTSKY_1km_6261_489.laz,Syrach Larsens plantage
+PUNKTSKY_1km_6261_490.laz,Syrach Larsens plantage
+PUNKTSKY_1km_6262_490.laz,Syrach Larsens plantage
+PUNKTSKY_1km_6263_490.laz,Syrach Larsens plantage
+PUNKTSKY_1km_6263_491.laz,Syrach Larsens plantage
+PUNKTSKY_1km_6244_477.laz,Søndre plantage
+PUNKTSKY_1km_6244_478.laz,Søndre plantage
+PUNKTSKY_1km_6245_477.laz,Søndre plantage
+PUNKTSKY_1km_6254_497.laz,Trandum_plantage
+PUNKTSKY_1km_6254_498.laz,Trandum_plantage
+PUNKTSKY_1km_6255_497.laz,Trandum_plantage
+PUNKTSKY_1km_6255_498.laz,Trandum_plantage
+PUNKTSKY_1km_6242_483.laz,Tvis Nordre plantage
+PUNKTSKY_1km_6242_484.laz,Tvis Nordre plantage
+PUNKTSKY_1km_6242_485.laz,Tvis Nordre plantage
+PUNKTSKY_1km_6243_483.laz,Tvis Nordre plantage
+PUNKTSKY_1km_6243_484.laz,Tvis Nordre plantage
+PUNKTSKY_1km_6244_478.laz,Tvis_kloster_moelle
+PUNKTSKY_1km_6244_479.laz,Tvis_kloster_moelle
+PUNKTSKY_1km_6244_480.laz,Tvis_kloster_moelle
+PUNKTSKY_1km_6244_481.laz,Tvis_kloster_moelle
+PUNKTSKY_1km_6245_478.laz,Tvis_kloster_moelle
+PUNKTSKY_1km_6245_479.laz,Tvis_kloster_moelle
+PUNKTSKY_1km_6245_480.laz,Tvis_kloster_moelle
+PUNKTSKY_1km_6234_459.laz,Ulfborg-Vemb plantage
+PUNKTSKY_1km_6234_460.laz,Ulfborg-Vemb plantage
+PUNKTSKY_1km_6234_461.laz,Ulfborg-Vemb plantage
+PUNKTSKY_1km_6235_460.laz,Ulfborg-Vemb plantage
+PUNKTSKY_1km_6235_461.laz,Ulfborg-Vemb plantage
+PUNKTSKY_1km_6236_459.laz,Ulfborg-Vemb plantage
+PUNKTSKY_1km_6236_460.laz,Ulfborg-Vemb plantage
+PUNKTSKY_1km_6236_461.laz,Ulfborg-Vemb plantage
+PUNKTSKY_1km_6237_459.laz,Ulfborg-Vemb plantage
+PUNKTSKY_1km_6237_460.laz,Ulfborg-Vemb plantage
+PUNKTSKY_1km_6237_461.laz,Ulfborg-Vemb plantage
+PUNKTSKY_1km_6243_474.laz,Vestre plantage
+PUNKTSKY_1km_6244_474.laz,Vestre plantage
+PUNKTSKY_1km_6244_475.laz,Vestre plantage
+PUNKTSKY_1km_6244_476.laz,Vestre plantage
+PUNKTSKY_1km_6245_474.laz,Vestre plantage
+PUNKTSKY_1km_6247_471.laz,Vilhelmsborgskoven
+PUNKTSKY_1km_6247_472.laz,Vilhelmsborgskoven
+PUNKTSKY_1km_6248_471.laz,Vilhelmsborgskoven
+PUNKTSKY_1km_6248_472.laz,Vilhelmsborgskoven
+PUNKTSKY_1km_6245_473.laz,Østerlund plantage
+PUNKTSKY_1km_6245_474.laz,Østerlund plantage

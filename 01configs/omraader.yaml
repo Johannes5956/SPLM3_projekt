@@ -16,7 +16,6 @@ omraader:
     - Høstruphus plantage           # 7
     - Krunderupskoven               # 7
     - Nibsbjerg plantage            # 17
-    - Nybohoejene_plantage          # 38  (17 ligger i flise 6244_477)
     - Nørhede plantage              # 16
     - Oestre_plantage               # 33
     - P. Jensens plantage           # 10
@@ -27,12 +26,10 @@ omraader:
     - Sevel kommuneplantage         # 15
     - Skov v. Bur skole             # 4
     - Skov v. NOMI                  # 8
-    - Skovlund_plantage             # 97  (4 ligger i flise 6244_477)
     - Spillemands plantage          # 12
     - Staby sparekasse              # 5
     - Stenrevlen                    # 4
     - Syrach Larsens plantage       # 5
-    - Søndre plantage               # 36  (34 ligger i flise 6244_477)
     - Trandum_plantage              # 25
     - Tvis Nordre plantage          # 33
     - Tvis_kloster_moelle           # 36
@@ -41,7 +38,10 @@ omraader:
     - Vilhelmsborgskoven            # 6
     - Østerlund plantage            # 19
 
-  udeluk: []
+  udeluk:
+    - Skovlund_plantage             # 97  (4 ligger i flise 6244_477)
+    - Søndre plantage               # 36  (34 ligger i flise 6244_477)
+    - Nybohoejene_plantage          # 38  (17 ligger i flise 6244_477)
 
 # Enkelte bevoksninger, der skal holdes ude (s01). Brug bevoksning_id.
 bevoksninger_udeluk: []
