@@ -1,31 +1,32 @@
-"""Trin 2: vedmasse (m³/ha) for alle bevoksninger + tjek af, at kilderne er ens.
+"""Trin 2: vedmasse (m³/ha) for alle litra + tjek af, at kilderne er ens.
 
-Læser (laves af trin 1):
-    02data/interim/bevoksninger.gpkg
-    02data/interim/bevoksning_arter.csv
+Læser:
+    02data/interim/bevoksninger.gpkg                 fra s01
+    02data/processed/Bevoksningsliste_samlet.xlsx    skovappens bevoksningsliste (Holstebro)
 
 Skriver:
-    02data/interim/bevoksninger_vedmasse.gpkg   som trin 1, men med vedmasse for Holstebro
-                                                + grundflade_m2ha og v_fejl (årsag til manglende V)
-    03outputs/results/s02_konsistens.csv        Aarhus-formel vs. app-formel pr. artsgruppe
+    02data/interim/bevoksninger_vedmasse.gpkg   som s01, plus vedmasse_m3ha, stamtal_ha,
+                                                grundflade_m2ha, v_kilde og v_fejl
+    03outputs/results/s02_konsistens.csv        Aarhus-formel vs. appens vedmasse pr. art
     03outputs/results/s02_aarhus_formel.csv     koefficienter for Aarhus-formlen
 
-Holstebro: vedmassen beregnes som i skovappen, for hver art i bevoksningen:
-    V_art = stamtal/ha * pi/4 * (D/100)^2 * H * FORMTAL
-    V     = summen over arterne
-FORMTAL er regnet baglæns fra appens egne tal (Ryde plantage 3d: ædelgran 0,519,
-lærk 0,515, rødgran 0,516, birk 0,512). Mangler stamtal, D eller H for bare én
-art, får bevoksningen ingen vedmasse, så den ikke bliver for lav. Det samme gælder,
-hvis blandingsprocenterne ikke summer til ca. 100, eller hvis grundfladen er over
-MAX_GRUNDFLADE (fx 3460 lærk/ha med D 34 cm), fordi tallene så er tastet forkert.
+Holstebro: vedmasse, stamtal og grundflade tages direkte fra appens bevoksningsliste
+(Excel) og lægges sammen over arterne i hver litra. Litra matches på plantage +
+litra (fx "Råsted plantage" 1a <-> Raasted_plantage 1a). Er grundfladen over
+MAX_GRUNDFLADE, er stamtal eller diameter tastet forkert i appen, og litraen får
+ingen vedmasse. Årsagen står i v_fejl.
 
-Aarhus: vedmassen er målt (fra trin 1) og ændres ikke.
+Aarhus: vedmassen er målt (fra s01) og ændres ikke.
 
 Konsistenstjek: log V ~ log H + log D + art fittes på Aarhus og bruges på
-Holstebro. Er forskellen til app-formlen lille, måler de to kilder det samme.
+Holstebro. Er forskellen til appens vedmasse lille, måler de to kilder det samme.
+
+Kræver openpyxl (pip install openpyxl) for at læse Excel-filen.
 
 Kør med ▷ i VS Code, eller fra projektmappen:  python -m src.pipeline.s02_vedmasse
 """
+
+import re
 
 import geopandas as gpd
 import numpy as np
@@ -40,39 +41,64 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from src import paths
 from src.arter import ARTSGRUPPER
 
-FORMTAL = 0.515
 MAX_GRUNDFLADE = 60.0     # m²/ha. Over dette er stamtal eller D næsten sikkert tastet forkert
-MIX_INTERVAL = (90, 110)  # blandingsprocenterne skal summe til ca. 100
 N_FOLDS = 5
 SEED = 0
 
 
 # ------------------------------------------------------------------ Holstebro
-def app_vedmasse(arter):
-    """Vedmasse pr. bevoksning med app-formlen + årsag, hvis den ikke kan bruges.
+def norm(navn):
+    """Ens stavning af plantagenavne: 'Råsted plantage' == 'Raasted_plantage'."""
+    s = str(navn).lower().replace("ø", "oe").replace("å", "aa").replace("æ", "ae").replace("_", " ")
+    return re.sub(r"\s+", " ", s).strip()
 
-    Returnerer en DataFrame indekseret på bevoksning_id med kolonnerne
-    vedmasse_m3ha, grundflade_m2ha, mix_sum og v_fejl (tom = ok).
+
+def excel_vedmasse():
+    """Appens bevoksningsliste summeret pr. plantage+litra.
+
+    Returnerer DataFrame indekseret på nøglen "<plantage>|<litra>" med kolonnerne
+    vedmasse_m3ha, stamtal_ha og grundflade_m2ha (summer over arterne).
     """
-    h = arter[arter["bevoksning_id"].str.startswith("holstebro|")].copy()
-    h["g_art"] = h["stamtal_raw"] * np.pi / 4 * (h["diameter_cm"] / 100) ** 2
-    h["v_art"] = h["g_art"] * h["hoejde_m"] * FORMTAL
+    d = pd.read_excel(paths.HOLSTEBRO_EXCEL, sheet_name=0)
+    d.columns = [str(c).strip() for c in d.columns]
 
-    def all_or_nan(x):
-        return x.sum() if x.notna().all() else np.nan
+    def tal(kol):
+        return pd.to_numeric(d[kol].astype(str).str.replace(",", ".").str.strip(), errors="coerce")
 
-    out = h.groupby("bevoksning_id").agg(
-        vedmasse_m3ha=("v_art", all_or_nan),
-        grundflade_m2ha=("g_art", all_or_nan),
-        mix_sum=("mix", "sum"),
-    )
-    out["v_fejl"] = None
-    out.loc[out["vedmasse_m3ha"].isna(), "v_fejl"] = "mangler stamtal/D/H"
-    lo, hi = MIX_INTERVAL
-    out.loc[out["v_fejl"].isna() & ~out["mix_sum"].between(lo, hi), "v_fejl"] = "blanding summer ikke til 100"
-    out.loc[out["v_fejl"].isna() & (out["grundflade_m2ha"] > MAX_GRUNDFLADE), "v_fejl"] = "grundflade urealistisk"
-    out.loc[out["v_fejl"].notna(), "vedmasse_m3ha"] = np.nan
-    return out
+    d["V"] = tal("Vedmasse [m3/ha]")
+    d["N"] = tal("Stamtal [/ha]")
+    d["G"] = tal("Grundfladeareal [m2/ha]")
+    d["key"] = d["Kort"].map(norm) + "|" + d["Litra / Titel"].astype(str).str.strip().str.lower()
+
+    def total(x):
+        return x.sum(min_count=1)
+
+    return d.groupby("key").agg(vedmasse_m3ha=("V", total), stamtal_ha=("N", total),
+                                grundflade_m2ha=("G", total))
+
+
+def holstebro_vedmasse(bev):
+    """Sæt vedmasse, stamtal, grundflade, v_kilde og v_fejl på Holstebros litra."""
+    excel = excel_vedmasse()
+    is_h = bev["kommune"] == "holstebro"
+    litra = bev.loc[is_h, "litra"].str.replace(r"_\d+$", "", regex=True).str.lower()
+    key = bev.loc[is_h, "plantage"].map(norm) + "|" + litra
+
+    fundet = key.isin(excel.index)
+    if (~fundet).any():
+        print(f"Advarsel: {int((~fundet).sum())} Holstebro-litra findes ikke i Excel-filen, "
+              f"fx {key[~fundet].head(3).tolist()}")
+    for col in ["vedmasse_m3ha", "stamtal_ha", "grundflade_m2ha"]:
+        bev.loc[is_h, col] = key.map(excel[col]).to_numpy()
+
+    bev.loc[is_h, "v_fejl"] = None
+    bev.loc[is_h & ~bev.index.isin(key[fundet].index), "v_fejl"] = "ikke i Excel"
+    bev.loc[is_h & bev["v_fejl"].isna() & bev["vedmasse_m3ha"].isna(), "v_fejl"] = "ingen vedmasse i Excel"
+    urealistisk = is_h & bev["v_fejl"].isna() & (bev["grundflade_m2ha"] > MAX_GRUNDFLADE)
+    bev.loc[urealistisk, "v_fejl"] = "grundflade urealistisk"
+    bev.loc[is_h & bev["v_fejl"].notna(), "vedmasse_m3ha"] = np.nan
+    bev.loc[is_h & bev["vedmasse_m3ha"].notna(), "v_kilde"] = "app"
+    return bev
 
 
 # ------------------------------------------------------------------ Aarhus-formel
@@ -118,14 +144,10 @@ def group_cv(df, arts):
 # ------------------------------------------------------------------ main
 def main():
     bev = gpd.read_file(paths.BEVOKSNINGER, layer="bevoksninger")
-    arter = pd.read_csv(paths.BEVOKSNING_ARTER)
 
-    # 1) Holstebro: vedmasse med app-formlen
-    app = app_vedmasse(arter)
+    # 1) Holstebro: vedmasse fra appens bevoksningsliste
+    bev = holstebro_vedmasse(bev)
     is_h = bev["kommune"] == "holstebro"
-    for col in ["vedmasse_m3ha", "grundflade_m2ha", "v_fejl"]:
-        bev.loc[is_h, col] = bev.loc[is_h, "bevoksning_id"].map(app[col])
-    bev.loc[is_h & bev["vedmasse_m3ha"].notna(), "v_kilde"] = "beregnet"
 
     # 2) Aarhus-formel og konsistenstjek
     need = ["hoejde_m", "diameter_cm", "vedmasse_m3ha"]
@@ -161,7 +183,6 @@ def main():
     coef.to_csv(paths.RESULTS / "s02_aarhus_formel.csv", index=False)
 
     # 4) rapport
-    print(f"Formtal: {FORMTAL}")
     print(bev.groupby(["kommune", "v_kilde"], dropna=False).size().rename("bevoksninger").to_string())
     print()
     print("Holstebro uden vedmasse, årsag:")

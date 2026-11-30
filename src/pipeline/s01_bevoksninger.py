@@ -11,14 +11,16 @@ Skriver:
 Kolonner i bevoksninger.gpkg:
     bevoksning_id   unikt id, fx "holstebro|Ryde plantage|1f" eller "aarhus|127d"
     kommune         "holstebro" eller "aarhus"
-    omraade         skovens navn (Holstebro: filnavnet, Aarhus: "aarhus" indtil videre)
+    omraade         polygonfilens navn (Holstebro) eller "aarhus"; bruges af omraader.yaml
+    plantage        Holstebro: plantagen (= omraade). Aarhus: afdelingen, fx "afd137"
+    litra           litraens kode, fx "3d" eller "137e" (dublet i samme fil: "2c_1")
     art_hoved       artsgruppen med størst andel
     art_<gruppe>    andel 0-1 for hver artsgruppe (summer til 1)
     hoejde_m        højde, vægtet med blandingsandel
     diameter_cm     diameter, vægtet med blandingsandel
     aargang         plantningsår, vægtet med blandingsandel
     vedmasse_m3ha   kun Aarhus (målt); tom for Holstebro
-    v_kilde         "målt" eller tom. Trin 2 tilføjer "beregnet".
+    v_kilde         "målt" eller tom. s02 tilføjer "app" for Holstebro.
     areal_ha        polygonens areal
 
 Områder under "udeluk" og bevoksninger under "bevoksninger_udeluk" i
@@ -127,10 +129,12 @@ def load_holstebro(polygon_dir, unknown):
             if geom is None:
                 continue
             section = parse_list(p.get("section"))
-            bev_id = f"holstebro|{omraade}|{''.join(map(str, section)) or p.get('id')}"
-            seen[bev_id] = seen.get(bev_id, 0) + 1
-            if seen[bev_id] > 1:          # samme afdeling/litra to gange i én fil
-                bev_id += f"|{seen[bev_id] - 1}"
+            litra = ''.join(map(str, section)) or str(p.get('id'))
+            key = f"holstebro|{omraade}|{litra}"
+            seen[key] = seen.get(key, 0) + 1
+            n = seen[key] - 1             # >0: samme afdeling/litra flere gange i én fil
+            bev_id = f"{key}|{n}" if n else key
+            litra = f"{litra}_{n}" if n else litra
 
             komp = []
             for s in parse_list(p.get("stands")):
@@ -153,7 +157,8 @@ def load_holstebro(polygon_dir, unknown):
 
             comps += komp
             row = summarize(bev_id, komp)
-            row.update(kommune="holstebro", omraade=omraade, vedmasse_m3ha=np.nan,
+            row.update(kommune="holstebro", omraade=omraade, plantage=omraade, litra=litra,
+                       vedmasse_m3ha=np.nan,
                        v_kilde=None, kilde_id=p.get("id"), geometry=geom)
             rows.append(row)
 
@@ -195,7 +200,8 @@ def load_aarhus(path, unknown):
         areal_ha = r.geometry.area / 10_000
         v_ha = r.vedmasse / areal_ha if not np.isnan(r.vedmasse) else np.nan   # felt = m³ i alt
         row = summarize(bev_id, komp)
-        row.update(kommune="aarhus", omraade="aarhus", vedmasse_m3ha=v_ha,
+        row.update(kommune="aarhus", omraade="aarhus", plantage=f"afd{r.afdeling}",
+                   litra=f"{r.afdeling}{r.litra}", vedmasse_m3ha=v_ha,
                    v_kilde="målt" if not np.isnan(v_ha) else None,
                    kilde_id=str(r.afdeling) + str(r.litra), geometry=r.geometry)
         rows.append(row)
@@ -212,7 +218,7 @@ def main():
 
     bev = gpd.GeoDataFrame(h_rows + a_rows, geometry="geometry", crs=CRS)
     bev["areal_ha"] = bev.area / 10_000
-    cols = (["bevoksning_id", "kommune", "omraade", "art_hoved"]
+    cols = (["bevoksning_id", "kommune", "omraade", "plantage", "litra", "art_hoved"]
             + [f"art_{g}" for g in ARTSGRUPPER]
             + ["hoejde_m", "diameter_cm", "aargang", "vedmasse_m3ha", "v_kilde",
                "areal_ha", "kilde_id", "geometry"])

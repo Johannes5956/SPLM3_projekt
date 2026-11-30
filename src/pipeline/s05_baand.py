@@ -1,16 +1,18 @@
 """Trin 5: ortofotobånd pr. LiDAR-punkt + test af vinduesstørrelse.
 
 Læser (ændres ikke):
-    02data/interim/punktskyer/*.npz + index.csv   fra s03
+    02data/dataset/punktskyer/.../<litra>.npz     fra s03
+    02data/interim/punktskyer_status.csv          fra s03 (hvilke litra har en punktsky)
     02data/raw/orto/*_1km_<N>_<E>.tif             4 bånd (R, G, B, NIR), 12,5 cm
     02data/interim/splits.csv                     fra s04 (kun train + val bruges til testen)
     02data/interim/bevoksninger_vedmasse.gpkg     fra s02 (vedmasse til testen)
     01configs/baandkombinationer.csv              formler for indeks (NDVI osv.)
 
 Skriver:
-    02data/interim/baand/<fil>.npz           pr. punkt og vindue: w1, w3, w5 = [N, 4] uint8 (R,G,B,NIR)
-                                             i samme rækkefølge som punkterne i s03's fil
-    02data/interim/baand/valgt_vindue.json   det vindue, der bruges videre
+    02data/dataset/punktskyer/.../<litra>_baand.npz   pr. punkt og vindue: w1, w3, w5 = [N, 4]
+                                                      uint8 (R,G,B,NIR), samme rækkefølge som
+                                                      punkterne i <litra>.npz
+    02data/dataset/punktskyer/valgt_vindue.json       det vindue, der bruges videre
     03outputs/results/s05_vindue.csv         resultat af vinduestesten
 
 Del 1 - bånd pr. punkt:
@@ -26,7 +28,7 @@ Del 2 - vælg vindue:
     TOLERANCE af den bedste, vælges det mindste. "kun LiDAR" er med som reference,
     så man kan se, hvad båndene tilfører.
 
-Allerede lavede filer springes over. Slet 02data/interim/baand for at lave alt igen
+Allerede lavede filer springes over. Slet *_baand.npz-filerne for at lave dem igen
 (fx hvis VINDUER ændres).
 
 Kør med ▷ i VS Code, eller fra projektmappen:  python -m src.pipeline.s05_baand
@@ -48,7 +50,7 @@ import pandas as pd
 import rasterio
 from rasterio.windows import Window
 
-from src import baand, paths
+from src import baand, paths, stier
 
 VINDUER = [1, 3, 5]
 BLOK = 1024                 # pixels; punkter behandles i blokke for at spare hukommelse
@@ -111,19 +113,17 @@ def sample_stand(X, Y, fliser):
     return out, har
 
 
-def del1(index, fliser):
-    paths.BAAND_DIR.mkdir(parents=True, exist_ok=True)
-    ok = index[index["status"] == "ok"]
-    todo = [r for r in ok.itertuples() if not (paths.BAAND_DIR / r.fil).exists()]
+def del1(ok, fliser):
+    todo = [r for r in ok.itertuples() if not stier.baand_pr_punkt(r).exists()]
     print(f"Del 1: {len(ok)} bevoksninger, {len(ok) - len(todo)} allerede lavet, {len(todo)} skal laves")
     t0, mangler = time.time(), 0
     for i, r in enumerate(todo, 1):
-        with np.load(paths.PUNKTSKYER / r.fil) as d:
+        with np.load(stier.punktsky(r)) as d:
             X = d["xyz"][:, 0].astype(np.float64) + d["centrum"][0]
             Y = d["xyz"][:, 1].astype(np.float64) + d["centrum"][1]
         v, har = sample_stand(X, Y, fliser)
         mangler += int((~har).sum())
-        np.savez_compressed(paths.BAAND_DIR / r.fil, har_orto=har, vinduer=np.array(VINDUER),
+        np.savez_compressed(stier.baand_pr_punkt(r), har_orto=har, vinduer=np.array(VINDUER),
                             **{f"w{w}": v[w] for w in VINDUER})
         if i % 100 == 0 or i == len(todo):
             print(f"  [{i}/{len(todo)}] {time.time() - t0:.0f}s")
@@ -132,13 +132,15 @@ def del1(index, fliser):
 
 
 # ------------------------------------------------------------------ del 2: vælg vindue
-def stand_features(fil, komb):
-    """LiDAR-features og bånd-features pr. vindue for én bevoksning."""
-    with np.load(paths.PUNKTSKYER / fil) as d:
+def stand_features(row, komb):
+    """LiDAR-features og bånd-features pr. vindue for én litra."""
+    with np.load(stier.punktsky(row)) as d:
         z = d["xyz"][:, 2]
-    with np.load(paths.BAAND_DIR / fil) as b:
+    with np.load(stier.baand_pr_punkt(row)) as b:
         bands = {w: b[f"w{w}"] for w in VINDUER}
         har = b["har_orto"]
+    if har.sum() < MIN_KRONE_PUNKTER:
+        return None                          # (næsten) intet ortofoto under litraen
     krone = (z >= KRONE_HOEJDE) & har
     if krone.sum() < MIN_KRONE_PUNKTER:
         krone = har
@@ -175,23 +177,27 @@ def cv_rrmse(X, y_log, folds):
     return 100 * np.sqrt(np.mean((pred - y) ** 2)) / y.mean()
 
 
-def del2(index):
+def del2(ok):
     splits = pd.read_csv(paths.SPLIT_TABEL)
-    bev = gpd.read_file(paths.BEVOKSNINGER_V, layer="bevoksninger")[["bevoksning_id", "vedmasse_m3ha"]]
-    d = (index[index["status"] == "ok"][["bevoksning_id", "fil"]]
-         .merge(splits[["bevoksning_id", "split", "omraade_split"]], on="bevoksning_id")
-         .merge(bev, on="bevoksning_id"))
+    d = ok.merge(splits[["bevoksning_id", "split", "omraade_split"]], on="bevoksning_id")
     d = d[d["split"].isin(["train", "val"]) & (d["vedmasse_m3ha"] > 0)].reset_index(drop=True)
     print(f"Del 2: vinduestest på {len(d)} bevoksninger i train + val "
           f"({d['omraade_split'].nunique()} områder)")
 
     komb = baand.load()
-    lidar_rows, w_rows = [], {w: [] for w in VINDUER}
-    for r in d.itertuples():
-        lidar, per_w = stand_features(r.fil, komb)
+    lidar_rows, w_rows, brugt = [], {w: [] for w in VINDUER}, []
+    for i, r in enumerate(d.itertuples()):
+        f = stand_features(r, komb)
+        if f is None:
+            continue
+        lidar, per_w = f
+        brugt.append(i)
         lidar_rows.append(lidar)
         for w in VINDUER:
             w_rows[w].append(per_w[w])
+    if len(brugt) < len(d):
+        print(f"  {len(d) - len(brugt)} litra uden ortofoto er sprunget over")
+    d = d.iloc[brugt].reset_index(drop=True)
     L = pd.DataFrame(lidar_rows).to_numpy(float)
     y_log = np.log(d["vedmasse_m3ha"].to_numpy())
     folds = group_folds(d["omraade_split"].to_numpy())
@@ -223,11 +229,14 @@ def del2(index):
 
 # ------------------------------------------------------------------ main
 def main():
-    index = pd.read_csv(paths.PUNKTSKY_INDEX)
-    del1(index, orto_fliser())
+    status = pd.read_csv(paths.PUNKTSKY_STATUS)
+    bev = gpd.read_file(paths.BEVOKSNINGER_V, layer="bevoksninger")
+    ok = (bev[["bevoksning_id", "kommune", "plantage", "litra", "vedmasse_m3ha"]]
+          .merge(status.loc[status["status"] == "ok", ["bevoksning_id"]], on="bevoksning_id"))
+    del1(ok, orto_fliser())
     paths.RESULTS.mkdir(parents=True, exist_ok=True)
-    del2(index)
-    print(f"\nGemt: {paths.BAAND_DIR}")
+    del2(ok)
+    print(f"\nGemt: *_baand.npz i {paths.PUNKTSKYER}")
     print(f"Gemt: {paths.VALGT_VINDUE}")
     print(f"Gemt: {paths.RESULTS / 's05_vindue.csv'}")
 

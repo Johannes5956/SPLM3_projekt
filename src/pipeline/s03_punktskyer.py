@@ -5,8 +5,8 @@ Læser (ændres ikke):
     02data/raw/lidar/PUNKTSKY_1km_<N>_<E>.laz   DHM-punktsky, EPSG:25832
 
 Skriver:
-    02data/interim/punktskyer/<fil>.npz          én fil pr. bevoksning
-    02data/interim/punktskyer/index.csv          bevoksning_id -> fil, antal punkter, status
+    02data/dataset/punktskyer/<kommune>/<plantage>/<litra>.npz   én fil pr. litra
+    02data/interim/punktskyer_status.csv         antal punkter og status pr. litra
 
 Fremgangsmåde for hver 1 km-flise:
     1. Læs flisen i bidder og behold klasse 2 (terræn) og 3-5 (vegetation).
@@ -24,7 +24,7 @@ Indhold i hver .npz:
     areal_ha, centrum
 
 Bevoksninger, hvor en nødvendig flise mangler eller står under
-lidar_fliser_udeluk i 01configs/omraader.yaml, springes over (status i index.csv),
+lidar_fliser_udeluk i 01configs/omraader.yaml, springes over (status i punktskyer_status.csv),
 så der aldrig gemmes halve punktskyer. Allerede lavede filer springes over;
 slet en .npz (eller hele mappen) for at lave den igen.
 
@@ -47,7 +47,7 @@ from pathlib import Path
 # Gør det muligt også at køre filen direkte (▷ i VS Code), ikke kun med python -m
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
-from src import omraader, paths
+from src import omraader, paths, stier
 
 KLASSER = (2, 3, 4, 5)          # terræn, lav, mellem og høj vegetation
 DTM_CELLE = 1.0                 # m
@@ -57,7 +57,7 @@ CHUNK = 5_000_000
 SEED = 0
 TILE = re.compile(r"PUNKTSKY_1km_(\d+)_(\d+)\.laz$", re.IGNORECASE)
 
-PARTS = paths.PUNKTSKYER / "_dele"
+PARTS = paths.INTERIM / "punktskyer_dele"      # midlertidige dele; slettes til sidst
 FIELDS = ["x", "y", "z", "intensity", "return_number", "number_of_returns",
           "classification", "red", "green", "blue"]
 
@@ -157,8 +157,10 @@ def merge(stand, rng):
     rgb = np.column_stack([pts["red"], pts["green"], pts["blue"]])
     if rgb.max() > 255:                        # nogle filer gemmer farve i 16 bit
         rgb = rgb // 256
+    ud = stier.punktsky(stand)
+    ud.parent.mkdir(parents=True, exist_ok=True)
     np.savez_compressed(
-        paths.PUNKTSKYER / f"{stand.fil}.npz",
+        ud,
         xyz=xyz,
         intensity=pts["intensity"].astype(np.uint16),
         return_number=pts["return_number"].astype(np.uint8),
@@ -190,9 +192,8 @@ def main():
         if available.pop(t, None) is not None:
             print(f"Udelukket via omraader.yaml: flise {t[0]}_{t[1]}")
     bev["mangler"] = bev["tiles"].apply(lambda t: sorted(t - available.keys()))
-    paths.PUNKTSKYER.mkdir(parents=True, exist_ok=True)
-    PARTS.mkdir(exist_ok=True)
-    done = bev["fil"].apply(lambda f: (paths.PUNKTSKYER / f"{f}.npz").exists())
+    PARTS.mkdir(parents=True, exist_ok=True)
+    done = bev.apply(lambda r: stier.punktsky(r).exists(), axis=1)
     todo = bev[~done & (bev["mangler"].str.len() == 0)]
     tiles = sorted(set().union(*todo["tiles"])) if len(todo) else []
 
@@ -216,7 +217,7 @@ def main():
     # index over alle bevoksninger (også tidligere kørsler)
     rows = []
     for s in bev.itertuples():
-        f = paths.PUNKTSKYER / f"{s.fil}.npz"
+        f = stier.punktsky(s)
         if s.mangler:
             status, n_pts, n_tot = "mangler LiDAR: " + ";".join(f"{a}_{b}" for a, b in s.mangler), 0, 0
         elif f.exists():
@@ -228,11 +229,11 @@ def main():
             status = "ok"
         else:
             status, n_pts, n_tot = "ingen punkter", 0, 0
-        rows.append({"bevoksning_id": s.bevoksning_id, "fil": f.name if status == "ok" else "",
+        rows.append({"bevoksning_id": s.bevoksning_id,
                      "kommune": s.kommune, "n_punkter": n_pts, "n_total": n_tot,
                      "punkter_pr_m2": n_tot / (s.areal_ha * 10_000), "status": status})
     index = pd.DataFrame(rows)
-    index.to_csv(paths.PUNKTSKY_INDEX, index=False)
+    index.to_csv(paths.PUNKTSKY_STATUS, index=False)
 
     print()
     print(index.groupby(["kommune", index["status"].str.split(":").str[0]]).size().to_string())
@@ -240,6 +241,7 @@ def main():
     if len(ok):
         print("Punkter pr. m² (5/50/95 %):", np.percentile(ok["punkter_pr_m2"], [5, 50, 95]).round(1))
     print(f"Gemt: {paths.PUNKTSKYER}  ({time.time() - t0:.0f}s)")
+    print(f"Gemt: {paths.PUNKTSKY_STATUS}")
 
 
 if __name__ == "__main__":
