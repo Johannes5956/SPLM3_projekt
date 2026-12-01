@@ -1,0 +1,23 @@
+# Augmentering af train-data. Bruges af s08_augment_plan.py, som laver en fast
+# plan (02data/dataset/augment_plan.csv) med 8 varianter pr. train-litra.
+# Sæt laast: true, når planen er lavet. Så laves den aldrig om, og alle modeller
+# og alle kørsler bruger præcis de samme varianter.
+#
+# De 8 varianter er ens for punktskyer og ortofoto:
+#   0: 0°   1: 90°   2: 180°   3: 270°        (ikke spejlet; variant 0 = originalen)
+#   4: 0°   5: 90°   6: 180°   7: 270°        (spejlet øst-vest først, så roteret mod uret)
+# Val og test augmenteres aldrig.
+
+laast: true
+seed: 0
+
+# Hvordan varianterne bruges under træning:
+#   en_pr_epoke: epoke e bruger variant e % 8 (samme træningstid som uden augmentering)
+brug: en_pr_epoke
+
+punktsky:
+  jitter_m: 0.02        # standardafvigelse på støj lagt på x, y og z (m). 0 = ingen
+
+orto:
+  lys_pct: 5            # lysændring pr. bånd: faktor mellem 1 - 5 % og 1 + 5 %. 0 = ingen
+  udsnit_px: 256        # udsnittets side i pixels (256 px = 32 m ved 12,5 cm)

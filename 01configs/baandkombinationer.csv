@@ -1,10 +1,10 @@
-navn,formel,beskrivelse
-R,R,Rød (bånd 1)
-G,G,Grøn (bånd 2)
-B,B,Blå (bånd 3)
-NIR,NIR,Nær-infrarød (bånd 4)
-NDVI,(NIR - R) / (NIR + R),Vegetationsindeks; høj for levende vegetation
-GNDVI,(NIR - G) / (NIR + G),Som NDVI men med grøn; mindre følsom over for jordbund
-SR,NIR / R,Simple ratio; NIR i forhold til rød
-NDWI,(G - NIR) / (G + NIR),Vandindeks; høj for vand og fugtige flader
-ExG,2*G - R - B,Excess green; kun synlige bånd
+navn,formel,skala,beskrivelse
+R,R,255,Rød (bånd 1)
+G,G,255,Grøn (bånd 2)
+B,B,255,Blå (bånd 3)
+NIR,NIR,255,Nær-infrarød (bånd 4)
+NDVI,(NIR - R) / (NIR + R),1,Vegetationsindeks; høj for levende vegetation
+GNDVI,(NIR - G) / (NIR + G),1,Som NDVI men med grøn; mindre følsom over for jordbund
+SR,NIR / R,1,Simple ratio; NIR i forhold til rød
+NDWI,(G - NIR) / (G + NIR),1,Vandindeks; høj for vand og fugtige flader
+ExG,2*G - R - B,255,Excess green; kun synlige bånd

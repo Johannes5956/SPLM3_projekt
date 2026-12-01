@@ -24,6 +24,7 @@ CONFIGS = ROOT / "01configs"
 OMRAADER = CONFIGS / "omraader.yaml"             # alle områder: med / udeluk
 BAAND_KOMB = CONFIGS / "baandkombinationer.csv"  # bånd og indeks (formler)
 SPLITS = CONFIGS / "splits.yaml"                 # train/val/test pr. område (s04)
+AUGMENTATION = CONFIGS / "augmentation.yaml"     # indstillinger for augmentering (s08)
 DATA = ROOT / "02data"
 OUTPUTS = ROOT / "03outputs"
 
@@ -51,6 +52,7 @@ LABELS = DATASET / "labels.gpkg"                      # s07: én række pr. litr
 PUNKTSKYER = DATASET / "punktskyer"                   # s03 (+ s05's _baand.npz)
 ORTO_LITRA = DATASET / "orto"                         # s06: bånd klippet pr. litra
 VALGT_VINDUE = PUNKTSKYER / "valgt_vindue.json"       # s05: vindue til bånd pr. punkt
+AUGMENT_PLAN = DATASET / "augment_plan.csv"           # s08: de 8 varianter pr. train-litra
 
 # ---- output ----
 RESULTS = OUTPUTS / "results"
