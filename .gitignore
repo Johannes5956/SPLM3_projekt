@@ -28,3 +28,4 @@ grovsortering/**
 !03outputs/**/
 !03outputs/**/.gitkeep
 !03outputs/results/*.csv
+.venv-gpu/
