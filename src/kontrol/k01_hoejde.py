@@ -126,7 +126,7 @@ def main():
     axes[0].set_ylabel("LiDAR-højde (m)")
     axes[0].legend(loc="upper left")
     fig.tight_layout()
-    fig.savefig(paths.FIGURES / "k01_hoejde.png", dpi=150)
+    fig.savefig(paths.FIGURES / "k01_hoejde.png", dpi=150, bbox_inches="tight", pad_inches=0.1)
 
     # 4) rapport
     print()
