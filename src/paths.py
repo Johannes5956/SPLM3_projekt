@@ -25,6 +25,7 @@ OMRAADER = CONFIGS / "omraader.yaml"             # alle områder: med / udeluk
 BAAND_KOMB = CONFIGS / "baandkombinationer.csv"  # bånd og indeks (formler)
 SPLITS = CONFIGS / "splits.yaml"                 # train/val/test pr. område (s04)
 AUGMENTATION = CONFIGS / "augmentation.yaml"     # indstillinger for augmentering (s08)
+MODELLER = CONFIGS / "modeller"                  # én yaml pr. model (fx pointnext_s.yaml)
 DATA = ROOT / "02data"
 OUTPUTS = ROOT / "03outputs"
 

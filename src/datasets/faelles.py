@@ -4,6 +4,7 @@ Begge datasæt læser 02data/dataset/labels.gpkg (labels, split og stier) og
 02data/dataset/augment_plan.csv (de 8 varianter). Kun train augmenteres.
 """
 import zlib
+from types import SimpleNamespace
 
 import geopandas as gpd
 import numpy as np
@@ -49,7 +50,8 @@ class Plan:
         self.brug = cfg.get("brug", "en_pr_epoke")
         self.cfg = cfg
         p = pd.read_csv(paths.AUGMENT_PLAN)
-        self.rows = {(r.bevoksning_id, int(r.variant)): r for r in p.itertuples(index=False)}
+        # SimpleNamespace (ikke itertuples) så Plan kan sendes til DataLoader-arbejdere på Windows (spawn)
+        self.rows = {(r["bevoksning_id"], int(r["variant"])): SimpleNamespace(**r) for r in p.to_dict("records")}
 
     def variant(self, epoke):
         if self.brug != "en_pr_epoke":

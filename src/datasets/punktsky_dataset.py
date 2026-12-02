@@ -1,11 +1,16 @@
 """Datasæt med punktskyer pr. litra, til PointNet++/PointNeXt.
 
     ds = PunktskyDataset("train", n_punkter=4096, features=["xyz", "intensitet"])
+    ds = PunktskyDataset("train", taethed_pr_m2=1.0, min_punkter=1024)   # antal følger arealet
     ds.set_epoke(3)            # train: epoke 3 bruger variant 3 fra augment_plan.csv
     x = ds[0]                  # dict med punkter, target, maske, art, id
 
+Antal punkter pr. litra:
+    taethed_pr_m2 = None   altid n_punkter
+    taethed_pr_m2 = d      max(round(d * areal i m²), min_punkter), dvs. samme tæthed i alle litra
+
 Returnerer pr. litra:
-    punkter  [n_punkter, 3 + F] float32   x, y (m, relativt til centrum), z (m over terræn) + features
+    punkter  [n, 3 + F] float32         x, y (m, relativt til centrum), z (m over terræn) + features
     target   [T] float32                  fx vedmasse, højde, diameter (0 hvis mangler)
     maske    [T] float32                  1 = target findes, 0 = mangler
     art      [8] float32                  andel af hver artsgruppe
@@ -32,8 +37,10 @@ from src.datasets import faelles
 
 
 class PunktskyDataset(Dataset):
-    def __init__(self, split, n_punkter=4096, features=("xyz",), targets=faelles.TARGETS):
+    def __init__(self, split, n_punkter=4096, features=("xyz",), targets=faelles.TARGETS,
+                 taethed_pr_m2=None, min_punkter=1024):
         self.split, self.n, self.targets = split, n_punkter, list(targets)
+        self.taethed, self.min_punkter = taethed_pr_m2, min_punkter
         self.features = [f for f in features if f != "xyz"]
         self.rows = faelles.labels(split, "punktsky", self.targets)
         self.plan = faelles.Plan() if split == "train" else None
@@ -48,6 +55,12 @@ class PunktskyDataset(Dataset):
 
     def __len__(self):
         return len(self.rows)
+
+    def antal(self, row):
+        """Antal punkter til denne litra."""
+        if self.taethed is None:
+            return self.n
+        return max(int(round(self.taethed * row.areal_ha * 1e4)), self.min_punkter)
 
     def _features(self, row, idx):
         cols = []
@@ -70,17 +83,19 @@ class PunktskyDataset(Dataset):
         return np.concatenate(cols, axis=1).astype(np.float32) if cols else None
 
     def __getitem__(self, i):
+        # i kan være (indeks, epoke) fra en sampler, så faste DataLoader-arbejdere kender epoken
+        i, epoke = i if isinstance(i, tuple) else (i, self.epoke)
         row = self.rows.iloc[i]
         with np.load(paths.DATASET / row.punktsky) as d:
             xyz = d["xyz"]
         if self.plan:
-            p = self.plan.row(row.bevoksning_id, self.plan.variant(self.epoke))
+            p = self.plan.row(row.bevoksning_id, self.plan.variant(epoke))
             rng = np.random.default_rng(p.seed)
-            idx = augment.sample_punkter(len(xyz), self.n, rng)
+            idx = augment.sample_punkter(len(xyz), self.antal(row), rng)
             pts = augment.punktsky(xyz[idx], p.rot90, p.spejl, self.jitter, rng)
         else:
             rng = np.random.default_rng(faelles.fast_seed(row.bevoksning_id))
-            idx = augment.sample_punkter(len(xyz), self.n, rng)
+            idx = augment.sample_punkter(len(xyz), self.antal(row), rng)
             pts = xyz[idx].astype(np.float32)
 
         feat = self._features(row, idx)
