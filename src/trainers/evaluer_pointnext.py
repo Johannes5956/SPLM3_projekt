@@ -1,9 +1,9 @@
 """Evaluerer en gemt PointNeXt-kørsel: forudsigelser og metrikker for val og test.
 
 Kør fra projektmappen:
-    python src/trainers/evaluer_punktsky.py 03outputs/results/pointnext_s/<kørsel>
-    python src/trainers/evaluer_punktsky.py <kørsel> --model seneste
-    python src/trainers/evaluer_punktsky.py <kørsel> --bn-pr-litra     # kørsler med BatchNorm i encoderen
+    python src/trainers/evaluer_pointnext.py 03outputs/results/pointnext_s/<kørsel>
+    python src/trainers/evaluer_pointnext.py <kørsel> --model seneste
+    python src/trainers/evaluer_pointnext.py <kørsel> --bn-pr-litra     # kørsler med BatchNorm i encoderen
 
 --bn-pr-litra: modeller trænet med BatchNorm i encoderen (før norm: ln) så under træning
 hver litra normaliseret med sine egne tal. Med flaget bruges samme normalisering ved
@@ -26,7 +26,7 @@ from torch.utils.data import DataLoader  # noqa: E402
 
 from src.datasets.punktsky_dataset import PunktskyDataset  # noqa: E402
 from src.models.pointnext import PointNextRegressor, load_cfg  # noqa: E402
-from src.trainers.train_punktsky import EpokeSampler, evaluer, saml  # noqa: E402
+from src.trainers.train_pointnext import EpokeSampler, evaluer, saml  # noqa: E402
 
 
 def bn_pr_litra(encoder):

@@ -1,12 +1,12 @@
 """Træner PointNeXt (model 1): vedmasse (m³/ha) pr. litra fra LiDAR-punktskyer.
 
 Kør fra projektmappen:
-    python src/trainers/train_punktsky.py                     # 01configs/modeller/pointnext_s.yaml
-    python src/trainers/train_punktsky.py --config 01configs/modeller/andet.yaml
-    python src/trainers/train_punktsky.py --hurtig            # 2 epoker på få litra + tidsestimat for fuld kørsel
+    python src/trainers/train_pointnext.py                     # 01configs/modeller/pointnext_s.yaml
+    python src/trainers/train_pointnext.py --config 01configs/modeller/andet.yaml
+    python src/trainers/train_pointnext.py --hurtig            # 2 epoker på få litra + tidsestimat for fuld kørsel
 
 Ctrl+C stopper træningen pænt: modellen gemmes, og val og test evalueres med bedste.pt.
-En gemt kørsel kan evalueres igen med src/trainers/evaluer_punktsky.py.
+En gemt kørsel kan evalueres igen med src/trainers/evaluer_pointnext.py.
 
 Opsætning (alt står i configen):
     data      samme punkttæthed i alle litra; augmentering fra augment_plan.csv (kun train)

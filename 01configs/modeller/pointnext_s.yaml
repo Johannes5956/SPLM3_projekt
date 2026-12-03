@@ -1,5 +1,5 @@
 # Model 1: PointNeXt-S, regression af vedmasse (m³/ha) pr. litra fra LiDAR-punktskyer.
-# Køres med:  python src/trainers/train_punktsky.py --config 01configs/modeller/pointnext_s.yaml
+# Køres med:  python src/trainers/train_pointnext.py --config 01configs/modeller/pointnext_s.yaml
 #
 # Afsnittet "model" er i OpenPoints' eget format (som PointNeXt' cfgs/modelnet40ply2048/pointnext-s.yaml).
 # Linjer markeret ÆNDRET afviger fra PointNeXt' standard.
