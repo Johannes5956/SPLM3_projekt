@@ -39,7 +39,9 @@ model:
     act_args:
       act: relu
     norm_args:
-      norm: bn
+      norm: ln              # ÆNDRET: LayerNorm (standard: bn). Encoderen kører én litra ad gangen, og BatchNorm
+                            # ville da normalisere med litraens egne tal under træning, men et gennemsnit ved eval.
+                            # LayerNorm opfører sig ens i træning og eval.
   cls_args:
     NAME: ClsHead
     num_classes: 1          # ÆNDRET: 1 output (regression)
@@ -50,7 +52,7 @@ model:
 traening:
   seed: 0
   epoker: 96                # multiplum af 8 (augmentation: én variant pr. epoke). Juster efter --hurtig-estimatet
-  val_hver: 4               # val hver 4. epoke (og altid sidste)
+  val_hver: 8               # val hver 8. epoke (og altid sidste)
   amp: true                 # bfloat16 mixed precision: hurtigere og mindre GPU-hukommelse
   batch: 16
   lr: 0.001

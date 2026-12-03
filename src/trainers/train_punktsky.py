@@ -5,11 +5,14 @@ Kør fra projektmappen:
     python src/trainers/train_punktsky.py --config 01configs/modeller/andet.yaml
     python src/trainers/train_punktsky.py --hurtig            # 2 epoker på få litra + tidsestimat for fuld kørsel
 
+Ctrl+C stopper træningen pænt: modellen gemmes, og val og test evalueres med bedste.pt.
+En gemt kørsel kan evalueres igen med src/trainers/evaluer_punktsky.py.
+
 Opsætning (alt står i configen):
     data      samme punkttæthed i alle litra; augmentering fra augment_plan.csv (kun train)
     model     OpenPoints' PointNeXt (BaseCls) med 1 output
     target    standardiseret med middel og spredning fra train; loss = smoothl1 (Huber)
-    træning   AdamW + cosine; val hver epoke; bedste model = laveste val-RMSE
+    træning   AdamW + cosine; val hver <val_hver>. epoke; bedste model = laveste val-RMSE
 
 Skriver til 03outputs/results/<navn>/<dato_tid>/:
     config.yaml          kopi af den brugte config
@@ -117,6 +120,28 @@ def forudsig(model, loader, dev, z_skala, mid, spr, amp=False):
     return pd.DataFrame(rows)
 
 
+def evaluer(model, ck_fil, ud, val_dl, test_dl, val_ds, test_ds, dev, z_skala, amp):
+    """Forudsiger val og test med modellen i ck_fil og skriver forudsigelser.csv + metrikker.csv i ud."""
+    ck = torch.load(ck_fil, map_location=dev)
+    model.load_state_dict(ck["model"], strict=False)   # strict=False: også BN-modeller med normalisering pr. litra
+    mid, spr = ck["mid"], ck["spr"]
+    info = pd.concat([val_ds.rows, test_ds.rows])[["bevoksning_id", "kommune", "split"]]
+    fu = pd.concat([forudsig(model, val_dl, dev, z_skala, mid, spr, amp),
+                    forudsig(model, test_dl, dev, z_skala, mid, spr, amp)])
+    fu = info.merge(fu, on="bevoksning_id", how="inner")
+    fu.to_csv(ud / "forudsigelser.csv", index=False)
+    rows = []
+    for split, g in fu.groupby("split"):
+        rows.append({"split": split, "kommune": "alle", **metrikker(g.sand, g.forudsagt)})
+        for k, gk in g.groupby("kommune"):
+            rows.append({"split": split, "kommune": k, **metrikker(gk.sand, gk.forudsagt)})
+    met = pd.DataFrame(rows)
+    met.to_csv(ud / "metrikker.csv", index=False)
+    print(f"\nModel: {Path(ck_fil).name} (epoke {ck['epoke']})")
+    print(met.round(3).to_string(index=False))
+    return met
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default=str(paths.MODELLER / "pointnext_s.yaml"))
@@ -175,79 +200,74 @@ def main():
         torch.save({"model": model.state_dict(), "epoke": epoke, "mid": mid, "spr": spr,
                     "config": str(args.config)}, ud / fil)
 
-    log, bedste = [], np.inf
-    for e in range(epoker):
-        t0 = time.time()
-        torch.cuda.reset_peak_memory_stats()
-        train_s.set_epoke(e)
-        model.train()
-        tab, n, t_data = 0.0, 0, 0.0
-        tv = time.time()
-        for batch in train_dl:
-            t_data += time.time() - tv                 # tid brugt på at vente på data
-            pos, x = til_model(batch, dev, d.z_skala_m)
-            y = torch.stack([b["target"][0] for b in batch]).to(dev)
-            m = torch.stack([b["maske"][0] for b in batch]).to(dev)
-            with torch.autocast("cuda", dtype=torch.bfloat16, enabled=amp):
-                pred = model(pos, x)
-            loss = (loss_fn(pred.float(), (y - mid) / spr, reduction="none") * m).sum() / m.sum().clamp(min=1)
-            opt.zero_grad(set_to_none=True)
-            loss.backward()
-            torch.nn.utils.clip_grad_norm_(model.parameters(), float(t.grad_clip))
-            opt.step()
-            tab += loss.item() * len(batch)
-            n += len(batch)
+    log, bedste, stoppet, e = [], np.inf, False, -1
+    try:
+        for e in range(epoker):
+            t0 = time.time()
+            torch.cuda.reset_peak_memory_stats()
+            train_s.set_epoke(e)
+            model.train()
+            tab, n, t_data = 0.0, 0, 0.0
             tv = time.time()
-        t_train = time.time() - t0
+            for batch in train_dl:
+                t_data += time.time() - tv                 # tid brugt på at vente på data
+                pos, x = til_model(batch, dev, d.z_skala_m)
+                y = torch.stack([b["target"][0] for b in batch]).to(dev)
+                m = torch.stack([b["maske"][0] for b in batch]).to(dev)
+                with torch.autocast("cuda", dtype=torch.bfloat16, enabled=amp):
+                    pred = model(pos, x)
+                loss = (loss_fn(pred.float(), (y - mid) / spr, reduction="none") * m).sum() / m.sum().clamp(min=1)
+                opt.zero_grad(set_to_none=True)
+                loss.backward()
+                torch.nn.utils.clip_grad_norm_(model.parameters(), float(t.grad_clip))
+                opt.step()
+                tab += loss.item() * len(batch)
+                n += len(batch)
+                tv = time.time()
+            t_train = time.time() - t0
 
-        lr = opt.param_groups[0]["lr"]
-        sched.step()
-        mv, ny_bedste, t_val = {"rmse": np.nan, "r2": np.nan, "bias": np.nan}, False, 0.0
-        if (e + 1) % val_hver == 0 or e == epoker - 1:
-            tv = time.time()
-            v = forudsig(model, val_dl, dev, d.z_skala_m, mid, spr, amp)
-            t_val = time.time() - tv
-            mv = metrikker(v.sand, v.forudsagt)
-            ny_bedste = mv["rmse"] < bedste
-            if ny_bedste:
-                bedste = mv["rmse"]
-                gem("bedste.pt", e)
-        gb = torch.cuda.max_memory_allocated() / 1e9
-        log.append({"epoke": e, "variant": e % 8, "lr": lr, "train_loss": tab / max(n, 1),
-                    "val_rmse": mv["rmse"], "val_r2": mv["r2"], "val_bias": mv["bias"],
-                    "sek_train": t_train, "sek_data": t_data, "sek_val": t_val, "gpu_gb": gb})
-        pd.DataFrame(log).to_csv(ud / "log.csv", index=False)
-        val_txt = f"val RMSE {mv['rmse']:6.1f}  R² {mv['r2']:5.3f}  bias {mv['bias']:+6.1f}" if t_val else "val -"
-        print(f"epoke {e:3d}  loss {tab / max(n, 1):.4f}  {val_txt}  train {t_train:4.0f} s "
-              f"(heraf data {t_data:3.0f} s)  val {t_val:3.0f} s  GPU {gb:4.1f} GB" + ("  *" if ny_bedste else ""))
-    gem("seneste.pt", epoker - 1)
+            lr = opt.param_groups[0]["lr"]
+            sched.step()
+            mv, ny_bedste, t_val = {"rmse": np.nan, "r2": np.nan, "bias": np.nan}, False, 0.0
+            if (e + 1) % val_hver == 0 or e == epoker - 1:
+                tv = time.time()
+                v = forudsig(model, val_dl, dev, d.z_skala_m, mid, spr, amp)
+                t_val = time.time() - tv
+                mv = metrikker(v.sand, v.forudsagt)
+                ny_bedste = mv["rmse"] < bedste
+                if ny_bedste:
+                    bedste = mv["rmse"]
+                    gem("bedste.pt", e)
+            gb = torch.cuda.max_memory_allocated() / 1e9
+            log.append({"epoke": e, "variant": e % 8, "lr": lr, "train_loss": tab / max(n, 1),
+                        "val_rmse": mv["rmse"], "val_r2": mv["r2"], "val_bias": mv["bias"],
+                        "sek_train": t_train, "sek_data": t_data, "sek_val": t_val, "gpu_gb": gb})
+            pd.DataFrame(log).to_csv(ud / "log.csv", index=False)
+            val_txt = f"val RMSE {mv['rmse']:6.1f}  R² {mv['r2']:5.3f}  bias {mv['bias']:+6.1f}" if t_val else "val -"
+            print(f"epoke {e:3d}  loss {tab / max(n, 1):.4f}  {val_txt}  train {t_train:4.0f} s "
+                  f"(heraf data {t_data:3.0f} s)  val {t_val:3.0f} s  GPU {gb:4.1f} GB" + ("  *" if ny_bedste else ""))
+    except KeyboardInterrupt:
+        stoppet = True
+        print(f"\nStoppet med Ctrl+C under epoke {e}. Gemmer og evaluerer ...")
+    gem("seneste.pt", e)
 
-    if args.hurtig:                                    # sidste epoke (ingen opstart af arbejdere)
-        pr_train, pr_val = t_train / max(n, 1), t_val / max(len(va), 1)
-        ep = int(t.epoker)
-        vh = int(t.get("val_hver", 1))
-        timer = ep * (pr_train * len(train_ds) + pr_val * len(val_ds) / vh) / 3600
+    if args.hurtig and not stoppet:                    # estimat ud fra antal punkter (tiden følger punkterne)
+        pkt = lambda ds, ix: sum(ds.antal(ds.rows.iloc[i]) for i in ix)  # noqa: E731
+        pr_tr = t_train / max(pkt(train_ds, tr), 1)
+        pr_va = t_val / max(pkt(val_ds, va), 1)
+        ep, vh = int(t.epoker), int(t.get("val_hver", 1))
+        alle_tr, alle_va = pkt(train_ds, range(len(train_ds))), pkt(val_ds, range(len(val_ds)))
+        timer = ep * (pr_tr * alle_tr + pr_va * alle_va / vh) / 3600
         print(f"\nEstimat for fuld kørsel ({ep} epoker, val hver {vh}.): ca. {timer:.1f} timer "
-              f"({pr_train:.2f} s pr. train-litra, {pr_val:.2f} s pr. val-litra)")
+              f"(ca. {pr_tr * alle_tr / 60:.1f} min træning pr. epoke, {pr_va * alle_va / 60:.1f} min pr. val)")
 
-    # ---- evaluering med bedste model
-    ck = torch.load(ud / "bedste.pt", map_location=dev)
-    model.load_state_dict(ck["model"])
-    info = pd.concat([val_ds.rows, test_ds.rows])[["bevoksning_id", "kommune", "split"]]
-    fu = pd.concat([forudsig(model, val_dl, dev, d.z_skala_m, mid, spr, amp),
-                    forudsig(model, test_dl, dev, d.z_skala_m, mid, spr, amp)])
-    fu = info.merge(fu, on="bevoksning_id", how="inner")
-    fu.to_csv(ud / "forudsigelser.csv", index=False)
-
-    rows = []
-    for split, g in fu.groupby("split"):
-        rows.append({"split": split, "kommune": "alle", **metrikker(g.sand, g.forudsagt)})
-        for k, gk in g.groupby("kommune"):
-            rows.append({"split": split, "kommune": k, **metrikker(gk.sand, gk.forudsagt)})
-    met = pd.DataFrame(rows)
-    met.to_csv(ud / "metrikker.csv", index=False)
-    print(f"\nBedste epoke: {ck['epoke']}")
-    print(met.round(3).to_string(index=False))
+    # ---- evaluering. Efter Ctrl+C er DataLoader-arbejderne stoppet, så der læses uden arbejdere.
+    if stoppet:
+        lad0 = dict(collate_fn=saml, num_workers=0)
+        val_dl = DataLoader(val_ds, batch_size=int(t.batch), sampler=EpokeSampler(va, False, 0), **lad0)
+        test_dl = DataLoader(test_ds, batch_size=int(t.batch), sampler=EpokeSampler(te, False, 0), **lad0)
+    ck_fil = ud / "bedste.pt" if (ud / "bedste.pt").exists() else ud / "seneste.pt"
+    evaluer(model, ck_fil, ud, val_dl, test_dl, val_ds, test_ds, dev, d.z_skala_m, amp)
 
 
 if __name__ == "__main__":
