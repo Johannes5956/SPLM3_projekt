@@ -1,0 +1,1423 @@
+bevoksning_id,kommune,omraade,art_hoved,aargang,hoejde_m,tophoejde,diff_m
+holstebro|Tvis_kloster_moelle|2j,holstebro,Tvis_kloster_moelle,fyr,2023.0,1.23,14.2,12.98
+holstebro|Raasted_plantage|2e,holstebro,Raasted_plantage,fyr,1987.8,2.18,15.1,12.92
+aarhus|216b,aarhus,aarhus,andet_løv,1998.0,12.4,25.2,12.8
+aarhus|7i,aarhus,aarhus,bøg,1824.0,32.0,19.23,-12.77
+aarhus|198e,aarhus,aarhus,bøg,1990.0,12.5,25.1,12.6
+aarhus|184a,aarhus,aarhus,eg,2007.0,7.1,19.7,12.6
+aarhus|199d,aarhus,aarhus,lærk,2000.0,13.9,26.48,12.58
+aarhus|123a,aarhus,aarhus,andet_løv,1999.0,15.6,28.14,12.54
+aarhus|171c,aarhus,aarhus,bøg,1999.0,8.6,21.07,12.47
+holstebro|Krunderupskoven|1j,holstebro,Krunderupskoven,andet_nål,2024.0,0.5,12.89,12.39
+aarhus|19e,aarhus,aarhus,bøg,1992.0,15.0,27.34,12.34
+aarhus|420e,aarhus,aarhus,bøg,1980.0,14.8,27.14,12.34
+aarhus|92b,aarhus,aarhus,bøg,1950.0,19.5,31.82,12.32
+aarhus|181b,aarhus,aarhus,eg,2010.0,4.8,17.08,12.28
+holstebro|Sahl kommuneplantage|5h,holstebro,Sahl kommuneplantage,eg,2012.0,21.0,8.81,-12.19
+aarhus|122i,aarhus,aarhus,bøg,1986.0,13.0,25.19,12.19
+aarhus|485j,aarhus,aarhus,gran,1955.0,29.4,17.23,-12.17
+aarhus|31e,aarhus,aarhus,bøg,1982.0,16.5,28.65,12.15
+holstebro|Vilhelmsborgskoven|1d,holstebro,Vilhelmsborgskoven,fyr,2022.0,1.0,13.14,12.14
+aarhus|453f,aarhus,aarhus,ædelgran,1982.0,12.9,24.92,12.02
+holstebro|Ulfborg-Vemb plantage|5f,holstebro,Ulfborg-Vemb plantage,gran,1968.0,9.0,21.0,12.0
+aarhus|62b,aarhus,aarhus,ædelgran,1993.0,12.7,24.68,11.98
+aarhus|140h,aarhus,aarhus,bøg,2018.0,2.9,14.8,11.9
+aarhus|58u,aarhus,aarhus,andet_løv,1999.0,13.4,25.22,11.82
+aarhus|544a,aarhus,aarhus,andet_løv,1980.0,21.9,10.13,-11.77
+aarhus|454r,aarhus,aarhus,andet_løv,2007.0,10.9,22.65,11.75
+aarhus|139b,aarhus,aarhus,andet_løv,1992.0,15.8,27.41,11.61
+aarhus|75i,aarhus,aarhus,bøg,1829.0,34.5,22.91,-11.59
+aarhus|45c,aarhus,aarhus,andet_løv,1940.0,25.9,14.43,-11.47
+aarhus|184d,aarhus,aarhus,eg,1996.0,9.8,21.14,11.34
+aarhus|83h,aarhus,aarhus,bøg,1988.0,15.1,26.44,11.34
+aarhus|183g,aarhus,aarhus,bøg,1988.0,14.1,25.44,11.34
+aarhus|182a,aarhus,aarhus,andet_løv,2010.0,5.6,16.93,11.33
+aarhus|58æ,aarhus,aarhus,gran,1999.0,12.9,24.19,11.29
+aarhus|129m,aarhus,aarhus,andet_løv,2000.0,13.6,24.83,11.23
+aarhus|143g,aarhus,aarhus,ædelgran,2003.0,5.7,16.85,11.15
+aarhus|451e,aarhus,aarhus,bøg,1994.0,10.4,21.53,11.13
+aarhus|34i,aarhus,aarhus,bøg,1990.0,12.5,23.6,11.1
+aarhus|141d,aarhus,aarhus,andet_løv,1995.0,16.3,27.38,11.08
+aarhus|48g,aarhus,aarhus,ædelgran,1993.0,14.7,25.76,11.06
+aarhus|132p,aarhus,aarhus,eg,2010.0,4.3,15.32,11.02
+holstebro|Raasted_plantage|3c,holstebro,Raasted_plantage,ædelgran,1998.0,7.2,18.14,10.94
+aarhus|136n,aarhus,aarhus,bøg,1987.0,16.2,27.14,10.94
+holstebro|Tvis_kloster_moelle|5b,holstebro,Tvis_kloster_moelle,andet_løv,2024.0,0.5,11.43,10.93
+aarhus|523a,aarhus,aarhus,andet_løv,1930.0,27.8,16.91,-10.89
+aarhus|132f,aarhus,aarhus,andet_løv,2000.0,14.6,25.49,10.89
+aarhus|454d,aarhus,aarhus,gran,1950.0,29.1,18.23,-10.87
+aarhus|17d,aarhus,aarhus,bøg,1997.0,14.1,24.89,10.79
+aarhus|127o,aarhus,aarhus,eg,1980.0,15.6,26.38,10.78
+aarhus|535a,aarhus,aarhus,bøg,1900.0,31.5,20.76,-10.74
+aarhus|9f,aarhus,aarhus,eg,1990.0,17.9,28.64,10.74
+aarhus|198d,aarhus,aarhus,bøg,1984.0,15.5,26.17,10.67
+aarhus|188d,aarhus,aarhus,bøg,2017.0,1.7,12.31,10.61
+aarhus|119e,aarhus,aarhus,andet_løv,1982.0,15.2,25.8,10.6
+holstebro|Vestre plantage|1b,holstebro,Vestre plantage,lærk,1988.0,4.9,15.48,10.58
+aarhus|150c,aarhus,aarhus,eg,1997.0,11.2,21.7,10.5
+aarhus|89c,aarhus,aarhus,eg,1981.0,13.7,24.17,10.47
+holstebro|Tvis Nordre plantage|3f,holstebro,Tvis Nordre plantage,andet_nål,1999.0,5.0,15.46,10.46
+aarhus|454f,aarhus,aarhus,andet_løv,2007.0,10.9,21.34,10.44
+holstebro|Ulfborg-Vemb plantage|6d,holstebro,Ulfborg-Vemb plantage,fyr,1957.2,4.06,14.49,10.43
+aarhus|453d,aarhus,aarhus,andet_løv,2007.0,10.9,21.32,10.42
+holstebro|Tvis_kloster_moelle|4c,holstebro,Tvis_kloster_moelle,fyr,2025.0,0.5,10.92,10.42
+aarhus|67c,aarhus,aarhus,bøg,1976.0,16.6,26.97,10.37
+aarhus|140v,aarhus,aarhus,andet_løv,1992.0,18.2,28.54,10.34
+aarhus|54j,aarhus,aarhus,bøg,1838.0,36.4,26.1,-10.3
+aarhus|101f,aarhus,aarhus,bøg,1988.0,15.8,26.05,10.25
+aarhus|485e,aarhus,aarhus,andet_løv,1960.0,29.1,18.86,-10.24
+aarhus|48h,aarhus,aarhus,andet_løv,1992.0,14.0,24.11,10.11
+aarhus|79a,aarhus,aarhus,bøg,1829.0,34.5,24.41,-10.09
+aarhus|39a,aarhus,aarhus,bøg,1824.0,34.6,24.59,-10.01
+aarhus|240g,aarhus,aarhus,andet_løv,1988.0,14.0,23.98,9.98
+aarhus|34h,aarhus,aarhus,bøg,1988.0,13.5,23.47,9.97
+holstebro|Ulfborg-Vemb plantage|6c,holstebro,Ulfborg-Vemb plantage,gran,1967.0,6.1,16.03,9.93
+aarhus|450d,aarhus,aarhus,eg,1999.0,10.1,20.02,9.92
+aarhus|181i,aarhus,aarhus,gran,1989.0,16.3,26.17,9.87
+aarhus|451d,aarhus,aarhus,andet_løv,1991.0,11.6,21.44,9.84
+aarhus|51d,aarhus,aarhus,andet_løv,1983.0,17.7,27.54,9.84
+aarhus|20b,aarhus,aarhus,eg,1980.0,22.1,12.29,-9.81
+aarhus|459b,aarhus,aarhus,andet_løv,1991.0,13.2,3.41,-9.79
+holstebro|Vestre plantage|5h,holstebro,Vestre plantage,gran,1949.0,11.5,21.23,9.73
+aarhus|434m,aarhus,aarhus,ædelgran,1991.0,14.0,23.73,9.73
+aarhus|127t,aarhus,aarhus,gran,1988.0,14.1,23.83,9.73
+aarhus|410c,aarhus,aarhus,andet_løv,1950.0,26.0,16.39,-9.61
+aarhus|180d,aarhus,aarhus,andet_løv,1986.0,16.5,26.1,9.6
+holstebro|Ulfborg-Vemb plantage|7a,holstebro,Ulfborg-Vemb plantage,fyr,1994.0,4.7,14.29,9.59
+aarhus|476d,aarhus,aarhus,andet_løv,1994.0,16.6,26.16,9.56
+holstebro|Trandum_plantage|3l,holstebro,Trandum_plantage,andet_nål,2009.5,1.75,11.3,9.55
+aarhus|121o,aarhus,aarhus,andet_løv,2004.0,11.8,21.32,9.52
+aarhus|99e,aarhus,aarhus,ædelgran,1979.0,20.0,29.46,9.46
+aarhus|34a,aarhus,aarhus,bøg,1829.0,34.4,24.95,-9.45
+aarhus|434e,aarhus,aarhus,bøg,1979.0,16.3,25.72,9.42
+holstebro|Ulfborg-Vemb plantage|6g,holstebro,Ulfborg-Vemb plantage,gran,1968.0,3.96,13.38,9.42
+holstebro|Østerlund plantage|2b,holstebro,Østerlund plantage,gran,1972.0,7.05,16.4,9.35
+aarhus|129r,aarhus,aarhus,bøg,1994.0,8.9,18.24,9.34
+aarhus|7h,aarhus,aarhus,bøg,1975.0,19.4,28.69,9.29
+aarhus|551j,aarhus,aarhus,andet_løv,1994.0,16.6,7.34,-9.26
+aarhus|96d,aarhus,aarhus,eg,1978.0,15.8,25.04,9.24
+holstebro|Tvis_kloster_moelle|4a,holstebro,Tvis_kloster_moelle,andet_løv,1985.0,1.9,11.05,9.15
+holstebro|Raasted_plantage|4b,holstebro,Raasted_plantage,fyr,1976.35,3.58,12.72,9.14
+aarhus|19f,aarhus,aarhus,bøg,1988.0,16.6,25.69,9.09
+aarhus|58d,aarhus,aarhus,andet_løv,1896.0,32.3,23.22,-9.08
+aarhus|130e,aarhus,aarhus,andet_løv,1985.0,16.2,25.28,9.08
+aarhus|433g,aarhus,aarhus,ædelgran,1983.0,14.0,23.07,9.07
+aarhus|453a,aarhus,aarhus,andet_løv,1999.0,18.8,27.87,9.07
+holstebro|Spillemands plantage|1e,holstebro,Spillemands plantage,andet_løv,2005.0,5.0,14.03,9.03
+aarhus|435f,aarhus,aarhus,andet_løv,1983.0,17.0,7.97,-9.03
+aarhus|237m,aarhus,aarhus,andet_løv,1980.0,14.8,23.8,9.0
+aarhus|237b,aarhus,aarhus,andet_løv,1989.0,17.6,26.59,8.99
+aarhus|58v,aarhus,aarhus,gran,1989.0,16.3,25.28,8.98
+aarhus|129q,aarhus,aarhus,bøg,1990.0,10.0,18.97,8.97
+aarhus|80h,aarhus,aarhus,eg,1982.0,16.5,25.45,8.95
+aarhus|188f,aarhus,aarhus,bøg,1829.0,30.1,21.16,-8.94
+aarhus|143h,aarhus,aarhus,bøg,2000.0,9.0,17.93,8.93
+aarhus|65f,aarhus,aarhus,andet_løv,1985.0,19.3,28.2,8.9
+aarhus|242h,aarhus,aarhus,andet_løv,1952.0,23.3,14.44,-8.86
+aarhus|41e,aarhus,aarhus,bøg,1980.0,17.3,26.16,8.86
+aarhus|440e,aarhus,aarhus,gran,1962.0,23.2,14.37,-8.83
+aarhus|127z,aarhus,aarhus,bøg,1994.0,10.4,19.12,8.72
+aarhus|58m,aarhus,aarhus,andet_løv,1999.0,13.9,22.62,8.72
+aarhus|140t,aarhus,aarhus,andet_løv,1976.0,14.9,23.61,8.71
+aarhus|96f,aarhus,aarhus,eg,1994.0,13.7,22.41,8.71
+aarhus|82b,aarhus,aarhus,eg,1987.0,18.9,27.59,8.69
+aarhus|435h,aarhus,aarhus,fyr,1984.0,16.0,7.32,-8.68
+holstebro|Ulfborg-Vemb plantage|5m,holstebro,Ulfborg-Vemb plantage,gran,1994.0,3.3,11.96,8.66
+aarhus|15d,aarhus,aarhus,bøg,1978.0,20.0,28.62,8.62
+aarhus|66p,aarhus,aarhus,lærk,1989.0,19.3,27.91,8.61
+aarhus|87b,aarhus,aarhus,andet_løv,1985.0,23.3,31.87,8.57
+aarhus|446a,aarhus,aarhus,bøg,1884.0,30.7,22.15,-8.55
+aarhus|40b,aarhus,aarhus,andet_løv,1900.0,29.3,20.76,-8.54
+aarhus|40a,aarhus,aarhus,bøg,1824.0,34.6,26.16,-8.44
+aarhus|433a,aarhus,aarhus,bøg,1882.0,31.6,23.18,-8.42
+aarhus|138i,aarhus,aarhus,andet_løv,1952.0,19.3,27.68,8.38
+aarhus|94e,aarhus,aarhus,gran,1991.0,19.2,27.58,8.38
+aarhus|83g,aarhus,aarhus,eg,1981.0,19.3,27.67,8.37
+holstebro|Ejsing plantage|2i,holstebro,Ejsing plantage,andet_løv,2021.5,2.5,10.85,8.35
+aarhus|120i,aarhus,aarhus,bøg,1993.0,13.3,21.62,8.32
+aarhus|188c,aarhus,aarhus,andet_løv,1916.0,29.9,21.59,-8.31
+aarhus|180c,aarhus,aarhus,andet_løv,1935.0,20.5,28.79,8.29
+aarhus|50e,aarhus,aarhus,eg,1824.0,26.7,18.42,-8.28
+aarhus|450b,aarhus,aarhus,ædelgran,1982.0,15.2,23.48,8.28
+aarhus|194a,aarhus,aarhus,eg,1980.0,16.7,24.97,8.27
+aarhus|98c,aarhus,aarhus,bøg,1900.0,31.0,22.74,-8.26
+aarhus|91d,aarhus,aarhus,bøg,1972.0,16.9,25.15,8.25
+aarhus|48a,aarhus,aarhus,bøg,1824.0,34.6,26.35,-8.25
+aarhus|236d,aarhus,aarhus,andet_løv,1990.0,17.9,26.14,8.24
+aarhus|120v,aarhus,aarhus,eg,1989.0,12.9,21.14,8.24
+holstebro|Ulfborg-Vemb plantage|2h,holstebro,Ulfborg-Vemb plantage,lærk,1950.0,20.0,11.81,-8.19
+aarhus|249h,aarhus,aarhus,eg,1983.0,15.7,23.88,8.18
+aarhus|450o,aarhus,aarhus,eg,1986.0,15.0,23.18,8.18
+aarhus|140u,aarhus,aarhus,andet_løv,1994.0,13.2,21.37,8.17
+aarhus|180b,aarhus,aarhus,bøg,1985.0,18.2,26.36,8.16
+aarhus|248b,aarhus,aarhus,andet_løv,1988.0,15.3,23.45,8.15
+aarhus|58k,aarhus,aarhus,bøg,1930.0,26.1,17.97,-8.13
+holstebro|Raasted_plantage|3f,holstebro,Raasted_plantage,bøg,1997.5,8.5,16.62,8.12
+aarhus|254b,aarhus,aarhus,andet_løv,1930.0,30.8,22.75,-8.05
+aarhus|481a,aarhus,aarhus,bøg,1900.0,29.5,21.46,-8.04
+aarhus|462g,aarhus,aarhus,andet_løv,1996.0,20.0,11.97,-8.03
+aarhus|256f,aarhus,aarhus,andet_løv,1974.0,19.5,27.52,8.02
+holstebro|Ejsing plantage|2c,holstebro,Ejsing plantage,andet_løv,1991.2,11.0,19.02,8.02
+holstebro|Vestre plantage|4m,holstebro,Vestre plantage,gran,1972.6,13.2,21.19,7.99
+holstebro|Vestre plantage|2f,holstebro,Vestre plantage,fyr,1981.0,1.0,8.98,7.98
+aarhus|577b,aarhus,aarhus,andet_løv,1940.0,26.7,18.72,-7.98
+aarhus|182o,aarhus,aarhus,eg,1998.0,9.9,17.86,7.96
+aarhus|68a,aarhus,aarhus,bøg,1883.0,29.9,21.94,-7.96
+aarhus|263g,aarhus,aarhus,andet_løv,1900.0,29.3,21.35,-7.95
+aarhus|66d,aarhus,aarhus,eg,1997.0,14.9,22.79,7.89
+aarhus|94d,aarhus,aarhus,eg,1980.0,18.1,25.98,7.88
+aarhus|120e,aarhus,aarhus,eg,1979.0,17.9,25.77,7.87
+aarhus|2e,aarhus,aarhus,eg,1961.0,18.5,26.36,7.86
+holstebro|Ulfborg-Vemb plantage|3d,holstebro,Ulfborg-Vemb plantage,gran,1989.0,5.0,12.85,7.85
+aarhus|253i,aarhus,aarhus,eg,1988.0,10.5,18.33,7.83
+holstebro|Ejsing plantage|2e,holstebro,Ejsing plantage,gran,1968.0,15.75,23.57,7.82
+aarhus|573q,aarhus,aarhus,andet_løv,1990.0,22.4,14.58,-7.82
+aarhus|471c,aarhus,aarhus,eg,1976.0,15.0,22.82,7.82
+holstebro|Ulfborg-Vemb plantage|6f,holstebro,Ulfborg-Vemb plantage,gran,1960.0,10.15,17.96,7.81
+aarhus|454k,aarhus,aarhus,eg,1990.0,17.0,24.8,7.8
+aarhus|66i,aarhus,aarhus,andet_nål,1994.0,18.8,26.59,7.79
+aarhus|252i,aarhus,aarhus,andet_løv,1998.0,14.5,22.29,7.79
+aarhus|78d,aarhus,aarhus,bøg,1900.0,31.0,23.26,-7.74
+aarhus|101b,aarhus,aarhus,andet_løv,1894.0,29.7,21.99,-7.71
+aarhus|187b,aarhus,aarhus,bøg,2011.0,4.5,12.21,7.71
+aarhus|237c,aarhus,aarhus,andet_løv,1993.0,17.6,25.3,7.7
+aarhus|86f,aarhus,aarhus,eg,1990.0,15.4,23.1,7.7
+aarhus|66c,aarhus,aarhus,andet_nål,1925.0,26.1,33.8,7.7
+aarhus|430a,aarhus,aarhus,andet_løv,2006.0,12.1,19.8,7.7
+aarhus|68c,aarhus,aarhus,andet_løv,1983.0,17.8,25.49,7.69
+aarhus|435g,aarhus,aarhus,lærk,1984.0,19.9,12.21,-7.69
+aarhus|430r,aarhus,aarhus,ædelgran,1980.0,18.2,10.56,-7.64
+aarhus|68h,aarhus,aarhus,andet_løv,1998.0,14.5,22.12,7.62
+aarhus|55d,aarhus,aarhus,bøg,1891.0,31.8,24.19,-7.61
+holstebro|Ulfborg-Vemb plantage|4g,holstebro,Ulfborg-Vemb plantage,fyr,1997.0,4.6,12.21,7.61
+aarhus|25d,aarhus,aarhus,bøg,1900.0,31.5,23.9,-7.6
+holstebro|Ulfborg-Vemb plantage|6h,holstebro,Ulfborg-Vemb plantage,fyr,1960.0,4.1,11.7,7.6
+aarhus|472d,aarhus,aarhus,andet_løv,1998.0,10.1,17.68,7.58
+aarhus|99f,aarhus,aarhus,andet_løv,1942.0,27.9,20.33,-7.57
+aarhus|440a,aarhus,aarhus,bøg,1916.0,28.5,20.94,-7.56
+aarhus|52a,aarhus,aarhus,bøg,1983.0,16.0,23.53,7.53
+holstebro|Nørhede plantage|2d,holstebro,Nørhede plantage,fyr,1986.0,4.8,12.28,7.48
+aarhus|260l,aarhus,aarhus,eg,1989.0,10.7,18.1,7.4
+aarhus|454o,aarhus,aarhus,bøg,1983.0,16.9,24.28,7.38
+aarhus|50b,aarhus,aarhus,eg,1824.0,26.7,19.33,-7.37
+aarhus|467e,aarhus,aarhus,andet_løv,1996.0,20.0,12.65,-7.35
+aarhus|3b,aarhus,aarhus,bøg,1979.0,21.2,28.55,7.35
+holstebro|Raasted_plantage|7f,holstebro,Raasted_plantage,gran,1952.0,11.1,18.43,7.33
+aarhus|56k,aarhus,aarhus,andet_løv,1903.0,29.2,21.89,-7.31
+aarhus|50c,aarhus,aarhus,andet_løv,1873.0,30.2,22.92,-7.28
+aarhus|121b,aarhus,aarhus,andet_løv,1980.0,18.8,26.04,7.24
+aarhus|69e,aarhus,aarhus,andet_løv,1990.0,12.5,19.73,7.23
+aarhus|462f,aarhus,aarhus,bøg,1996.0,8.3,15.49,7.19
+aarhus|181f,aarhus,aarhus,eg,1981.0,15.5,22.69,7.19
+holstebro|Ulfborg-Vemb plantage|4l,holstebro,Ulfborg-Vemb plantage,fyr,2013.0,0.6,7.79,7.19
+aarhus|257e,aarhus,aarhus,andet_løv,1976.0,17.2,24.37,7.17
+aarhus|420g,aarhus,aarhus,andet_løv,1983.0,19.7,26.85,7.15
+aarhus|15c,aarhus,aarhus,bøg,1972.0,22.7,29.85,7.15
+aarhus|263l,aarhus,aarhus,bøg,2004.0,6.8,13.92,7.12
+aarhus|125h,aarhus,aarhus,bøg,1988.0,15.8,22.88,7.08
+aarhus|31a,aarhus,aarhus,bøg,1824.0,34.6,27.52,-7.08
+aarhus|121m,aarhus,aarhus,bøg,1983.0,17.5,24.56,7.06
+holstebro|Ulfborg-Vemb plantage|6a,holstebro,Ulfborg-Vemb plantage,gran,1968.0,6.8,13.85,7.05
+holstebro|Ulfborg-Vemb plantage|5e,holstebro,Ulfborg-Vemb plantage,gran,1968.0,10.9,17.93,7.03
+holstebro|Ulfborg-Vemb plantage|5a,holstebro,Ulfborg-Vemb plantage,fyr,1979.0,7.5,14.53,7.03
+aarhus|234g,aarhus,aarhus,bøg,1953.0,18.0,25.03,7.03
+aarhus|530a,aarhus,aarhus,bøg,1900.0,33.2,26.17,-7.03
+aarhus|70e,aarhus,aarhus,eg,1977.0,16.6,23.63,7.03
+aarhus|430s,aarhus,aarhus,andet_løv,1990.0,18.7,25.72,7.02
+aarhus|465e,aarhus,aarhus,andet_løv,1996.0,20.0,13.0,-7.0
+aarhus|34m,aarhus,aarhus,bøg,1988.0,13.5,20.49,6.99
+aarhus|182c,aarhus,aarhus,bøg,2010.0,4.8,11.78,6.98
+holstebro|Ulfborg-Vemb plantage|6e,holstebro,Ulfborg-Vemb plantage,gran,1965.0,8.4,15.37,6.97
+holstebro|Ulfborg-Vemb plantage|5p,holstebro,Ulfborg-Vemb plantage,fyr,2016.0,0.5,7.47,6.97
+aarhus|552b,aarhus,aarhus,ædelgran,1995.0,5.8,12.76,6.96
+aarhus|430g,aarhus,aarhus,andet_nål,1955.0,19.1,26.05,6.95
+holstebro|Ulfborg-Vemb plantage|2k,holstebro,Ulfborg-Vemb plantage,fyr,1998.0,3.49,10.44,6.95
+aarhus|255c,aarhus,aarhus,andet_løv,1940.0,26.0,32.94,6.94
+aarhus|171a,aarhus,aarhus,eg,1992.0,12.5,19.42,6.92
+aarhus|52m,aarhus,aarhus,bøg,1824.0,33.9,26.98,-6.92
+aarhus|125b,aarhus,aarhus,bøg,2013.0,4.1,11.01,6.91
+aarhus|450g,aarhus,aarhus,bøg,1890.0,27.0,20.1,-6.9
+aarhus|132m,aarhus,aarhus,eg,1980.0,16.1,22.97,6.87
+aarhus|19d,aarhus,aarhus,eg,1979.0,19.0,25.86,6.86
+aarhus|85b,aarhus,aarhus,gran,1943.0,27.4,34.24,6.84
+aarhus|140e,aarhus,aarhus,bøg,1994.0,13.9,20.73,6.83
+aarhus|453n,aarhus,aarhus,bøg,1983.0,17.9,24.73,6.83
+aarhus|507b,aarhus,aarhus,ædelgran,1996.0,5.8,12.63,6.83
+holstebro|Tvis Nordre plantage|3b,holstebro,Tvis Nordre plantage,lærk,2006.0,4.28,11.09,6.81
+aarhus|81g,aarhus,aarhus,andet_løv,1962.0,16.5,23.31,6.81
+aarhus|530b,aarhus,aarhus,bøg,1900.0,33.2,26.4,-6.8
+holstebro|Ulfborg-Vemb plantage|2i,holstebro,Ulfborg-Vemb plantage,gran,1983.0,7.76,14.55,6.79
+aarhus|573h,aarhus,aarhus,andet_løv,1990.0,22.4,15.64,-6.76
+aarhus|17c,aarhus,aarhus,bøg,1949.0,25.5,32.26,6.76
+aarhus|466k,aarhus,aarhus,andet_løv,1996.0,20.0,13.25,-6.75
+aarhus|9c,aarhus,aarhus,eg,1824.0,20.2,26.94,6.74
+aarhus|183e,aarhus,aarhus,eg,1985.0,13.5,20.22,6.72
+aarhus|48b,aarhus,aarhus,andet_løv,1873.0,30.1,23.39,-6.71
+aarhus|121n,aarhus,aarhus,eg,1988.0,14.3,21.0,6.7
+aarhus|245h,aarhus,aarhus,andet_løv,1946.0,26.2,19.52,-6.68
+aarhus|174b,aarhus,aarhus,andet_løv,1983.0,18.4,25.08,6.68
+holstebro|Ulfborg-Vemb plantage|7o,holstebro,Ulfborg-Vemb plantage,eg,1996.8,6.2,12.88,6.68
+aarhus|185g,aarhus,aarhus,bøg,1896.0,28.7,22.06,-6.64
+holstebro|Ulfborg-Vemb plantage|4b,holstebro,Ulfborg-Vemb plantage,fyr,1995.5,2.58,9.21,6.63
+aarhus|131i,aarhus,aarhus,andet_løv,1970.0,16.9,23.51,6.61
+aarhus|521c,aarhus,aarhus,andet_nål,2006.0,5.8,12.4,6.6
+aarhus|454e,aarhus,aarhus,ædelgran,1982.0,17.5,24.09,6.59
+aarhus|138c,aarhus,aarhus,andet_løv,1914.0,22.6,29.13,6.53
+aarhus|234k,aarhus,aarhus,bøg,1987.0,16.7,23.23,6.53
+aarhus|58a,aarhus,aarhus,bøg,1839.0,31.7,25.17,-6.53
+aarhus|508b,aarhus,aarhus,eg,1999.0,10.1,16.62,6.52
+aarhus|182i,aarhus,aarhus,fyr,1984.0,18.9,25.42,6.52
+aarhus|453t,aarhus,aarhus,andet_løv,1930.0,22.0,28.5,6.5
+aarhus|430b,aarhus,aarhus,lærk,1933.0,29.4,22.91,-6.49
+holstebro|Oestre_plantage|3b,holstebro,Oestre_plantage,andet_nål,1997.2,13.8,20.26,6.46
+aarhus|180f,aarhus,aarhus,bøg,1900.0,31.0,24.54,-6.46
+holstebro|Raasted_plantage|2g,holstebro,Raasted_plantage,andet_nål,1986.0,12.4,18.85,6.45
+aarhus|466l,aarhus,aarhus,andet_løv,1996.0,20.0,13.55,-6.45
+aarhus|182p,aarhus,aarhus,eg,2003.0,9.1,15.53,6.43
+holstebro|Krunderupskoven|1i,holstebro,Krunderupskoven,andet_løv,2024.0,7.0,13.42,6.42
+holstebro|Ulfborg-Vemb plantage|7f,holstebro,Ulfborg-Vemb plantage,lærk,2009.0,1.5,7.91,6.41
+aarhus|69d,aarhus,aarhus,andet_løv,1957.0,21.2,27.59,6.39
+aarhus|235e,aarhus,aarhus,andet_løv,1993.0,14.2,20.54,6.34
+aarhus|63d,aarhus,aarhus,eg,1981.0,15.3,21.62,6.32
+aarhus|244d,aarhus,aarhus,bøg,1988.0,17.6,23.91,6.31
+aarhus|63e,aarhus,aarhus,eg,1976.0,18.1,24.4,6.3
+aarhus|130p,aarhus,aarhus,eg,1984.0,18.3,24.59,6.29
+aarhus|130k,aarhus,aarhus,andet_løv,1995.0,17.2,23.47,6.27
+aarhus|255d,aarhus,aarhus,bøg,1845.0,26.7,32.97,6.27
+aarhus|139g,aarhus,aarhus,bøg,1988.0,17.2,23.46,6.26
+aarhus|30e,aarhus,aarhus,bøg,1900.0,31.0,24.74,-6.26
+aarhus|183a,aarhus,aarhus,bøg,1811.0,34.9,28.64,-6.26
+holstebro|Tvis_kloster_moelle|1b,holstebro,Tvis_kloster_moelle,andet_løv,1981.8,18.14,11.88,-6.26
+aarhus|130n,aarhus,aarhus,andet_løv,1975.0,17.9,24.16,6.26
+aarhus|64f,aarhus,aarhus,andet_løv,1932.0,21.7,27.95,6.25
+holstebro|Ulfborg-Vemb plantage|6b,holstebro,Ulfborg-Vemb plantage,gran,1960.0,9.3,15.54,6.24
+aarhus|66a,aarhus,aarhus,eg,1983.0,15.0,21.24,6.24
+aarhus|556b,aarhus,aarhus,bøg,1994.0,6.2,12.42,6.22
+aarhus|170c,aarhus,aarhus,andet_løv,1970.0,17.3,23.51,6.21
+holstebro|Vestre plantage|3k,holstebro,Vestre plantage,fyr,1962.0,5.2,11.4,6.2
+aarhus|7d,aarhus,aarhus,bøg,1824.0,32.0,25.82,-6.18
+aarhus|49b,aarhus,aarhus,andet_løv,1873.0,30.1,23.93,-6.17
+aarhus|242j,aarhus,aarhus,andet_løv,1960.0,33.3,27.15,-6.15
+holstebro|P. Jensens plantage|1k,holstebro,P. Jensens plantage,andet_løv,1978.0,8.7,14.84,6.14
+holstebro|Vestre plantage|4p,holstebro,Vestre plantage,andet_løv,2013.0,7.0,13.13,6.13
+aarhus|262c,aarhus,aarhus,ædelgran,1975.0,13.3,19.4,6.1
+aarhus|433h,aarhus,aarhus,ædelgran,1991.0,14.0,20.09,6.09
+holstebro|Østerlund plantage|1e,holstebro,Østerlund plantage,gran,1965.0,11.8,17.89,6.09
+holstebro|Trandum_plantage|3b,holstebro,Trandum_plantage,bøg,1980.0,9.0,15.07,6.07
+holstebro|Bur_kommuneplantage|999b,holstebro,Bur_kommuneplantage,fyr,1994.0,1.0,7.06,6.06
+aarhus|171e,aarhus,aarhus,andet_løv,1983.0,16.6,22.65,6.05
+aarhus|571c,aarhus,aarhus,ædelgran,1996.0,6.3,12.34,6.04
+holstebro|Oestre_plantage|3k,holstebro,Oestre_plantage,bøg,1990.2,13.4,19.41,6.01
+holstebro|Raasted_plantage|4k,holstebro,Raasted_plantage,andet_nål,2014.0,3.82,9.83,6.01
+aarhus|70c,aarhus,aarhus,bøg,1957.0,22.0,28.01,6.01
+aarhus|85c,aarhus,aarhus,lærk,1984.0,25.7,31.65,5.95
+aarhus|58o,aarhus,aarhus,ædelgran,1990.0,16.5,22.45,5.95
+aarhus|87h,aarhus,aarhus,bøg,1981.0,20.5,26.45,5.95
+aarhus|51g,aarhus,aarhus,andet_løv,1971.0,26.3,32.24,5.94
+holstebro|Sahl kommuneplantage|5k,holstebro,Sahl kommuneplantage,eg,1976.0,7.0,12.93,5.93
+aarhus|80i,aarhus,aarhus,lærk,1986.0,20.6,26.52,5.92
+holstebro|Østerlund plantage|2f,holstebro,Østerlund plantage,fyr,2006.0,2.9,8.79,5.89
+aarhus|121k,aarhus,aarhus,eg,1979.0,16.7,22.59,5.89
+aarhus|143c,aarhus,aarhus,andet_løv,1947.0,29.1,23.23,-5.87
+aarhus|433b,aarhus,aarhus,bøg,1854.0,32.8,26.94,-5.86
+aarhus|33a,aarhus,aarhus,bøg,1960.0,23.4,29.25,5.85
+aarhus|242l,aarhus,aarhus,andet_løv,1961.0,23.2,17.35,-5.85
+aarhus|181g,aarhus,aarhus,eg,1980.0,16.2,22.03,5.83
+aarhus|30g,aarhus,aarhus,andet_løv,1896.0,29.6,23.78,-5.82
+aarhus|27d,aarhus,aarhus,bøg,1850.0,29.8,24.0,-5.8
+aarhus|63b,aarhus,aarhus,andet_løv,1923.0,27.8,22.02,-5.78
+aarhus|127m,aarhus,aarhus,bøg,1975.0,21.7,27.48,5.78
+aarhus|61a,aarhus,aarhus,bøg,1839.0,31.7,25.92,-5.78
+aarhus|562a,aarhus,aarhus,andet_løv,2006.0,12.3,6.54,-5.76
+aarhus|465b,aarhus,aarhus,bøg,1996.0,7.5,13.21,5.71
+aarhus|420h,aarhus,aarhus,andet_løv,1980.0,20.2,25.89,5.69
+holstebro|Bur_kommuneplantage|3g,holstebro,Bur_kommuneplantage,fyr,2000.0,3.4,9.07,5.67
+aarhus|254g,aarhus,aarhus,andet_løv,1995.0,21.6,27.27,5.67
+aarhus|482a,aarhus,aarhus,bøg,1900.0,29.5,23.89,-5.61
+aarhus|633c,aarhus,aarhus,andet_løv,2016.0,4.9,10.5,5.6
+aarhus|99a,aarhus,aarhus,bøg,1829.0,34.5,28.9,-5.6
+aarhus|71m,aarhus,aarhus,andet_løv,1980.0,16.5,22.08,5.58
+aarhus|70a,aarhus,aarhus,bøg,1860.0,31.0,25.43,-5.57
+aarhus|466c,aarhus,aarhus,bøg,1996.0,7.5,13.06,5.56
+aarhus|66f,aarhus,aarhus,fyr,1983.0,19.4,24.96,5.56
+aarhus|99n,aarhus,aarhus,andet_løv,1984.0,19.7,25.25,5.55
+aarhus|140g,aarhus,aarhus,andet_løv,1946.0,30.1,24.57,-5.53
+aarhus|214c,aarhus,aarhus,bøg,1941.0,30.1,24.57,-5.53
+aarhus|130s,aarhus,aarhus,bøg,1990.0,16.9,22.43,5.53
+aarhus|260k,aarhus,aarhus,andet_løv,1982.0,12.9,18.42,5.52
+aarhus|3d,aarhus,aarhus,eg,1963.0,22.6,28.12,5.52
+holstebro|Vestre plantage|2l,holstebro,Vestre plantage,eg,1987.0,4.44,9.93,5.49
+aarhus|96h,aarhus,aarhus,bøg,1977.0,21.9,27.39,5.49
+aarhus|433i,aarhus,aarhus,bøg,1854.0,32.9,27.41,-5.49
+aarhus|250d,aarhus,aarhus,bøg,1979.0,21.1,26.58,5.48
+aarhus|58t,aarhus,aarhus,eg,1954.0,21.5,26.97,5.47
+holstebro|Ejsing plantage|1h,holstebro,Ejsing plantage,eg,1968.0,11.0,16.47,5.47
+aarhus|33c,aarhus,aarhus,bøg,1824.0,32.6,27.14,-5.46
+holstebro|Vestre plantage|3e,holstebro,Vestre plantage,fyr,2010.3,2.78,8.24,5.46
+aarhus|136f,aarhus,aarhus,andet_løv,1824.0,26.4,31.85,5.45
+aarhus|245f,aarhus,aarhus,andet_løv,1953.0,13.4,18.84,5.44
+aarhus|142h,aarhus,aarhus,ædelgran,1995.0,7.7,13.12,5.42
+aarhus|135f,aarhus,aarhus,eg,1946.0,25.5,30.92,5.42
+holstebro|Vestre plantage|1h,holstebro,Vestre plantage,ædelgran,1970.0,13.4,18.81,5.41
+aarhus|141b,aarhus,aarhus,eg,1982.0,21.0,26.41,5.41
+aarhus|120n,aarhus,aarhus,bøg,1963.0,24.5,29.88,5.38
+aarhus|37b,aarhus,aarhus,andet_løv,1949.0,24.9,30.25,5.35
+aarhus|68b,aarhus,aarhus,andet_løv,1873.0,30.1,24.75,-5.35
+holstebro|Ulfborg-Vemb plantage|3c,holstebro,Ulfborg-Vemb plantage,fyr,2006.0,12.9,7.56,-5.34
+aarhus|60c,aarhus,aarhus,andet_løv,1962.0,20.8,26.13,5.33
+holstebro|Ulfborg-Vemb plantage|7k,holstebro,Ulfborg-Vemb plantage,gran,1960.0,8.8,14.13,5.33
+aarhus|500g,aarhus,aarhus,eg,1983.0,14.8,20.1,5.3
+aarhus|253l,aarhus,aarhus,bøg,1919.0,29.0,23.7,-5.3
+aarhus|531a,aarhus,aarhus,bøg,1900.0,33.2,27.91,-5.29
+aarhus|85f,aarhus,aarhus,andet_løv,1952.0,22.6,27.89,5.29
+aarhus|136m,aarhus,aarhus,andet_løv,1985.0,19.6,24.88,5.28
+holstebro|Ulfborg-Vemb plantage|1m,holstebro,Ulfborg-Vemb plantage,ædelgran,1953.57,20.37,25.65,5.28
+aarhus|96b,aarhus,aarhus,eg,1978.0,20.0,25.26,5.26
+holstebro|Syrach Larsens plantage|1f,holstebro,Syrach Larsens plantage,eg,2013.0,4.6,9.85,5.25
+aarhus|552d,aarhus,aarhus,gran,1995.0,8.6,13.85,5.25
+holstebro|Ulfborg-Vemb plantage|8d,holstebro,Ulfborg-Vemb plantage,fyr,1994.0,6.1,11.35,5.25
+aarhus|87k,aarhus,aarhus,eg,1989.0,15.3,20.55,5.25
+aarhus|433f,aarhus,aarhus,eg,1952.0,19.3,24.55,5.25
+holstebro|Vestre plantage|1i,holstebro,Vestre plantage,eg,1895.0,15.0,20.25,5.25
+holstebro|Bur_kommuneplantage|4b,holstebro,Bur_kommuneplantage,lærk,1989.0,17.0,11.76,-5.24
+holstebro|Vestre plantage|4e,holstebro,Vestre plantage,eg,1969.6,11.6,16.83,5.23
+aarhus|194c,aarhus,aarhus,bøg,1901.0,31.0,25.77,-5.23
+holstebro|Ulfborg-Vemb plantage|1h,holstebro,Ulfborg-Vemb plantage,bøg,1950.0,18.4,23.63,5.23
+holstebro|Nørhede plantage|1c,holstebro,Nørhede plantage,lærk,1984.0,15.9,10.69,-5.21
+aarhus|182k,aarhus,aarhus,fyr,1988.0,17.3,22.51,5.21
+aarhus|451c,aarhus,aarhus,andet_løv,1982.0,20.4,15.2,-5.2
+holstebro|Staby sparekasse|1c,holstebro,Staby sparekasse,eg,1980.0,12.0,17.19,5.19
+aarhus|482b,aarhus,aarhus,bøg,1900.0,29.5,24.32,-5.18
+aarhus|63c,aarhus,aarhus,bøg,1960.0,21.3,26.47,5.17
+aarhus|123i,aarhus,aarhus,bøg,1995.0,15.0,20.15,5.15
+aarhus|506h,aarhus,aarhus,eg,1998.0,7.3,12.45,5.15
+aarhus|52f,aarhus,aarhus,bøg,1959.0,23.6,28.74,5.14
+holstebro|Ulfborg-Vemb plantage|4k,holstebro,Ulfborg-Vemb plantage,fyr,1970.0,8.0,13.13,5.13
+aarhus|459i,aarhus,aarhus,andet_løv,1996.0,20.0,14.88,-5.12
+aarhus|89g,aarhus,aarhus,eg,1983.0,19.2,24.31,5.11
+aarhus|430e,aarhus,aarhus,bøg,1960.0,22.8,27.9,5.1
+aarhus|501j,aarhus,aarhus,ædelgran,1989.0,10.0,15.1,5.1
+aarhus|5b,aarhus,aarhus,bøg,1956.0,23.9,28.99,5.09
+holstebro|Vestre plantage|2m,holstebro,Vestre plantage,fyr,1956.0,17.0,11.91,-5.09
+aarhus|81o,aarhus,aarhus,eg,1988.0,17.6,22.69,5.09
+aarhus|150h,aarhus,aarhus,andet_løv,1910.0,19.7,24.78,5.08
+holstebro|Raasted_plantage|6g,holstebro,Raasted_plantage,fyr,1961.0,10.5,15.57,5.07
+aarhus|197r,aarhus,aarhus,andet_nål,1998.0,16.0,21.06,5.06
+holstebro|Oestre_plantage|3g,holstebro,Oestre_plantage,gran,1962.0,20.1,25.15,5.05
+aarhus|137i,aarhus,aarhus,gran,1979.0,24.3,29.34,5.04
+aarhus|40c,aarhus,aarhus,andet_løv,1980.0,20.2,25.24,5.04
+aarhus|80b,aarhus,aarhus,andet_løv,1970.0,20.8,25.84,5.04
+aarhus|467b,aarhus,aarhus,bøg,1996.0,8.3,13.33,5.03
+aarhus|524c,aarhus,aarhus,eg,1985.0,12.4,17.41,5.01
+aarhus|502b,aarhus,aarhus,andet_løv,1989.0,16.1,11.1,-5.0
+aarhus|48q,aarhus,aarhus,andet_løv,1940.0,26.2,21.21,-4.99
+aarhus|462h,aarhus,aarhus,andet_løv,1996.0,20.0,15.01,-4.99
+aarhus|55c,aarhus,aarhus,andet_løv,1889.0,34.8,29.82,-4.98
+aarhus|633b,aarhus,aarhus,bøg,2016.0,3.6,8.58,4.98
+aarhus|144d,aarhus,aarhus,andet_løv,1954.0,27.1,22.12,-4.98
+holstebro|Tvis Nordre plantage|2d,holstebro,Tvis Nordre plantage,eg,1988.0,9.0,13.97,4.97
+aarhus|121i,aarhus,aarhus,eg,1977.0,19.5,24.45,4.95
+aarhus|255e,aarhus,aarhus,andet_løv,1985.0,24.9,29.84,4.94
+holstebro|Ulfborg-Vemb plantage|5d,holstebro,Ulfborg-Vemb plantage,gran,1960.0,13.6,18.51,4.91
+holstebro|Nibsbjerg plantage|2b,holstebro,Nibsbjerg plantage,eg,1990.4,9.0,13.91,4.91
+holstebro|Ulfborg-Vemb plantage|4i,holstebro,Ulfborg-Vemb plantage,fyr,1984.2,8.0,12.91,4.91
+holstebro|Nørhede plantage|2m,holstebro,Nørhede plantage,eg,1985.0,15.0,10.1,-4.9
+aarhus|561c,aarhus,aarhus,andet_løv,2006.0,12.3,7.42,-4.88
+aarhus|34g,aarhus,aarhus,bøg,1978.0,18.0,22.87,4.87
+aarhus|140j,aarhus,aarhus,lærk,1954.0,27.9,23.03,-4.87
+holstebro|Tvis Nordre plantage|2l,holstebro,Tvis Nordre plantage,gran,1999.0,12.6,17.47,4.87
+aarhus|264i,aarhus,aarhus,andet_løv,1950.0,25.1,20.24,-4.86
+aarhus|445a,aarhus,aarhus,andet_løv,1986.0,21.0,25.86,4.86
+aarhus|52b,aarhus,aarhus,bøg,1888.0,32.0,27.16,-4.84
+holstebro|Stenrevlen|1b,holstebro,Stenrevlen,eg,,10.7,15.53,4.83
+aarhus|52i,aarhus,aarhus,bøg,1974.0,19.4,24.22,4.82
+aarhus|185d,aarhus,aarhus,andet_løv,1946.0,22.3,27.12,4.82
+holstebro|Nørhede plantage|2e,holstebro,Nørhede plantage,lærk,1984.0,15.9,11.09,-4.81
+holstebro|Tvis Nordre plantage|1g,holstebro,Tvis Nordre plantage,ædelgran,1952.8,17.8,13.02,-4.78
+aarhus|142i,aarhus,aarhus,ædelgran,1990.0,10.6,15.38,4.78
+aarhus|27b,aarhus,aarhus,bøg,1824.0,30.6,25.83,-4.77
+holstebro|Tvis_kloster_moelle|4h,holstebro,Tvis_kloster_moelle,andet_løv,1985.0,13.1,8.33,-4.77
+aarhus|12a,aarhus,aarhus,bøg,1827.0,30.1,25.33,-4.77
+holstebro|Ulfborg-Vemb plantage|7l,holstebro,Ulfborg-Vemb plantage,gran,1970.0,6.1,10.86,4.76
+holstebro|Raasted_plantage|4e,holstebro,Raasted_plantage,andet_nål,2015.0,6.0,10.75,4.75
+aarhus|34b,aarhus,aarhus,bøg,1970.0,20.7,25.42,4.72
+aarhus|451f,aarhus,aarhus,andet_løv,1930.0,26.7,22.01,-4.69
+aarhus|241c,aarhus,aarhus,bøg,1909.0,27.6,22.91,-4.69
+holstebro|Ulfborg-Vemb plantage|7h,holstebro,Ulfborg-Vemb plantage,gran,1960.0,13.6,8.91,-4.69
+aarhus|199o,aarhus,aarhus,bøg,1831.0,32.3,27.62,-4.68
+aarhus|35b,aarhus,aarhus,eg,1839.0,26.5,31.17,4.67
+aarhus|237a,aarhus,aarhus,bøg,1929.0,32.4,27.73,-4.67
+aarhus|80f,aarhus,aarhus,bøg,1951.0,24.6,19.94,-4.66
+aarhus|191e,aarhus,aarhus,eg,1986.0,17.0,21.66,4.66
+holstebro|Ryde plantage|1f,holstebro,Ryde plantage,gran,1983.1,16.8,21.44,4.64
+aarhus|70d,aarhus,aarhus,bøg,1978.0,20.7,25.34,4.64
+aarhus|93a,aarhus,aarhus,eg,1937.0,21.9,26.53,4.63
+aarhus|130b,aarhus,aarhus,bøg,1977.0,22.3,26.93,4.63
+aarhus|80e,aarhus,aarhus,bøg,1970.0,26.1,30.72,4.62
+holstebro|Sahl kommuneplantage|3f,holstebro,Sahl kommuneplantage,bøg,1972.0,10.0,14.62,4.62
+aarhus|535i,aarhus,aarhus,andet_løv,1998.0,13.3,17.91,4.61
+aarhus|172b,aarhus,aarhus,eg,1983.0,15.3,19.91,4.61
+aarhus|435a,aarhus,aarhus,eg,1976.0,12.8,17.41,4.61
+holstebro|Trandum_plantage|3a,holstebro,Trandum_plantage,lærk,2014.0,5.57,10.16,4.59
+holstebro|Sahl kommuneplantage|2c,holstebro,Sahl kommuneplantage,lærk,1984.0,10.5,15.07,4.57
+holstebro|Oestre_plantage|2b,holstebro,Oestre_plantage,gran,1962.0,17.0,21.57,4.57
+aarhus|179d,aarhus,aarhus,gran,1984.0,24.4,28.96,4.56
+holstebro|Stenrevlen|1d,holstebro,Stenrevlen,fyr,,12.5,17.05,4.55
+holstebro|Oestre_plantage|2l,holstebro,Oestre_plantage,gran,1983.0,17.0,21.55,4.55
+holstebro|Ulfborg-Vemb plantage|4f,holstebro,Ulfborg-Vemb plantage,eg,2006.0,6.2,10.75,4.55
+aarhus|553b,aarhus,aarhus,andet_løv,1994.0,16.6,12.05,-4.55
+aarhus|540c,aarhus,aarhus,andet_løv,1999.0,18.3,13.75,-4.55
+holstebro|Ulfborg-Vemb plantage|2c,holstebro,Ulfborg-Vemb plantage,gran,1972.0,20.0,24.55,4.55
+aarhus|58g,aarhus,aarhus,bøg,1839.0,30.8,26.26,-4.54
+aarhus|540a,aarhus,aarhus,lærk,1995.0,18.3,13.77,-4.53
+aarhus|56c,aarhus,aarhus,bøg,1942.0,24.7,29.23,4.53
+aarhus|60b,aarhus,aarhus,andet_løv,1970.0,20.2,24.72,4.52
+aarhus|22b,aarhus,aarhus,bøg,1976.0,19.0,14.48,-4.52
+aarhus|185b,aarhus,aarhus,fyr,1921.0,21.4,25.92,4.52
+aarhus|7f,aarhus,aarhus,bøg,1950.0,25.6,30.11,4.51
+aarhus|63f,aarhus,aarhus,eg,1981.0,18.0,22.51,4.51
+holstebro|Vestre plantage|2b,holstebro,Vestre plantage,gran,1987.0,18.0,13.5,-4.5
+holstebro|Vestre plantage|4q,holstebro,Vestre plantage,andet_nål,2015.0,5.25,9.73,4.48
+aarhus|431a,aarhus,aarhus,bøg,1920.0,28.7,24.22,-4.48
+aarhus|90a,aarhus,aarhus,bøg,1838.0,34.8,30.33,-4.47
+aarhus|103f,aarhus,aarhus,andet_løv,1960.0,24.4,19.93,-4.47
+aarhus|240k,aarhus,aarhus,andet_løv,1986.0,25.0,20.53,-4.47
+holstebro|Ulfborg-Vemb plantage|4d,holstebro,Ulfborg-Vemb plantage,fyr,1960.0,9.9,14.36,4.46
+aarhus|188e,aarhus,aarhus,bøg,1946.0,26.8,31.26,4.46
+holstebro|Sahl kommuneplantage|4f,holstebro,Sahl kommuneplantage,eg,1949.0,7.0,11.45,4.45
+holstebro|Sahl kommuneplantage|5b,holstebro,Sahl kommuneplantage,gran,2015.0,16.94,21.39,4.45
+aarhus|39b,aarhus,aarhus,andet_løv,1921.0,28.0,23.55,-4.45
+holstebro|Høstruphus plantage|1f,holstebro,Høstruphus plantage,bøg,1992.5,11.93,16.36,4.43
+aarhus|540b,aarhus,aarhus,andet_løv,1995.0,19.6,15.17,-4.43
+holstebro|Bur_kommuneplantage|4h,holstebro,Bur_kommuneplantage,eg,1975.0,5.2,9.63,4.43
+aarhus|545a,aarhus,aarhus,bøg,2004.0,6.8,11.22,4.42
+holstebro|Vestre plantage|3g,holstebro,Vestre plantage,andet_nål,1991.0,5.5,9.92,4.42
+holstebro|Sahl kommuneplantage|2a,holstebro,Sahl kommuneplantage,gran,1984.0,6.5,10.9,4.4
+aarhus|71p,aarhus,aarhus,andet_nål,1942.0,32.4,28.0,-4.4
+aarhus|135b,aarhus,aarhus,eg,1982.0,19.4,23.8,4.4
+holstebro|Tvis Nordre plantage|3a,holstebro,Tvis Nordre plantage,eg,1983.35,15.95,11.56,-4.39
+aarhus|434d,aarhus,aarhus,bøg,1921.0,28.7,24.32,-4.38
+aarhus|122n,aarhus,aarhus,eg,1997.0,13.6,17.97,4.37
+holstebro|Ulfborg-Vemb plantage|7p,holstebro,Ulfborg-Vemb plantage,fyr,1970.0,9.8,14.17,4.37
+aarhus|451h,aarhus,aarhus,bøg,1890.0,27.4,23.03,-4.37
+aarhus|434i,aarhus,aarhus,andet_løv,1921.0,28.0,23.63,-4.37
+aarhus|53d,aarhus,aarhus,eg,1978.0,20.3,24.65,4.35
+aarhus|57a,aarhus,aarhus,bøg,1838.0,31.8,27.46,-4.34
+holstebro|Poppelforsøg Skave|1a,holstebro,Poppelforsøg Skave,andet_løv,1997.0,2.5,6.84,4.34
+aarhus|122k,aarhus,aarhus,bøg,1970.0,19.5,23.83,4.33
+holstebro|Ulfborg-Vemb plantage|2g,holstebro,Ulfborg-Vemb plantage,fyr,1950.0,13.8,18.12,4.32
+holstebro|Tvis Nordre plantage|3e,holstebro,Tvis Nordre plantage,andet_løv,1996.0,4.75,9.05,4.3
+aarhus|138k,aarhus,aarhus,eg,1983.0,18.9,23.2,4.3
+holstebro|Ulfborg-Vemb plantage|8i,holstebro,Ulfborg-Vemb plantage,fyr,1974.0,9.8,14.1,4.3
+aarhus|89d,aarhus,aarhus,gran,1943.0,27.4,31.69,4.29
+holstebro|Vestre plantage|3l,holstebro,Vestre plantage,andet_nål,1962.0,19.5,15.21,-4.29
+holstebro|Ulfborg-Vemb plantage|7c,holstebro,Ulfborg-Vemb plantage,gran,1967.0,12.0,16.29,4.29
+aarhus|53e,aarhus,aarhus,eg,1943.0,20.9,25.17,4.27
+aarhus|65g,aarhus,aarhus,bøg,1956.0,22.2,26.43,4.23
+aarhus|81e,aarhus,aarhus,bøg,1966.0,27.7,23.47,-4.23
+aarhus|68f,aarhus,aarhus,andet_løv,1982.0,23.8,28.03,4.23
+aarhus|100d,aarhus,aarhus,bøg,1900.0,28.1,32.31,4.21
+aarhus|410b,aarhus,aarhus,andet_løv,1950.0,26.0,21.79,-4.21
+aarhus|121f,aarhus,aarhus,eg,1959.0,22.9,27.1,4.2
+aarhus|89f,aarhus,aarhus,bøg,1965.0,18.0,22.2,4.2
+aarhus|197c,aarhus,aarhus,bøg,1941.0,31.8,27.6,-4.2
+aarhus|40g,aarhus,aarhus,bøg,1824.0,34.6,30.4,-4.2
+holstebro|Oestre_plantage|2d,holstebro,Oestre_plantage,andet_løv,1983.0,14.25,18.45,4.2
+aarhus|234i,aarhus,aarhus,andet_løv,1994.0,19.8,24.0,4.2
+aarhus|54a,aarhus,aarhus,bøg,1956.0,24.3,28.49,4.19
+aarhus|237p,aarhus,aarhus,andet_løv,1945.0,28.5,24.31,-4.19
+holstebro|Sahl kommuneplantage|2d,holstebro,Sahl kommuneplantage,ædelgran,1978.0,10.0,14.19,4.19
+aarhus|434c,aarhus,aarhus,bøg,1881.0,31.7,27.53,-4.17
+aarhus|255b,aarhus,aarhus,andet_løv,1935.0,30.9,26.73,-4.17
+aarhus|550f,aarhus,aarhus,bøg,1997.0,6.9,11.06,4.16
+holstebro|Ulfborg-Vemb plantage|2m,holstebro,Ulfborg-Vemb plantage,eg,1972.25,8.65,12.81,4.16
+holstebro|Bur_kommuneplantage|3c,holstebro,Bur_kommuneplantage,fyr,1998.0,13.0,8.84,-4.16
+aarhus|237e,aarhus,aarhus,andet_løv,1960.0,22.9,27.05,4.15
+aarhus|256h,aarhus,aarhus,andet_løv,1976.0,21.1,25.25,4.15
+aarhus|143a,aarhus,aarhus,eg,2000.0,9.4,13.54,4.14
+holstebro|Vestre plantage|4s,holstebro,Vestre plantage,lærk,2014.0,5.4,9.54,4.14
+aarhus|86c,aarhus,aarhus,andet_løv,1970.0,23.0,27.14,4.14
+aarhus|535c,aarhus,aarhus,andet_løv,1900.0,28.6,24.47,-4.13
+holstebro|P. Jensens plantage|1m,holstebro,P. Jensens plantage,bøg,2005.2,12.6,16.73,4.13
+aarhus|131d,aarhus,aarhus,bøg,1928.0,27.6,31.72,4.12
+holstebro|Sevel kommuneplantage|2d,holstebro,Sevel kommuneplantage,gran,1977.0,19.0,23.11,4.11
+holstebro|Nørhede plantage|1b,holstebro,Nørhede plantage,lærk,1987.0,14.5,10.39,-4.11
+aarhus|59b,aarhus,aarhus,andet_løv,1940.0,26.7,22.6,-4.1
+aarhus|453h,aarhus,aarhus,andet_løv,1930.0,22.4,26.49,4.09
+aarhus|257c,aarhus,aarhus,andet_løv,1959.0,24.1,28.18,4.08
+aarhus|420a,aarhus,aarhus,bøg,1854.0,30.2,26.13,-4.07
+aarhus|131f,aarhus,aarhus,eg,1956.0,23.5,27.56,4.06
+aarhus|199m,aarhus,aarhus,bøg,1824.0,28.8,24.74,-4.06
+aarhus|70g,aarhus,aarhus,bøg,1978.0,20.7,24.76,4.06
+aarhus|96g,aarhus,aarhus,bøg,1971.0,22.4,26.45,4.05
+holstebro|Bur_kommuneplantage|3h,holstebro,Bur_kommuneplantage,fyr,1994.0,16.0,11.96,-4.04
+aarhus|455d,aarhus,aarhus,andet_løv,1950.0,28.2,24.16,-4.04
+holstebro|Ulfborg-Vemb plantage|8f,holstebro,Ulfborg-Vemb plantage,fyr,1960.0,6.6,10.64,4.04
+aarhus|87f,aarhus,aarhus,ædelgran,1964.0,28.8,24.77,-4.03
+aarhus|86e,aarhus,aarhus,eg,1945.0,24.0,28.03,4.03
+aarhus|40f,aarhus,aarhus,andet_løv,1984.0,20.1,24.13,4.03
+holstebro|Tvis_kloster_moelle|4g,holstebro,Tvis_kloster_moelle,bøg,1962.0,16.0,11.97,-4.03
+aarhus|573n,aarhus,aarhus,andet_løv,1990.0,19.8,15.78,-4.02
+aarhus|123b,aarhus,aarhus,andet_løv,1890.0,28.0,23.98,-4.02
+aarhus|127å,aarhus,aarhus,andet_løv,1922.0,28.1,32.12,4.02
+aarhus|54e,aarhus,aarhus,andet_løv,1982.0,20.5,24.5,4.0
+aarhus|60a,aarhus,aarhus,bøg,1970.0,22.3,26.3,4.0
+aarhus|124f,aarhus,aarhus,bøg,1993.0,16.3,20.29,3.99
+holstebro|Raasted_plantage|5b,holstebro,Raasted_plantage,lærk,1991.0,17.8,13.83,-3.97
+aarhus|243g,aarhus,aarhus,andet_løv,1960.0,22.1,26.07,3.97
+aarhus|575b,aarhus,aarhus,andet_løv,1991.0,11.6,15.55,3.95
+aarhus|243i,aarhus,aarhus,andet_løv,1900.0,27.3,23.37,-3.93
+aarhus|119b,aarhus,aarhus,andet_løv,1930.0,27.5,23.59,-3.91
+aarhus|551a,aarhus,aarhus,bøg,1994.0,11.8,15.7,3.9
+aarhus|80p,aarhus,aarhus,bøg,1948.0,28.6,24.7,-3.9
+holstebro|Sahl kommuneplantage|4c,holstebro,Sahl kommuneplantage,gran,2013.0,0.5,4.4,3.9
+aarhus|237d,aarhus,aarhus,andet_løv,1913.0,21.0,24.89,3.89
+aarhus|180e,aarhus,aarhus,bøg,1914.0,26.6,30.49,3.89
+aarhus|240d,aarhus,aarhus,andet_løv,1925.0,24.6,28.49,3.89
+holstebro|Ulfborg-Vemb plantage|2a,holstebro,Ulfborg-Vemb plantage,eg,1940.0,15.07,18.96,3.89
+holstebro|Sahl kommuneplantage|2g,holstebro,Sahl kommuneplantage,eg,1959.6,6.5,10.38,3.88
+holstebro|Bur_kommuneplantage|2a,holstebro,Bur_kommuneplantage,andet_nål,1985.0,15.5,11.62,-3.88
+holstebro|Bur_kommuneplantage|3i,holstebro,Bur_kommuneplantage,andet_nål,1975.0,11.0,7.12,-3.88
+aarhus|131a,aarhus,aarhus,bøg,1846.0,33.5,29.62,-3.88
+aarhus|41a,aarhus,aarhus,bøg,1829.0,34.5,30.63,-3.87
+aarhus|65b,aarhus,aarhus,bøg,1956.0,22.2,26.06,3.86
+aarhus|10a,aarhus,aarhus,bøg,1824.0,31.0,27.14,-3.86
+aarhus|36a,aarhus,aarhus,bøg,1899.0,31.1,27.25,-3.85
+aarhus|86g,aarhus,aarhus,ædelgran,1964.0,28.0,24.15,-3.85
+aarhus|454g,aarhus,aarhus,andet_løv,1940.0,26.8,22.96,-3.84
+aarhus|9e,aarhus,aarhus,bøg,1878.0,30.4,26.56,-3.84
+aarhus|450p,aarhus,aarhus,andet_løv,1955.0,18.9,22.74,3.84
+aarhus|138n,aarhus,aarhus,andet_nål,1992.0,21.1,24.93,3.83
+holstebro|Raasted_plantage|2f,holstebro,Raasted_plantage,lærk,1989.0,20.2,16.38,-3.82
+holstebro|Ulfborg-Vemb plantage|7e,holstebro,Ulfborg-Vemb plantage,fyr,1965.4,9.33,13.15,3.82
+aarhus|46b,aarhus,aarhus,andet_løv,1971.0,22.9,26.71,3.81
+holstebro|Tvis Nordre plantage|2f,holstebro,Tvis Nordre plantage,lærk,2006.0,12.22,8.41,-3.81
+aarhus|262a,aarhus,aarhus,andet_løv,1970.0,20.4,24.21,3.81
+aarhus|132n,aarhus,aarhus,gran,1983.0,21.5,25.3,3.8
+aarhus|100i,aarhus,aarhus,andet_løv,1984.0,20.5,24.28,3.78
+holstebro|Ulfborg-Vemb plantage|5k,holstebro,Ulfborg-Vemb plantage,eg,1996.0,5.8,9.57,3.77
+holstebro|Sahl kommuneplantage|2h,holstebro,Sahl kommuneplantage,ædelgran,1980.0,8.47,12.24,3.77
+holstebro|Ulfborg-Vemb plantage|1c,holstebro,Ulfborg-Vemb plantage,fyr,1970.0,14.75,10.98,-3.77
+holstebro|Burlund plantage|1i,holstebro,Burlund plantage,ædelgran,1955.0,19.3,15.53,-3.77
+holstebro|Østerlund plantage|2h,holstebro,Østerlund plantage,fyr,1981.0,17.0,13.23,-3.77
+holstebro|Poppelforsøg Skave|1b,holstebro,Poppelforsøg Skave,andet_løv,1997.0,2.5,6.27,3.77
+aarhus|453m,aarhus,aarhus,eg,1986.0,15.9,19.66,3.76
+aarhus|634d,aarhus,aarhus,fyr,2016.0,2.7,6.45,3.75
+aarhus|251e,aarhus,aarhus,eg,1919.0,19.6,23.34,3.74
+holstebro|Vestre plantage|2d,holstebro,Vestre plantage,eg,1984.0,11.0,14.74,3.74
+aarhus|466a,aarhus,aarhus,bøg,1996.0,9.8,13.54,3.74
+holstebro|Ulfborg-Vemb plantage|8g,holstebro,Ulfborg-Vemb plantage,fyr,1960.0,6.6,10.33,3.73
+aarhus|129h,aarhus,aarhus,bøg,1957.0,23.6,27.32,3.72
+aarhus|254i,aarhus,aarhus,andet_løv,1995.0,21.6,25.32,3.72
+aarhus|8d,aarhus,aarhus,andet_løv,1982.0,21.0,24.72,3.72
+aarhus|430m,aarhus,aarhus,andet_løv,2002.0,11.0,7.3,-3.7
+holstebro|Raasted_plantage|2b,holstebro,Raasted_plantage,fyr,1972.82,10.39,14.08,3.69
+aarhus|83d,aarhus,aarhus,bøg,1971.0,25.2,28.87,3.67
+aarhus|263i,aarhus,aarhus,ædelgran,1994.0,13.4,17.06,3.66
+aarhus|434a,aarhus,aarhus,andet_løv,1984.0,22.2,25.85,3.65
+aarhus|91c,aarhus,aarhus,bøg,1967.0,22.1,25.75,3.65
+holstebro|Bur_kommuneplantage|2g,holstebro,Bur_kommuneplantage,gran,1978.0,15.3,11.65,-3.65
+aarhus|554l,aarhus,aarhus,andet_løv,1994.0,16.6,12.96,-3.64
+aarhus|150e,aarhus,aarhus,fyr,1944.0,20.4,24.04,3.64
+holstebro|Nibsbjerg plantage|1b,holstebro,Nibsbjerg plantage,bøg,1988.0,10.0,13.64,3.64
+aarhus|59a,aarhus,aarhus,bøg,1889.0,29.5,25.87,-3.63
+aarhus|561i,aarhus,aarhus,andet_løv,2006.0,9.3,12.93,3.63
+aarhus|551i,aarhus,aarhus,andet_løv,1994.0,16.6,12.97,-3.63
+aarhus|39d,aarhus,aarhus,bøg,1960.0,23.4,27.03,3.63
+aarhus|135k,aarhus,aarhus,eg,1962.0,23.1,26.72,3.62
+holstebro|Oestre_plantage|2e,holstebro,Oestre_plantage,gran,1983.0,14.0,17.62,3.62
+holstebro|Ryde plantage|3c,holstebro,Ryde plantage,andet_nål,1920.0,19.5,15.89,-3.61
+aarhus|83b,aarhus,aarhus,bøg,1860.0,31.9,28.29,-3.61
+aarhus|41m,aarhus,aarhus,bøg,1937.0,27.5,31.11,3.61
+aarhus|127b,aarhus,aarhus,eg,1979.0,19.9,23.5,3.6
+aarhus|123f,aarhus,aarhus,eg,1956.0,23.0,26.6,3.6
+aarhus|430c,aarhus,aarhus,bøg,1891.0,31.0,27.4,-3.6
+holstebro|Sevel kommuneplantage|1g,holstebro,Sevel kommuneplantage,lærk,2018.0,2.88,6.47,3.6
+aarhus|199g,aarhus,aarhus,eg,1973.0,21.2,24.79,3.59
+aarhus|144e,aarhus,aarhus,andet_løv,1944.0,28.0,24.41,-3.59
+aarhus|87c,aarhus,aarhus,bøg,1966.0,23.4,26.99,3.59
+aarhus|573p,aarhus,aarhus,andet_løv,1990.0,19.8,16.22,-3.58
+aarhus|100a,aarhus,aarhus,bøg,1824.0,34.6,31.03,-3.57
+aarhus|171b,aarhus,aarhus,eg,1980.0,17.6,21.17,3.57
+holstebro|Oestre_plantage|2a,holstebro,Oestre_plantage,eg,1971.8,13.7,17.27,3.57
+holstebro|Vestre plantage|2a,holstebro,Vestre plantage,fyr,2010.7,5.13,8.69,3.56
+aarhus|440l,aarhus,aarhus,eg,1965.0,18.4,21.95,3.55
+holstebro|Vestre plantage|1k,holstebro,Vestre plantage,gran,1966.25,15.5,19.05,3.55
+aarhus|462c,aarhus,aarhus,bøg,1998.0,9.4,12.95,3.55
+aarhus|80a,aarhus,aarhus,bøg,1829.0,31.8,28.25,-3.55
+aarhus|179c,aarhus,aarhus,andet_nål,1984.0,24.7,28.25,3.55
+holstebro|Tvis Nordre plantage|2e,holstebro,Tvis Nordre plantage,lærk,2006.0,13.0,9.46,-3.54
+aarhus|245a,aarhus,aarhus,bøg,1909.0,30.8,27.26,-3.54
+aarhus|2d,aarhus,aarhus,eg,1943.0,23.3,26.83,3.53
+holstebro|Skov v. NOMI|1c,holstebro,Skov v. NOMI,andet_løv,1992.0,8.5,4.97,-3.53
+holstebro|Ulfborg-Vemb plantage|1g,holstebro,Ulfborg-Vemb plantage,ædelgran,1959.85,18.44,21.95,3.51
+aarhus|78g,aarhus,aarhus,bøg,1946.0,26.3,22.79,-3.51
+aarhus|184c,aarhus,aarhus,bøg,1829.0,25.8,29.31,3.51
+holstebro|Oestre_plantage|3f,holstebro,Oestre_plantage,bøg,1890.0,16.1,19.6,3.5
+holstebro|Ryde plantage|4d,holstebro,Ryde plantage,bøg,1980.0,13.0,16.5,3.5
+aarhus|187d,aarhus,aarhus,bøg,1829.0,27.3,23.81,-3.49
+aarhus|64a,aarhus,aarhus,bøg,1901.0,28.5,31.98,3.48
+holstebro|Ulfborg-Vemb plantage|1f,holstebro,Ulfborg-Vemb plantage,eg,1890.0,18.0,21.48,3.48
+aarhus|434b,aarhus,aarhus,bøg,1921.0,28.7,25.23,-3.47
+aarhus|129a,aarhus,aarhus,bøg,1827.0,32.2,28.75,-3.45
+holstebro|Høstruphus plantage|1h,holstebro,Høstruphus plantage,bøg,1982.0,10.02,13.47,3.45
+holstebro|Tvis_kloster_moelle|3a,holstebro,Tvis_kloster_moelle,eg,1953.0,16.0,12.56,-3.44
+aarhus|634b,aarhus,aarhus,eg,2016.0,3.5,6.93,3.43
+aarhus|54g,aarhus,aarhus,eg,1948.0,22.8,26.22,3.42
+aarhus|41b,aarhus,aarhus,bøg,1960.0,23.4,26.82,3.42
+holstebro|Raasted_plantage|3i,holstebro,Raasted_plantage,lærk,2007.5,6.25,9.67,3.42
+aarhus|556e,aarhus,aarhus,bøg,1995.0,10.2,13.62,3.42
+aarhus|54h,aarhus,aarhus,bøg,1956.0,24.3,27.71,3.41
+aarhus|68k,aarhus,aarhus,andet_løv,1944.0,26.5,23.1,-3.4
+aarhus|91e,aarhus,aarhus,bøg,1854.0,32.3,28.91,-3.39
+aarhus|198c,aarhus,aarhus,bøg,1968.0,23.0,26.39,3.39
+aarhus|183d,aarhus,aarhus,bøg,1975.0,21.8,25.19,3.39
+aarhus|58c,aarhus,aarhus,andet_løv,1882.0,29.9,26.51,-3.39
+holstebro|Ejsing plantage|1k,holstebro,Ejsing plantage,ædelgran,1967.4,15.9,19.29,3.39
+aarhus|136i,aarhus,aarhus,eg,1971.0,20.5,23.87,3.37
+holstebro|Skov v. Bur skole|1g,holstebro,Skov v. Bur skole,andet_løv,1973.0,17.0,13.63,-3.37
+holstebro|Oestre_plantage|3h,holstebro,Oestre_plantage,gran,1983.0,16.7,20.07,3.37
+aarhus|430i,aarhus,aarhus,bøg,1951.0,27.7,31.06,3.36
+aarhus|130l,aarhus,aarhus,eg,1942.0,31.3,27.94,-3.36
+aarhus|486c,aarhus,aarhus,bøg,1955.0,22.2,18.84,-3.36
+holstebro|Bur_kommuneplantage|1a,holstebro,Bur_kommuneplantage,ædelgran,1993.8,10.9,14.26,3.36
+holstebro|Nørhede plantage|2h,holstebro,Nørhede plantage,eg,1966.25,13.5,10.15,-3.35
+aarhus|53c,aarhus,aarhus,bøg,1882.0,32.4,29.07,-3.33
+holstebro|Vestre plantage|5n,holstebro,Vestre plantage,andet_løv,2005.0,7.0,10.33,3.33
+aarhus|535f,aarhus,aarhus,andet_løv,1955.0,24.9,21.57,-3.33
+aarhus|535e,aarhus,aarhus,andet_løv,1920.0,28.1,24.78,-3.32
+aarhus|462e,aarhus,aarhus,fyr,2000.0,9.9,13.22,3.32
+aarhus|194e,aarhus,aarhus,lærk,1980.0,21.8,25.12,3.32
+aarhus|64b,aarhus,aarhus,andet_nål,1928.0,31.1,34.42,3.32
+aarhus|40e,aarhus,aarhus,andet_løv,1877.0,30.1,26.79,-3.31
+aarhus|177e,aarhus,aarhus,bøg,1911.0,30.5,27.19,-3.31
+aarhus|453c,aarhus,aarhus,andet_løv,1930.0,24.6,21.29,-3.31
+aarhus|249d,aarhus,aarhus,andet_løv,1967.0,23.5,26.81,3.31
+aarhus|81n,aarhus,aarhus,eg,1978.0,21.2,24.5,3.3
+aarhus|81q,aarhus,aarhus,bøg,1929.0,27.7,24.41,-3.29
+aarhus|179a,aarhus,aarhus,bøg,1930.0,28.9,32.19,3.29
+aarhus|248d,aarhus,aarhus,bøg,1929.0,27.8,31.08,3.28
+aarhus|71f,aarhus,aarhus,andet_løv,1902.0,29.2,25.92,-3.28
+holstebro|Høstruphus plantage|1g,holstebro,Høstruphus plantage,lærk,1986.0,16.0,12.74,-3.26
+holstebro|Vestre plantage|2o,holstebro,Vestre plantage,fyr,2004.0,5.2,8.45,3.25
+aarhus|237l,aarhus,aarhus,andet_løv,1945.0,23.5,26.75,3.25
+aarhus|257f,aarhus,aarhus,ædelgran,1971.0,24.3,27.55,3.25
+holstebro|Oestre_plantage|3a,holstebro,Oestre_plantage,gran,1972.0,19.0,22.25,3.25
+holstebro|Bur_kommuneplantage|3d,holstebro,Bur_kommuneplantage,fyr,1998.0,14.0,10.75,-3.25
+aarhus|555b,aarhus,aarhus,andet_løv,1995.0,16.8,13.56,-3.24
+aarhus|197e,aarhus,aarhus,eg,1980.0,20.2,23.44,3.24
+aarhus|466f,aarhus,aarhus,eg,1996.0,9.8,13.03,3.23
+holstebro|Ejsing plantage|2a,holstebro,Ejsing plantage,gran,1959.0,19.0,22.23,3.23
+aarhus|119a,aarhus,aarhus,bøg,1900.0,31.9,28.67,-3.23
+aarhus|91b,aarhus,aarhus,eg,1960.0,21.4,24.62,3.22
+holstebro|Spillemands plantage|1k,holstebro,Spillemands plantage,lærk,1989.0,19.0,15.78,-3.22
+aarhus|555l,aarhus,aarhus,andet_løv,1995.0,17.0,13.78,-3.22
+aarhus|120c,aarhus,aarhus,bøg,1896.0,32.3,29.08,-3.22
+holstebro|Ejsing plantage|1a,holstebro,Ejsing plantage,gran,1985.0,14.6,11.39,-3.21
+aarhus|121h,aarhus,aarhus,bøg,1973.0,22.1,25.31,3.21
+holstebro|Nibsbjerg plantage|2g,holstebro,Nibsbjerg plantage,eg,1983.0,9.8,13.01,3.21
+aarhus|633d,aarhus,aarhus,eg,2016.0,3.5,6.71,3.21
+holstebro|Sahl kommuneplantage|3d,holstebro,Sahl kommuneplantage,eg,1975.0,9.5,12.7,3.2
+holstebro|Tvis Nordre plantage|3k,holstebro,Tvis Nordre plantage,ædelgran,1993.25,11.5,8.3,-3.2
+aarhus|652b,aarhus,aarhus,andet_løv,2023.0,1.1,4.29,3.19
+aarhus|481b,aarhus,aarhus,bøg,1900.0,29.5,26.31,-3.19
+aarhus|243h,aarhus,aarhus,andet_løv,1973.0,21.1,24.29,3.19
+aarhus|85d,aarhus,aarhus,andet_løv,1968.0,22.0,25.18,3.18
+holstebro|Ulfborg-Vemb plantage|2q,holstebro,Ulfborg-Vemb plantage,lærk,1994.0,20.0,16.82,-3.18
+holstebro|Raasted_plantage|2b1,holstebro,Raasted_plantage,lærk,1963.0,22.0,18.82,-3.18
+holstebro|Ulfborg-Vemb plantage|2f,holstebro,Ulfborg-Vemb plantage,lærk,1990.0,21.0,17.82,-3.18
+holstebro|Ejsing plantage|2f,holstebro,Ejsing plantage,andet_nål,1954.0,19.0,22.17,3.17
+aarhus|242g,aarhus,aarhus,eg,1875.0,24.7,21.53,-3.17
+holstebro|Tvis Nordre plantage|3i,holstebro,Tvis Nordre plantage,gran,1990.0,13.9,10.73,-3.17
+holstebro|Sahl kommuneplantage|2b,holstebro,Sahl kommuneplantage,eg,1984.0,7.5,10.65,3.15
+aarhus|471e,aarhus,aarhus,andet_løv,1976.0,18.4,15.25,-3.15
+holstebro|Vestre plantage|4c,holstebro,Vestre plantage,gran,1942.0,16.0,19.14,3.14
+holstebro|Tvis Nordre plantage|1b,holstebro,Tvis Nordre plantage,eg,1987.0,12.4,15.54,3.14
+aarhus|454a,aarhus,aarhus,bøg,1890.0,29.1,25.97,-3.13
+aarhus|81d,aarhus,aarhus,eg,1957.0,21.6,24.73,3.13
+holstebro|Nørhede plantage|2i,holstebro,Nørhede plantage,fyr,1984.0,15.0,11.88,-3.12
+aarhus|125a,aarhus,aarhus,bøg,1824.0,31.6,28.48,-3.12
+aarhus|33b,aarhus,aarhus,bøg,1935.0,27.8,24.69,-3.11
+holstebro|Vestre plantage|1c,holstebro,Vestre plantage,lærk,1998.0,7.36,10.47,3.11
+holstebro|Ejsing plantage|2b,holstebro,Ejsing plantage,eg,1968.0,8.0,11.1,3.1
+aarhus|572e,aarhus,aarhus,andet_løv,1991.0,12.3,15.4,3.1
+aarhus|244c,aarhus,aarhus,bøg,1972.0,21.3,24.4,3.1
+aarhus|630a,aarhus,aarhus,eg,2016.0,3.5,6.6,3.1
+aarhus|434g,aarhus,aarhus,bøg,1979.0,20.6,17.51,-3.09
+aarhus|218b,aarhus,aarhus,bøg,1900.0,25.1,28.19,3.09
+aarhus|550l,aarhus,aarhus,andet_løv,1994.0,16.6,13.51,-3.09
+holstebro|Sahl kommuneplantage|5j,holstebro,Sahl kommuneplantage,andet_løv,1985.0,11.0,14.08,3.08
+holstebro|Trandum_plantage|2e,holstebro,Trandum_plantage,gran,1945.0,19.0,15.92,-3.08
+aarhus|199a,aarhus,aarhus,bøg,1831.0,32.3,29.22,-3.08
+aarhus|539a,aarhus,aarhus,bøg,1900.0,29.5,32.58,3.08
+holstebro|Raasted_plantage|6h,holstebro,Raasted_plantage,andet_nål,1985.0,13.5,16.57,3.07
+holstebro|Ryde plantage|2g,holstebro,Ryde plantage,fyr,1986.2,17.2,14.13,-3.07
+aarhus|485a,aarhus,aarhus,andet_løv,1994.0,16.8,19.86,3.06
+aarhus|130o,aarhus,aarhus,eg,1973.0,19.4,22.46,3.06
+aarhus|150p,aarhus,aarhus,andet_løv,1949.0,19.8,22.86,3.06
+aarhus|251c,aarhus,aarhus,bøg,1845.0,29.6,26.54,-3.06
+holstebro|Raasted_plantage|3e,holstebro,Raasted_plantage,gran,1979.7,18.6,15.54,-3.06
+aarhus|280a,aarhus,aarhus,andet_løv,1940.0,26.7,23.65,-3.05
+aarhus|7e,aarhus,aarhus,bøg,1929.0,27.0,30.04,3.04
+holstebro|Bur_kommuneplantage|3e,holstebro,Bur_kommuneplantage,fyr,1994.0,14.0,10.97,-3.03
+aarhus|573o,aarhus,aarhus,andet_løv,1990.0,19.8,16.78,-3.02
+aarhus|174a,aarhus,aarhus,andet_løv,1916.0,30.3,27.28,-3.02
+aarhus|51f,aarhus,aarhus,eg,1916.0,24.3,27.32,3.02
+aarhus|508a,aarhus,aarhus,eg,2000.0,8.1,11.12,3.02
+aarhus|53a,aarhus,aarhus,bøg,1824.0,34.6,31.59,-3.01
+holstebro|Sahl kommuneplantage|1d,holstebro,Sahl kommuneplantage,andet_løv,1984.0,7.0,10.01,3.01
+aarhus|75g,aarhus,aarhus,andet_løv,1978.0,21.2,18.2,-3.0
+aarhus|39g,aarhus,aarhus,bøg,1824.0,28.0,25.0,-3.0
+holstebro|Ulfborg-Vemb plantage|1i,holstebro,Ulfborg-Vemb plantage,gran,1970.0,17.4,14.41,-2.99
+holstebro|Høstruphus plantage|1d,holstebro,Høstruphus plantage,gran,1982.0,17.0,14.01,-2.99
+aarhus|133i,aarhus,aarhus,eg,1986.0,16.3,19.28,2.98
+holstebro|Østerlund plantage|1d,holstebro,Østerlund plantage,gran,1965.0,11.8,14.77,2.97
+aarhus|464d,aarhus,aarhus,eg,1890.0,17.9,20.86,2.96
+holstebro|Tvis Nordre plantage|2h,holstebro,Tvis Nordre plantage,gran,2006.0,10.36,7.4,-2.96
+aarhus|183f,aarhus,aarhus,eg,1989.0,16.9,19.86,2.96
+holstebro|Tvis_kloster_moelle|5g,holstebro,Tvis_kloster_moelle,andet_løv,1985.0,6.0,8.95,2.95
+aarhus|252d,aarhus,aarhus,andet_løv,1940.0,26.2,29.15,2.95
+holstebro|Burlund plantage|1h,holstebro,Burlund plantage,eg,1968.0,13.8,16.75,2.95
+aarhus|85e,aarhus,aarhus,lærk,1959.0,27.8,30.75,2.95
+aarhus|197g,aarhus,aarhus,andet_nål,1980.0,24.4,27.34,2.94
+aarhus|39c,aarhus,aarhus,bøg,1918.0,29.8,26.87,-2.93
+aarhus|2i,aarhus,aarhus,bøg,1900.0,26.0,28.93,2.93
+aarhus|420f,aarhus,aarhus,andet_løv,1970.0,22.2,25.13,2.93
+aarhus|144c,aarhus,aarhus,eg,1972.0,21.0,23.92,2.92
+holstebro|Tvis Nordre plantage|1e,holstebro,Tvis Nordre plantage,gran,1988.0,16.0,18.91,2.91
+aarhus|247d,aarhus,aarhus,andet_løv,1950.0,23.9,20.99,-2.91
+aarhus|634c,aarhus,aarhus,andet_nål,2016.0,3.1,6.01,2.91
+aarhus|262f,aarhus,aarhus,andet_løv,1977.0,19.9,22.81,2.91
+aarhus|250c,aarhus,aarhus,andet_løv,1947.0,27.0,29.9,2.9
+aarhus|137c,aarhus,aarhus,eg,1948.0,26.7,29.6,2.9
+aarhus|573a,aarhus,aarhus,lærk,1990.0,19.2,22.09,2.89
+holstebro|Bur_kommuneplantage|1d,holstebro,Bur_kommuneplantage,gran,1989.0,16.0,13.11,-2.89
+aarhus|454h,aarhus,aarhus,gran,1965.0,30.2,33.09,2.89
+aarhus|633f,aarhus,aarhus,andet_løv,2016.0,5.5,8.39,2.89
+aarhus|553l,aarhus,aarhus,andet_løv,1994.0,16.6,13.72,-2.88
+aarhus|54b,aarhus,aarhus,bøg,1824.0,31.7,28.82,-2.88
+aarhus|140c,aarhus,aarhus,eg,1972.0,22.7,25.56,2.86
+holstebro|P. Jensens plantage|1i,holstebro,P. Jensens plantage,ædelgran,1962.0,17.72,14.86,-2.86
+aarhus|258g,aarhus,aarhus,bøg,1990.0,16.8,19.66,2.86
+aarhus|96a,aarhus,aarhus,bøg,1829.0,30.0,32.86,2.86
+aarhus|120u,aarhus,aarhus,gran,1990.0,19.2,22.06,2.86
+aarhus|123g,aarhus,aarhus,bøg,1956.0,24.1,26.95,2.85
+aarhus|138a,aarhus,aarhus,bøg,1898.0,34.3,31.45,-2.85
+holstebro|Spillemands plantage|1h,holstebro,Spillemands plantage,lærk,1986.0,20.0,17.16,-2.84
+aarhus|81i,aarhus,aarhus,andet_løv,1980.0,24.0,26.84,2.84
+aarhus|242i,aarhus,aarhus,bøg,1930.0,29.7,26.86,-2.84
+holstebro|Oestre_plantage|1g,holstebro,Oestre_plantage,gran,1983.0,17.4,14.57,-2.83
+aarhus|124e,aarhus,aarhus,eg,1959.0,22.8,25.63,2.83
+holstebro|Spillemands plantage|1f,holstebro,Spillemands plantage,andet_løv,1986.4,16.4,13.57,-2.83
+holstebro|Vestre plantage|5d,holstebro,Vestre plantage,eg,1965.0,15.75,12.93,-2.82
+aarhus|170e,aarhus,aarhus,andet_løv,1896.0,27.0,24.19,-2.81
+aarhus|133o,aarhus,aarhus,andet_løv,1931.0,30.4,27.59,-2.81
+holstebro|Nibsbjerg plantage|2c,holstebro,Nibsbjerg plantage,eg,1988.0,9.0,11.81,2.81
+aarhus|38a,aarhus,aarhus,bøg,1880.0,32.5,29.69,-2.81
+aarhus|435c,aarhus,aarhus,eg,1984.0,12.5,15.31,2.81
+holstebro|Ryde plantage|4c,holstebro,Ryde plantage,eg,1984.0,15.4,12.59,-2.81
+holstebro|Østerlund plantage|2i,holstebro,Østerlund plantage,gran,1984.0,15.0,12.19,-2.81
+aarhus|635b,aarhus,aarhus,eg,2016.0,3.5,6.3,2.8
+aarhus|253b,aarhus,aarhus,bøg,1895.0,28.6,31.4,2.8
+aarhus|91i,aarhus,aarhus,andet_løv,1967.0,20.9,23.7,2.8
+aarhus|241b,aarhus,aarhus,eg,1983.0,17.1,19.89,2.79
+aarhus|68l,aarhus,aarhus,andet_løv,1944.0,20.8,23.59,2.79
+aarhus|123c,aarhus,aarhus,andet_løv,1937.0,21.9,24.68,2.78
+aarhus|249b,aarhus,aarhus,bøg,1905.0,26.6,29.38,2.78
+aarhus|472a,aarhus,aarhus,eg,1976.0,19.0,16.22,-2.78
+holstebro|Bur_kommuneplantage|4e,holstebro,Bur_kommuneplantage,fyr,1992.0,14.0,11.23,-2.77
+aarhus|34e,aarhus,aarhus,bøg,1960.0,23.4,26.17,2.77
+holstebro|Raasted_plantage|1a,holstebro,Raasted_plantage,lærk,1978.0,19.1,16.33,-2.77
+aarhus|134f,aarhus,aarhus,andet_løv,1929.0,25.7,28.46,2.76
+aarhus|138m,aarhus,aarhus,bøg,1970.0,23.5,26.26,2.76
+aarhus|252a,aarhus,aarhus,andet_løv,1957.0,27.2,29.96,2.76
+aarhus|219d,aarhus,aarhus,bøg,1936.0,31.7,28.94,-2.76
+aarhus|480a,aarhus,aarhus,fyr,1915.0,22.9,20.14,-2.76
+aarhus|127e,aarhus,aarhus,andet_nål,1953.0,27.7,30.45,2.75
+holstebro|P. Jensens plantage|1b,holstebro,P. Jensens plantage,andet_løv,1985.0,9.5,12.24,2.74
+aarhus|187c,aarhus,aarhus,bøg,1968.0,24.7,21.96,-2.74
+aarhus|51c,aarhus,aarhus,eg,1848.0,26.3,29.03,2.73
+holstebro|Oestre_plantage|2n,holstebro,Oestre_plantage,bøg,1954.0,14.0,16.73,2.73
+aarhus|131c,aarhus,aarhus,bøg,1893.0,34.5,31.78,-2.72
+aarhus|38d,aarhus,aarhus,bøg,1953.0,24.8,27.51,2.71
+aarhus|140q,aarhus,aarhus,andet_løv,1984.0,19.4,22.1,2.7
+aarhus|188a,aarhus,aarhus,bøg,1951.0,26.4,29.09,2.69
+aarhus|140k,aarhus,aarhus,eg,1950.0,24.1,26.79,2.69
+aarhus|191d,aarhus,aarhus,eg,1981.0,20.3,22.99,2.69
+aarhus|214e,aarhus,aarhus,bøg,1900.0,27.0,29.68,2.68
+aarhus|82c,aarhus,aarhus,lærk,1958.0,26.7,29.38,2.68
+holstebro|Tvis_kloster_moelle|1g,holstebro,Tvis_kloster_moelle,andet_løv,1953.0,16.5,13.82,-2.68
+aarhus|183i,aarhus,aarhus,lærk,1988.0,19.3,21.98,2.68
+holstebro|Oestre_plantage|2m,holstebro,Oestre_plantage,eg,1983.0,11.5,14.17,2.67
+aarhus|633h,aarhus,aarhus,andet_løv,2016.0,4.9,7.56,2.66
+aarhus|64d,aarhus,aarhus,andet_nål,1934.0,27.8,25.14,-2.66
+aarhus|142d,aarhus,aarhus,ædelgran,1960.0,24.7,22.05,-2.65
+aarhus|143d,aarhus,aarhus,andet_løv,1944.0,20.7,23.35,2.65
+holstebro|Syrach Larsens plantage|1b,holstebro,Syrach Larsens plantage,gran,1982.0,13.85,16.5,2.65
+aarhus|16a,aarhus,aarhus,bøg,1928.0,28.5,25.85,-2.65
+aarhus|136e,aarhus,aarhus,andet_løv,1898.0,28.6,31.24,2.64
+holstebro|Østerlund plantage|1f,holstebro,Østerlund plantage,gran,1965.0,17.0,19.63,2.63
+aarhus|126i,aarhus,aarhus,andet_løv,1863.0,22.0,24.63,2.63
+aarhus|180a,aarhus,aarhus,andet_løv,1934.0,26.9,29.53,2.63
+aarhus|35a,aarhus,aarhus,bøg,1839.0,34.1,31.48,-2.62
+aarhus|257a,aarhus,aarhus,bøg,1865.0,27.2,29.82,2.62
+aarhus|15b,aarhus,aarhus,bøg,1940.0,27.7,30.31,2.61
+holstebro|Bur_kommuneplantage|4f,holstebro,Bur_kommuneplantage,fyr,1994.0,4.0,6.61,2.61
+aarhus|466d,aarhus,aarhus,eg,1996.0,11.7,14.31,2.61
+holstebro|Oestre_plantage|2g,holstebro,Oestre_plantage,gran,1977.0,17.0,19.61,2.61
+holstebro|Ulfborg-Vemb plantage|2r,holstebro,Ulfborg-Vemb plantage,fyr,1925.0,8.4,11.01,2.61
+aarhus|133g,aarhus,aarhus,bøg,1967.0,25.2,27.8,2.6
+aarhus|58e,aarhus,aarhus,gran,1973.0,23.8,26.4,2.6
+holstebro|Bur_kommuneplantage|1e,holstebro,Bur_kommuneplantage,fyr,1989.0,15.2,12.61,-2.59
+aarhus|135j,aarhus,aarhus,andet_løv,1934.0,25.1,27.69,2.59
+aarhus|18d,aarhus,aarhus,bøg,1911.0,32.6,30.01,-2.59
+aarhus|58s,aarhus,aarhus,bøg,1942.0,24.7,27.28,2.58
+holstebro|Trandum_plantage|1b,holstebro,Trandum_plantage,bøg,1968.0,14.0,16.58,2.58
+aarhus|143b,aarhus,aarhus,andet_løv,1927.0,27.2,29.78,2.58
+aarhus|81m,aarhus,aarhus,andet_løv,1970.0,22.9,20.33,-2.57
+aarhus|177c,aarhus,aarhus,andet_løv,1921.0,31.8,29.23,-2.57
+aarhus|131e,aarhus,aarhus,eg,1948.0,24.8,27.37,2.57
+aarhus|235d,aarhus,aarhus,gran,1944.0,27.3,29.86,2.56
+aarhus|456e,aarhus,aarhus,fyr,1986.0,14.4,16.96,2.56
+holstebro|P. Jensens plantage|1e,holstebro,P. Jensens plantage,andet_nål,1996.1,10.2,12.76,2.56
+holstebro|Tvis Nordre plantage|2g,holstebro,Tvis Nordre plantage,fyr,2006.0,2.0,4.56,2.56
+aarhus|242k,aarhus,aarhus,andet_løv,1961.0,23.2,20.64,-2.56
+aarhus|136h,aarhus,aarhus,andet_løv,1956.0,30.2,27.64,-2.56
+holstebro|Ulfborg-Vemb plantage|7i,holstebro,Ulfborg-Vemb plantage,fyr,2006.0,11.5,8.95,-2.55
+aarhus|49a,aarhus,aarhus,bøg,1902.0,26.9,29.45,2.55
+holstebro|Spillemands plantage|1g,holstebro,Spillemands plantage,andet_løv,1975.0,14.7,17.25,2.55
+aarhus|20a,aarhus,aarhus,andet_løv,1964.0,18.6,21.15,2.55
+aarhus|46a,aarhus,aarhus,bøg,1965.0,23.0,25.54,2.54
+holstebro|Poppelforsøg Skave|1c,holstebro,Poppelforsøg Skave,bøg,1997.0,7.0,9.54,2.54
+aarhus|140d,aarhus,aarhus,andet_nål,1925.0,31.7,34.23,2.53
+holstebro|Burlund plantage|1d,holstebro,Burlund plantage,ædelgran,1945.0,19.3,21.82,2.52
+aarhus|171d,aarhus,aarhus,bøg,1871.0,18.5,21.01,2.51
+holstebro|Syrach Larsens plantage|1a,holstebro,Syrach Larsens plantage,andet_løv,1982.0,9.15,11.66,2.51
+aarhus|189b,aarhus,aarhus,gran,1962.0,31.7,34.21,2.51
+aarhus|632c,aarhus,aarhus,eg,2016.0,3.5,6.0,2.5
+aarhus|179b,aarhus,aarhus,bøg,1926.0,29.0,31.5,2.5
+aarhus|252g,aarhus,aarhus,bøg,1929.0,32.8,30.3,-2.5
+aarhus|86b,aarhus,aarhus,bøg,1928.0,28.5,31.0,2.5
+aarhus|4a,aarhus,aarhus,bøg,1949.0,27.9,30.4,2.5
+holstebro|Nørhede plantage|2c,holstebro,Nørhede plantage,gran,1980.0,18.0,15.51,-2.49
+holstebro|Spillemands plantage|1l,holstebro,Spillemands plantage,gran,1989.0,15.0,12.51,-2.49
+holstebro|Sevel kommuneplantage|1a,holstebro,Sevel kommuneplantage,eg,1984.0,13.2,10.72,-2.48
+aarhus|242f,aarhus,aarhus,andet_løv,2002.0,10.4,12.88,2.48
+aarhus|134n,aarhus,aarhus,bøg,1983.0,21.0,23.47,2.47
+aarhus|150k,aarhus,aarhus,andet_løv,1983.0,20.8,23.27,2.47
+aarhus|104e,aarhus,aarhus,andet_løv,1950.0,21.5,19.04,-2.46
+aarhus|173a,aarhus,aarhus,bøg,1918.0,30.3,32.76,2.46
+aarhus|190a,aarhus,aarhus,bøg,1871.0,32.9,30.44,-2.46
+aarhus|186c,aarhus,aarhus,bøg,1969.0,23.4,25.86,2.46
+aarhus|135g,aarhus,aarhus,bøg,1949.0,26.4,28.85,2.45
+aarhus|88e,aarhus,aarhus,bøg,1913.0,30.3,32.75,2.45
+aarhus|190b,aarhus,aarhus,andet_løv,1966.0,23.9,26.34,2.44
+aarhus|150q,aarhus,aarhus,andet_løv,1949.0,19.8,22.24,2.44
+aarhus|257b,aarhus,aarhus,andet_løv,1943.0,27.1,29.54,2.44
+holstebro|Bur_kommuneplantage|4a,holstebro,Bur_kommuneplantage,gran,1989.0,17.0,14.57,-2.43
+aarhus|10b,aarhus,aarhus,eg,1943.0,23.5,25.93,2.43
+aarhus|56d,aarhus,aarhus,bøg,1916.0,27.6,30.02,2.42
+holstebro|Staby sparekasse|1e,holstebro,Staby sparekasse,andet_løv,1955.0,16.65,19.07,2.42
+aarhus|46e,aarhus,aarhus,andet_løv,1977.0,21.7,24.12,2.42
+aarhus|99i,aarhus,aarhus,bøg,1967.0,28.3,30.72,2.42
+aarhus|122h,aarhus,aarhus,bøg,1959.0,23.3,25.72,2.42
+aarhus|130f,aarhus,aarhus,eg,1948.0,25.1,27.51,2.41
+aarhus|214f,aarhus,aarhus,bøg,1927.0,27.3,29.71,2.41
+aarhus|122c,aarhus,aarhus,andet_løv,1929.0,27.2,29.59,2.39
+holstebro|Oestre_plantage|1a,holstebro,Oestre_plantage,eg,1982.0,14.9,12.51,-2.39
+holstebro|Skov v. NOMI|1b,holstebro,Skov v. NOMI,andet_løv,1992.0,11.0,8.61,-2.39
+holstebro|Høstruphus plantage|1i,holstebro,Høstruphus plantage,andet_løv,2015.0,8.0,5.61,-2.39
+aarhus|237k,aarhus,aarhus,andet_løv,1970.0,23.5,25.88,2.38
+aarhus|194f,aarhus,aarhus,bøg,1980.0,22.6,24.98,2.38
+holstebro|Vestre plantage|4n,holstebro,Vestre plantage,eg,1945.0,15.0,17.38,2.38
+holstebro|Oestre_plantage|2f,holstebro,Oestre_plantage,andet_løv,1980.0,16.1,18.47,2.37
+aarhus|103b,aarhus,aarhus,bøg,1859.0,24.9,22.53,-2.37
+aarhus|251d,aarhus,aarhus,andet_løv,1975.0,20.1,22.47,2.37
+holstebro|Tvis_kloster_moelle|2b,holstebro,Tvis_kloster_moelle,gran,1995.0,11.55,9.18,-2.37
+holstebro|Vestre plantage|4l,holstebro,Vestre plantage,eg,1957.5,17.0,19.36,2.36
+aarhus|126d,aarhus,aarhus,andet_løv,1863.0,22.0,24.36,2.36
+holstebro|Bur_kommuneplantage|4d,holstebro,Bur_kommuneplantage,fyr,1992.0,15.0,12.64,-2.36
+aarhus|431f,aarhus,aarhus,gran,1981.0,20.2,17.85,-2.35
+holstebro|Den nordlige skovafrunding|1a,holstebro,Den nordlige skovafrunding,eg,1997.0,7.0,9.35,2.35
+holstebro|Bur_kommuneplantage|3a,holstebro,Bur_kommuneplantage,lærk,1985.0,15.4,13.05,-2.35
+holstebro|Vestre plantage|3i,holstebro,Vestre plantage,gran,1963.0,18.0,15.65,-2.35
+holstebro|Trandum_plantage|3c,holstebro,Trandum_plantage,gran,1985.0,17.0,14.66,-2.34
+aarhus|127a,aarhus,aarhus,bøg,1864.0,31.6,29.26,-2.34
+aarhus|239h,aarhus,aarhus,eg,1920.0,24.7,27.04,2.34
+aarhus|235b,aarhus,aarhus,bøg,1913.0,30.4,28.07,-2.33
+aarhus|573i,aarhus,aarhus,lærk,1990.0,19.2,21.53,2.33
+aarhus|87i,aarhus,aarhus,bøg,1957.0,26.4,28.73,2.33
+aarhus|475b,aarhus,aarhus,andet_løv,1920.0,25.9,23.58,-2.32
+aarhus|503a,aarhus,aarhus,bøg,1990.0,16.7,14.38,-2.32
+aarhus|31d,aarhus,aarhus,bøg,1968.0,27.4,29.71,2.31
+aarhus|243e,aarhus,aarhus,andet_løv,1960.0,25.7,23.4,-2.3
+aarhus|125f,aarhus,aarhus,bøg,1978.0,21.8,24.1,2.3
+holstebro|Oestre_plantage|2i,holstebro,Oestre_plantage,lærk,1989.0,13.9,16.2,2.3
+aarhus|51b,aarhus,aarhus,andet_løv,1938.0,37.2,34.9,-2.3
+aarhus|150d,aarhus,aarhus,andet_løv,1945.0,23.2,25.5,2.3
+aarhus|127v,aarhus,aarhus,eg,1940.0,21.3,23.6,2.3
+aarhus|48i,aarhus,aarhus,bøg,1961.0,22.5,24.79,2.29
+holstebro|Raasted_plantage|3k,holstebro,Raasted_plantage,fyr,1985.0,17.0,14.71,-2.29
+aarhus|456a,aarhus,aarhus,eg,1900.0,24.7,22.41,-2.29
+aarhus|120o,aarhus,aarhus,andet_løv,1985.0,21.6,19.32,-2.28
+aarhus|54d,aarhus,aarhus,andet_løv,1953.0,25.2,27.48,2.28
+aarhus|142f,aarhus,aarhus,andet_løv,1997.0,13.4,15.68,2.28
+aarhus|7c,aarhus,aarhus,bøg,1938.0,27.8,30.06,2.26
+aarhus|34l,aarhus,aarhus,bøg,1960.0,23.4,21.14,-2.26
+aarhus|234d,aarhus,aarhus,andet_løv,1950.0,23.5,25.76,2.26
+aarhus|80m,aarhus,aarhus,bøg,1982.0,23.1,25.35,2.25
+holstebro|Bur_kommuneplantage|2h,holstebro,Bur_kommuneplantage,fyr,2000.0,13.4,11.15,-2.25
+holstebro|Sahl kommuneplantage|5d,holstebro,Sahl kommuneplantage,gran,1986.0,10.0,12.24,2.24
+aarhus|630b,aarhus,aarhus,eg,2016.0,3.5,5.74,2.24
+holstebro|Krunderupskoven|1c,holstebro,Krunderupskoven,gran,1997.0,13.1,15.34,2.24
+aarhus|252c,aarhus,aarhus,bøg,1845.0,32.4,30.16,-2.24
+holstebro|Spillemands plantage|1o,holstebro,Spillemands plantage,eg,1950.0,14.0,16.23,2.23
+aarhus|134i,aarhus,aarhus,lærk,1932.0,29.3,27.07,-2.23
+holstebro|Tvis_kloster_moelle|3b,holstebro,Tvis_kloster_moelle,eg,2010.0,5.2,7.43,2.23
+aarhus|197i,aarhus,aarhus,bøg,1970.0,20.1,22.33,2.23
+holstebro|Tvis Nordre plantage|3m,holstebro,Tvis Nordre plantage,gran,2002.0,11.8,14.02,2.22
+aarhus|121a,aarhus,aarhus,bøg,1854.0,30.8,28.58,-2.22
+aarhus|92a,aarhus,aarhus,bøg,1859.0,31.0,28.79,-2.21
+aarhus|4c,aarhus,aarhus,andet_nål,1940.0,32.3,30.09,-2.21
+aarhus|198b,aarhus,aarhus,andet_løv,1941.0,23.9,26.11,2.21
+aarhus|45a,aarhus,aarhus,bøg,1825.0,25.1,27.31,2.21
+aarhus|475a,aarhus,aarhus,bøg,1920.0,28.3,26.09,-2.21
+aarhus|573m,aarhus,aarhus,eg,1990.0,13.9,16.11,2.21
+holstebro|Spillemands plantage|1d,holstebro,Spillemands plantage,lærk,1977.0,19.0,16.8,-2.2
+aarhus|181d,aarhus,aarhus,lærk,1982.0,26.6,28.8,2.2
+aarhus|433c,aarhus,aarhus,andet_løv,1960.0,23.0,25.2,2.2
+aarhus|81p,aarhus,aarhus,bøg,1934.0,26.9,29.1,2.2
+aarhus|91a,aarhus,aarhus,bøg,1854.0,27.5,29.7,2.2
+holstebro|Staby sparekasse|1a,holstebro,Staby sparekasse,bøg,1944.0,17.54,19.73,2.19
+aarhus|140n,aarhus,aarhus,andet_løv,1900.0,19.6,21.79,2.19
+aarhus|96i,aarhus,aarhus,bøg,1829.0,30.0,32.18,2.18
+aarhus|573k,aarhus,aarhus,lærk,1990.0,19.2,21.37,2.17
+aarhus|450i,aarhus,aarhus,gran,1961.0,27.6,25.44,-2.16
+aarhus|129d,aarhus,aarhus,bøg,1919.0,25.9,28.06,2.16
+aarhus|440b,aarhus,aarhus,andet_løv,1926.0,19.6,21.76,2.16
+aarhus|465g,aarhus,aarhus,andet_løv,1996.0,10.8,12.96,2.16
+aarhus|191b,aarhus,aarhus,bøg,1848.0,31.3,29.14,-2.16
+aarhus|251g,aarhus,aarhus,lærk,1925.0,31.0,33.16,2.16
+holstebro|Spillemands plantage|1a,holstebro,Spillemands plantage,lærk,1954.6,15.6,13.45,-2.15
+aarhus|71k,aarhus,aarhus,fyr,1920.0,23.5,25.65,2.15
+holstebro|Nørhede plantage|2f,holstebro,Nørhede plantage,eg,1983.0,9.0,11.15,2.15
+aarhus|550a,aarhus,aarhus,bøg,1993.0,15.7,17.85,2.15
+aarhus|550i,aarhus,aarhus,andet_løv,1994.0,16.6,14.45,-2.15
+holstebro|Raasted_plantage|4m,holstebro,Raasted_plantage,lærk,2008.0,10.6,8.45,-2.15
+holstebro|Sahl kommuneplantage|4d,holstebro,Sahl kommuneplantage,gran,1957.0,18.0,20.14,2.14
+holstebro|Tvis Nordre plantage|3n,holstebro,Tvis Nordre plantage,fyr,1995.0,17.0,14.86,-2.14
+holstebro|Raasted_plantage|2j,holstebro,Raasted_plantage,eg,1947.0,13.0,15.14,2.14
+aarhus|86h,aarhus,aarhus,bøg,1928.0,28.5,30.63,2.13
+aarhus|464j,aarhus,aarhus,fyr,1996.0,13.8,15.93,2.13
+aarhus|476a,aarhus,aarhus,bøg,1920.0,29.1,26.97,-2.13
+aarhus|573d,aarhus,aarhus,andet_løv,1990.0,19.8,17.67,-2.13
+holstebro|Ejsing plantage|2g,holstebro,Ejsing plantage,gran,1954.0,19.0,21.13,2.13
+aarhus|124b,aarhus,aarhus,andet_løv,1972.0,21.6,23.72,2.12
+aarhus|30a,aarhus,aarhus,bøg,1919.0,29.6,27.48,-2.12
+holstebro|Sevel kommuneplantage|2c,holstebro,Sevel kommuneplantage,lærk,1977.0,14.55,16.67,2.12
+holstebro|Oestre_plantage|3e,holstebro,Oestre_plantage,andet_løv,1983.0,14.0,16.11,2.11
+holstebro|Ulfborg-Vemb plantage|1e,holstebro,Ulfborg-Vemb plantage,eg,1910.0,13.6,15.71,2.11
+aarhus|570h,aarhus,aarhus,andet_løv,1994.0,16.4,14.29,-2.11
+aarhus|125i,aarhus,aarhus,eg,1966.0,23.5,25.61,2.11
+aarhus|500a,aarhus,aarhus,eg,1983.0,14.8,16.9,2.1
+aarhus|453q,aarhus,aarhus,andet_løv,1984.0,20.3,22.4,2.1
+aarhus|460d,aarhus,aarhus,fyr,1986.0,13.3,15.39,2.09
+holstebro|Raasted_plantage|1d,holstebro,Raasted_plantage,gran,1977.2,15.03,12.94,-2.09
+holstebro|Østerlund plantage|1a,holstebro,Østerlund plantage,gran,1965.0,17.0,19.08,2.08
+aarhus|181e,aarhus,aarhus,andet_nål,1960.0,30.1,32.18,2.08
+holstebro|Raasted_plantage|1i,holstebro,Raasted_plantage,lærk,1978.0,21.0,18.92,-2.08
+holstebro|Vilhelmsborgskoven|1h,holstebro,Vilhelmsborgskoven,fyr,1960.0,13.0,10.92,-2.08
+holstebro|Tvis Nordre plantage|2k,holstebro,Tvis Nordre plantage,gran,2000.0,11.4,9.32,-2.08
+holstebro|Den nordlige skovafrunding|1f,holstebro,Den nordlige skovafrunding,andet_løv,1997.0,8.5,10.57,2.07
+aarhus|99b,aarhus,aarhus,bøg,1829.0,31.9,29.83,-2.07
+holstebro|Bur_kommuneplantage|1c,holstebro,Bur_kommuneplantage,lærk,1985.0,15.4,13.33,-2.07
+aarhus|127n,aarhus,aarhus,bøg,1965.0,25.4,27.47,2.07
+aarhus|125c,aarhus,aarhus,andet_løv,1949.0,26.8,28.86,2.06
+aarhus|95c,aarhus,aarhus,andet_nål,1935.0,35.4,37.45,2.05
+aarhus|485c,aarhus,aarhus,andet_løv,1955.0,18.7,16.65,-2.05
+aarhus|172d,aarhus,aarhus,eg,1876.0,25.6,23.55,-2.05
+aarhus|87a,aarhus,aarhus,bøg,1912.0,29.4,31.45,2.05
+aarhus|130c,aarhus,aarhus,bøg,1916.0,29.6,31.64,2.04
+holstebro|Ulfborg-Vemb plantage|5b,holstebro,Ulfborg-Vemb plantage,gran,1965.0,12.4,14.44,2.04
+aarhus|464f,aarhus,aarhus,bøg,1996.0,11.1,13.13,2.03
+aarhus|27c,aarhus,aarhus,andet_løv,1956.0,24.4,26.43,2.03
+holstebro|Skov v. Bur skole|1b,holstebro,Skov v. Bur skole,gran,1985.0,16.0,13.97,-2.03
+aarhus|249a,aarhus,aarhus,bøg,1929.0,30.6,32.63,2.03
+holstebro|Bur_kommuneplantage|2b,holstebro,Bur_kommuneplantage,gran,1978.0,16.0,13.98,-2.02
+holstebro|Ejsing plantage|1e,holstebro,Ejsing plantage,fyr,1980.1,15.4,13.39,-2.01
+aarhus|256d,aarhus,aarhus,bøg,1930.0,29.7,31.71,2.01
+holstebro|Trandum_plantage|2f,holstebro,Trandum_plantage,gran,1985.0,16.0,18.01,2.01
+aarhus|69b,aarhus,aarhus,bøg,1909.0,28.4,26.39,-2.01
+aarhus|41l,aarhus,aarhus,eg,1949.0,25.1,27.11,2.01
+aarhus|551l,aarhus,aarhus,andet_løv,1994.0,16.6,14.6,-2.0
+aarhus|50a,aarhus,aarhus,bøg,1941.0,25.3,27.3,2.0
+aarhus|123k,aarhus,aarhus,eg,1956.0,23.0,25.0,2.0
+holstebro|Vestre plantage|5f,holstebro,Vestre plantage,gran,1949.0,19.0,17.0,-2.0
+aarhus|170b,aarhus,aarhus,eg,1896.0,25.2,23.2,-2.0
+aarhus|452a,aarhus,aarhus,bøg,1890.0,27.5,25.5,-2.0
+aarhus|219a,aarhus,aarhus,bøg,1908.0,29.3,31.3,2.0
+holstebro|Sahl kommuneplantage|5g,holstebro,Sahl kommuneplantage,lærk,1976.0,12.0,13.98,1.98
+aarhus|440d,aarhus,aarhus,andet_løv,1921.0,28.0,26.02,-1.98
+aarhus|630e,aarhus,aarhus,eg,2016.0,3.5,5.48,1.98
+aarhus|136a,aarhus,aarhus,bøg,1825.0,32.2,30.22,-1.98
+holstebro|Krunderupskoven|1b,holstebro,Krunderupskoven,fyr,1986.2,11.8,13.78,1.98
+aarhus|53b,aarhus,aarhus,bøg,1952.0,25.1,27.08,1.98
+holstebro|Bur_kommuneplantage|3b,holstebro,Bur_kommuneplantage,fyr,1998.0,5.0,6.98,1.98
+aarhus|561d,aarhus,aarhus,eg,2006.0,7.6,9.56,1.96
+aarhus|45d,aarhus,aarhus,bøg,1966.0,21.6,23.56,1.96
+holstebro|Tvis Nordre plantage|1c,holstebro,Tvis Nordre plantage,lærk,1988.0,17.0,15.04,-1.96
+aarhus|121d,aarhus,aarhus,bøg,1954.0,26.5,28.46,1.96
+holstebro|Sahl kommuneplantage|5c,holstebro,Sahl kommuneplantage,fyr,1949.0,16.27,18.22,1.95
+aarhus|7b,aarhus,aarhus,bøg,1862.0,30.8,28.85,-1.95
+aarhus|184b,aarhus,aarhus,andet_løv,1953.0,23.0,24.95,1.95
+holstebro|Tvis Nordre plantage|2b,holstebro,Tvis Nordre plantage,gran,1971.0,18.5,16.55,-1.95
+holstebro|Vestre plantage|2k,holstebro,Vestre plantage,fyr,2010.0,12.3,10.35,-1.95
+aarhus|133c,aarhus,aarhus,andet_løv,1947.0,27.1,29.04,1.94
+aarhus|249i,aarhus,aarhus,bøg,1895.0,31.2,33.14,1.94
+aarhus|89e,aarhus,aarhus,bøg,1950.0,27.0,28.94,1.94
+holstebro|Høstruphus plantage|1e,holstebro,Høstruphus plantage,fyr,1990.0,15.0,13.06,-1.94
+holstebro|Bur_kommuneplantage|2k,holstebro,Bur_kommuneplantage,fyr,1991.0,13.8,11.86,-1.94
+aarhus|138d,aarhus,aarhus,andet_løv,1929.0,28.6,30.54,1.94
+holstebro|Ulfborg-Vemb plantage|5i,holstebro,Ulfborg-Vemb plantage,gran,1964.0,7.8,9.74,1.94
+aarhus|56h,aarhus,aarhus,eg,1823.0,26.7,24.77,-1.93
+aarhus|251h,aarhus,aarhus,gran,1959.0,29.7,31.63,1.93
+holstebro|Ulfborg-Vemb plantage|4h,holstebro,Ulfborg-Vemb plantage,fyr,2006.0,7.9,5.97,-1.93
+holstebro|Oestre_plantage|1c,holstebro,Oestre_plantage,bøg,1914.0,16.0,17.92,1.92
+aarhus|248f,aarhus,aarhus,bøg,1929.0,27.8,29.72,1.92
+aarhus|256c,aarhus,aarhus,andet_løv,1963.0,26.7,28.61,1.91
+aarhus|133k,aarhus,aarhus,eg,1996.0,12.3,10.39,-1.91
+aarhus|52d,aarhus,aarhus,andet_løv,1936.0,27.2,29.11,1.91
+holstebro|Ejsing plantage|1g,holstebro,Ejsing plantage,eg,1980.0,11.1,13.01,1.91
+aarhus|550h,aarhus,aarhus,andet_løv,1994.0,16.6,14.7,-1.9
+aarhus|94f,aarhus,aarhus,andet_nål,1935.0,31.6,33.5,1.9
+aarhus|240e,aarhus,aarhus,andet_løv,1957.0,27.2,25.3,-1.9
+aarhus|450m,aarhus,aarhus,eg,1986.0,18.2,20.1,1.9
+aarhus|256g,aarhus,aarhus,andet_løv,1949.0,25.3,27.2,1.9
+aarhus|237r,aarhus,aarhus,andet_løv,1970.0,23.5,21.6,-1.9
+aarhus|258f,aarhus,aarhus,eg,1990.0,12.7,14.6,1.9
+aarhus|93c,aarhus,aarhus,gran,1937.0,24.9,26.79,1.89
+holstebro|Trandum_plantage|3f,holstebro,Trandum_plantage,gran,1988.0,16.0,17.89,1.89
+holstebro|Spillemands plantage|1i,holstebro,Spillemands plantage,andet_løv,1982.0,15.2,13.31,-1.89
+aarhus|83c,aarhus,aarhus,bøg,1900.0,22.6,24.48,1.88
+holstebro|Vestre plantage|3b,holstebro,Vestre plantage,gran,1987.0,15.0,13.13,-1.87
+aarhus|71e,aarhus,aarhus,eg,1900.0,30.0,28.13,-1.87
+holstebro|Raasted_plantage|2d,holstebro,Raasted_plantage,andet_nål,1950.1,15.87,17.73,1.86
+aarhus|96e,aarhus,aarhus,bøg,1970.0,25.5,27.36,1.86
+holstebro|Sevel kommuneplantage|1c,holstebro,Sevel kommuneplantage,fyr,1984.0,13.0,14.86,1.86
+holstebro|Ejsing plantage|1j,holstebro,Ejsing plantage,ædelgran,1969.9,17.9,16.04,-1.86
+holstebro|Sevel kommuneplantage|1d,holstebro,Sevel kommuneplantage,gran,1984.0,15.0,16.86,1.86
+holstebro|Ulfborg-Vemb plantage|4a,holstebro,Ulfborg-Vemb plantage,fyr,1930.0,8.4,10.25,1.85
+aarhus|120x,aarhus,aarhus,andet_løv,1995.0,18.8,16.95,-1.85
+aarhus|552c,aarhus,aarhus,andet_løv,1995.0,17.0,15.16,-1.84
+aarhus|476c,aarhus,aarhus,andet_løv,1945.0,26.3,24.46,-1.84
+holstebro|Sahl kommuneplantage|1c,holstebro,Sahl kommuneplantage,eg,1984.0,6.5,8.34,1.84
+aarhus|86d,aarhus,aarhus,bøg,1940.0,26.3,28.14,1.84
+aarhus|55b,aarhus,aarhus,bøg,1948.0,28.5,30.33,1.83
+holstebro|Sahl kommuneplantage|5a,holstebro,Sahl kommuneplantage,gran,1957.0,19.4,21.23,1.83
+aarhus|48d,aarhus,aarhus,bøg,1911.0,30.5,28.67,-1.83
+holstebro|P. Jensens plantage|1d,holstebro,P. Jensens plantage,andet_nål,2016.7,5.5,7.31,1.81
+holstebro|Raasted_plantage|7a,holstebro,Raasted_plantage,andet_nål,1980.0,15.0,13.2,-1.8
+aarhus|476f,aarhus,aarhus,bøg,1920.0,28.1,29.9,1.8
+aarhus|631a,aarhus,aarhus,bøg,2016.0,3.6,5.39,1.79
+aarhus|92f,aarhus,aarhus,lærk,1960.0,26.4,28.19,1.79
+aarhus|22d,aarhus,aarhus,eg,1872.0,26.9,25.11,-1.79
+holstebro|Vestre plantage|1f,holstebro,Vestre plantage,andet_løv,1983.0,14.0,15.79,1.79
+aarhus|455e,aarhus,aarhus,eg,1890.0,23.6,25.38,1.78
+aarhus|92e,aarhus,aarhus,bøg,1859.0,32.3,30.52,-1.78
+aarhus|6f,aarhus,aarhus,bøg,1966.0,30.0,31.78,1.78
+aarhus|502a,aarhus,aarhus,eg,1989.0,13.7,15.48,1.78
+holstebro|Stenrevlen|1c,holstebro,Stenrevlen,andet_løv,,16.0,17.77,1.77
+holstebro|Oestre_plantage|3l,holstebro,Oestre_plantage,bøg,1957.1,15.5,17.27,1.77
+aarhus|177f,aarhus,aarhus,andet_løv,1967.0,23.7,25.47,1.77
+aarhus|128c,aarhus,aarhus,bøg,1907.0,33.1,34.87,1.77
+aarhus|56b,aarhus,aarhus,bøg,1900.0,28.5,30.26,1.76
+aarhus|239e,aarhus,aarhus,andet_løv,1930.0,28.8,27.04,-1.76
+aarhus|182e,aarhus,aarhus,bøg,1900.0,24.1,25.84,1.74
+holstebro|Raasted_plantage|4i,holstebro,Raasted_plantage,andet_nål,1985.2,16.0,14.26,-1.74
+holstebro|Burlund plantage|1g,holstebro,Burlund plantage,lærk,2006.0,11.3,13.03,1.73
+aarhus|459c,aarhus,aarhus,fyr,1990.0,15.9,14.17,-1.73
+aarhus|125e,aarhus,aarhus,eg,1966.0,22.8,24.52,1.72
+holstebro|Sevel kommuneplantage|1e,holstebro,Sevel kommuneplantage,gran,1984.0,14.8,16.52,1.72
+holstebro|Tvis Nordre plantage|2a,holstebro,Tvis Nordre plantage,eg,1984.0,14.21,12.49,-1.72
+aarhus|150i,aarhus,aarhus,andet_løv,1967.0,23.3,21.58,-1.72
+aarhus|137b,aarhus,aarhus,andet_løv,1918.0,28.4,30.12,1.72
+holstebro|Raasted_plantage|5a,holstebro,Raasted_plantage,ædelgran,1945.0,22.8,21.08,-1.72
+aarhus|236f,aarhus,aarhus,andet_løv,1929.0,28.7,26.98,-1.72
+aarhus|92c,aarhus,aarhus,lærk,1960.0,27.3,29.01,1.71
+holstebro|Syrach Larsens plantage|1e,holstebro,Syrach Larsens plantage,andet_løv,1982.0,10.5,12.21,1.71
+holstebro|Spillemands plantage|1m,holstebro,Spillemands plantage,gran,1977.0,16.25,14.54,-1.71
+aarhus|120f,aarhus,aarhus,andet_løv,1935.0,26.6,28.3,1.7
+aarhus|52e,aarhus,aarhus,bøg,1850.0,29.0,27.3,-1.7
+aarhus|5c,aarhus,aarhus,bøg,1967.0,25.8,27.49,1.69
+aarhus|132d,aarhus,aarhus,bøg,1912.0,30.0,31.69,1.69
+aarhus|450e,aarhus,aarhus,gran,1958.0,24.8,26.48,1.68
+holstebro|Sahl kommuneplantage|3g,holstebro,Sahl kommuneplantage,eg,1974.0,10.0,11.68,1.68
+aarhus|70b,aarhus,aarhus,bøg,1860.0,26.4,28.08,1.68
+aarhus|630n,aarhus,aarhus,eg,2016.0,3.5,5.18,1.68
+aarhus|553k,aarhus,aarhus,eg,1994.0,13.7,15.37,1.67
+aarhus|504a,aarhus,aarhus,eg,1989.0,13.8,15.47,1.67
+aarhus|91h,aarhus,aarhus,fyr,1971.0,22.8,24.47,1.67
+aarhus|630h,aarhus,aarhus,eg,2016.0,3.5,5.16,1.66
+aarhus|134k,aarhus,aarhus,ædelgran,1952.0,27.9,26.24,-1.66
+aarhus|128g,aarhus,aarhus,lærk,1959.0,33.0,31.34,-1.66
+aarhus|101a,aarhus,aarhus,bøg,1824.0,29.6,27.94,-1.66
+aarhus|127k,aarhus,aarhus,andet_løv,1979.0,21.0,22.66,1.66
+aarhus|241d,aarhus,aarhus,andet_løv,1919.0,28.1,26.44,-1.66
+aarhus|177b,aarhus,aarhus,andet_løv,1967.0,23.1,24.76,1.66
+aarhus|453e,aarhus,aarhus,andet_løv,1950.0,29.6,27.94,-1.66
+aarhus|36d,aarhus,aarhus,andet_løv,1939.0,30.3,31.95,1.65
+aarhus|475d,aarhus,aarhus,bøg,1920.0,28.3,26.65,-1.65
+holstebro|P. Jensens plantage|1g,holstebro,P. Jensens plantage,eg,1985.0,15.04,16.68,1.64
+aarhus|247b,aarhus,aarhus,andet_løv,1940.0,23.8,22.16,-1.64
+aarhus|485f,aarhus,aarhus,eg,1933.0,20.1,18.46,-1.64
+aarhus|123d,aarhus,aarhus,bøg,1974.0,23.1,24.74,1.64
+aarhus|506c,aarhus,aarhus,eg,1989.0,14.9,16.53,1.63
+holstebro|Sevel kommuneplantage|2g,holstebro,Sevel kommuneplantage,fyr,1984.0,14.1,12.48,-1.62
+holstebro|Ryde plantage|2f,holstebro,Ryde plantage,ædelgran,1979.0,18.1,16.48,-1.62
+holstebro|Ryde plantage|2e,holstebro,Ryde plantage,lærk,1932.8,19.2,17.58,-1.62
+holstebro|Raasted_plantage|4l,holstebro,Raasted_plantage,lærk,2008.0,10.3,8.68,-1.62
+aarhus|256a,aarhus,aarhus,bøg,1875.0,27.3,28.91,1.61
+aarhus|130g,aarhus,aarhus,andet_løv,1942.0,31.3,29.69,-1.61
+aarhus|186a,aarhus,aarhus,bøg,1841.0,32.6,31.0,-1.6
+aarhus|133a,aarhus,aarhus,bøg,1828.0,31.9,30.3,-1.6
+aarhus|553f,aarhus,aarhus,andet_løv,1995.0,12.4,10.8,-1.6
+aarhus|120d,aarhus,aarhus,andet_løv,1909.0,21.9,23.5,1.6
+aarhus|65d,aarhus,aarhus,eg,1978.0,21.6,23.19,1.59
+aarhus|433k,aarhus,aarhus,andet_løv,1976.0,19.8,21.39,1.59
+aarhus|99g,aarhus,aarhus,bøg,1957.0,28.5,30.09,1.59
+aarhus|134g,aarhus,aarhus,bøg,1946.0,29.0,30.58,1.58
+aarhus|239a,aarhus,aarhus,andet_løv,1925.0,26.6,25.02,-1.58
+aarhus|550n,aarhus,aarhus,bøg,1993.0,15.7,17.28,1.58
+holstebro|Burlund plantage|1b,holstebro,Burlund plantage,ædelgran,1935.0,20.3,18.72,-1.58
+holstebro|Vestre plantage|2n,holstebro,Vestre plantage,fyr,2014.35,5.15,6.73,1.58
+aarhus|234c,aarhus,aarhus,bøg,1909.0,30.1,28.53,-1.57
+aarhus|476g,aarhus,aarhus,bøg,1936.0,25.7,24.13,-1.57
+aarhus|3f,aarhus,aarhus,bøg,1946.0,28.4,29.97,1.57
+aarhus|183b,aarhus,aarhus,bøg,1973.0,22.7,24.27,1.57
+aarhus|199h,aarhus,aarhus,bøg,1905.0,31.2,29.63,-1.57
+holstebro|Trandum_plantage|4a,holstebro,Trandum_plantage,bøg,1977.0,16.0,14.43,-1.57
+aarhus|122f,aarhus,aarhus,eg,1950.0,25.6,27.17,1.57
+aarhus|250e,aarhus,aarhus,bøg,1896.0,30.4,31.97,1.57
+aarhus|133f,aarhus,aarhus,bøg,1961.0,27.2,28.77,1.57
+aarhus|510c,aarhus,aarhus,eg,1885.0,25.1,23.54,-1.56
+holstebro|Tvis_kloster_moelle|1a,holstebro,Tvis_kloster_moelle,eg,1940.0,15.0,13.44,-1.56
+aarhus|80o,aarhus,aarhus,andet_løv,1973.0,24.7,26.25,1.55
+holstebro|Bur_kommuneplantage|2i,holstebro,Bur_kommuneplantage,lærk,2000.0,12.0,10.45,-1.55
+holstebro|Bur_kommuneplantage|3f,holstebro,Bur_kommuneplantage,fyr,1991.0,14.0,12.45,-1.55
+aarhus|241f,aarhus,aarhus,andet_løv,1970.0,20.9,19.35,-1.55
+holstebro|Ulfborg-Vemb plantage|1a,holstebro,Ulfborg-Vemb plantage,lærk,1970.0,19.2,17.65,-1.55
+holstebro|Vestre plantage|5l,holstebro,Vestre plantage,lærk,1963.0,19.4,17.86,-1.54
+aarhus|135m,aarhus,aarhus,andet_løv,1934.0,25.1,23.56,-1.54
+aarhus|234a,aarhus,aarhus,andet_løv,1920.0,22.9,24.44,1.54
+aarhus|197d,aarhus,aarhus,andet_løv,1962.0,24.4,22.87,-1.53
+aarhus|68d,aarhus,aarhus,bøg,1948.0,29.3,27.77,-1.53
+aarhus|134d,aarhus,aarhus,bøg,1920.0,29.5,27.97,-1.53
+aarhus|36e,aarhus,aarhus,bøg,1952.0,25.7,27.23,1.53
+holstebro|Trandum_plantage|3d,holstebro,Trandum_plantage,fyr,1985.0,15.9,14.37,-1.53
+holstebro|Skov v. NOMI|1i,holstebro,Skov v. NOMI,eg,1992.0,6.0,7.53,1.53
+aarhus|485b,aarhus,aarhus,andet_løv,1936.0,20.2,18.68,-1.52
+aarhus|461c,aarhus,aarhus,eg,2000.0,12.3,13.82,1.52
+holstebro|Vestre plantage|1p,holstebro,Vestre plantage,fyr,1940.0,9.87,11.39,1.52
+aarhus|258i,aarhus,aarhus,eg,1990.0,15.7,17.22,1.52
+aarhus|99d,aarhus,aarhus,eg,1909.0,28.9,27.39,-1.51
+holstebro|Oestre_plantage|1b,holstebro,Oestre_plantage,bøg,1963.0,15.0,16.51,1.51
+holstebro|Oestre_plantage|3n,holstebro,Oestre_plantage,andet_løv,1991.0,13.4,14.91,1.51
+aarhus|129s,aarhus,aarhus,bøg,1964.0,22.2,23.71,1.51
+holstebro|Raasted_plantage|7d,holstebro,Raasted_plantage,lærk,1980.0,17.64,16.13,-1.51
+aarhus|175a,aarhus,aarhus,bøg,1900.0,30.1,31.61,1.51
+aarhus|185a,aarhus,aarhus,bøg,1896.0,28.7,30.21,1.51
+aarhus|220e,aarhus,aarhus,bøg,1904.0,29.5,28.0,-1.5
+aarhus|240h,aarhus,aarhus,andet_løv,1951.0,27.7,26.2,-1.5
+aarhus|141a,aarhus,aarhus,bøg,1899.0,29.1,30.6,1.5
+aarhus|94g,aarhus,aarhus,ædelgran,1956.0,28.4,29.89,1.49
+holstebro|Ejsing plantage|2h,holstebro,Ejsing plantage,andet_nål,1954.0,20.0,21.49,1.49
+aarhus|135a,aarhus,aarhus,bøg,1918.0,29.5,30.99,1.49
+aarhus|520a,aarhus,aarhus,eg,1989.0,18.0,16.51,-1.49
+aarhus|68g,aarhus,aarhus,bøg,1957.0,28.2,26.72,-1.48
+aarhus|69c,aarhus,aarhus,andet_løv,1944.0,25.8,24.32,-1.48
+holstebro|Spillemands plantage|1n,holstebro,Spillemands plantage,bøg,2007.5,11.65,13.13,1.48
+aarhus|135h,aarhus,aarhus,bøg,1938.0,26.6,28.07,1.47
+holstebro|Ryde plantage|2h,holstebro,Ryde plantage,andet_nål,1979.0,20.9,22.36,1.46
+holstebro|P. Jensens plantage|1h,holstebro,P. Jensens plantage,lærk,1990.4,17.0,15.55,-1.45
+aarhus|241g,aarhus,aarhus,andet_løv,1985.0,20.8,19.36,-1.44
+aarhus|58b,aarhus,aarhus,eg,1909.0,25.7,27.14,1.44
+holstebro|Vestre plantage|4d,holstebro,Vestre plantage,bøg,1936.0,16.3,17.73,1.43
+holstebro|Raasted_plantage|5b1,holstebro,Raasted_plantage,lærk,1992.8,12.9,14.33,1.43
+aarhus|501b,aarhus,aarhus,ædelgran,1989.0,13.5,14.93,1.43
+holstebro|Tvis_kloster_moelle|2g,holstebro,Tvis_kloster_moelle,bøg,1900.0,16.0,17.43,1.43
+holstebro|Raasted_plantage|4f,holstebro,Raasted_plantage,gran,1980.0,13.8,15.22,1.42
+aarhus|66k,aarhus,aarhus,andet_nål,1925.0,33.3,31.88,-1.42
+aarhus|129l,aarhus,aarhus,andet_løv,1914.0,28.5,27.08,-1.42
+holstebro|Trandum_plantage|3k,holstebro,Trandum_plantage,gran,1984.0,16.0,17.42,1.42
+holstebro|Tvis Nordre plantage|2o,holstebro,Tvis Nordre plantage,andet_nål,1945.0,15.0,16.41,1.41
+holstebro|Ejsing plantage|1b,holstebro,Ejsing plantage,lærk,1983.0,16.7,15.29,-1.41
+aarhus|550b,aarhus,aarhus,eg,1993.0,14.7,16.1,1.4
+aarhus|120b,aarhus,aarhus,bøg,1854.0,27.0,25.6,-1.4
+aarhus|553m,aarhus,aarhus,eg,1994.0,13.7,15.1,1.4
+aarhus|453i,aarhus,aarhus,lærk,1958.0,31.4,30.01,-1.39
+holstebro|Ulfborg-Vemb plantage|7b,holstebro,Ulfborg-Vemb plantage,gran,1960.0,13.6,14.99,1.39
+aarhus|452d,aarhus,aarhus,andet_løv,1910.0,26.0,24.61,-1.39
+holstebro|Tvis_kloster_moelle|1c,holstebro,Tvis_kloster_moelle,eg,1985.0,17.9,16.51,-1.39
+holstebro|Sahl kommuneplantage|4e,holstebro,Sahl kommuneplantage,lærk,1955.0,15.0,16.38,1.38
+aarhus|652a,aarhus,aarhus,eg,2023.0,0.9,2.28,1.38
+aarhus|452g,aarhus,aarhus,bøg,1890.0,27.5,26.12,-1.38
+aarhus|240i,aarhus,aarhus,andet_løv,1945.0,23.7,25.08,1.38
+aarhus|434f,aarhus,aarhus,andet_løv,1968.0,22.9,24.28,1.38
+aarhus|572c,aarhus,aarhus,andet_løv,1991.0,9.6,10.98,1.38
+holstebro|Vestre plantage|1g,holstebro,Vestre plantage,gran,1939.1,20.0,21.37,1.37
+holstebro|Ulfborg-Vemb plantage|1b,holstebro,Ulfborg-Vemb plantage,ædelgran,1960.0,22.2,20.83,-1.37
+holstebro|Østerlund plantage|1b,holstebro,Østerlund plantage,gran,1981.0,15.75,17.12,1.37
+holstebro|Trandum_plantage|3i,holstebro,Trandum_plantage,gran,1984.0,16.2,17.56,1.36
+aarhus|191a,aarhus,aarhus,bøg,1867.0,30.4,29.04,-1.36
+holstebro|Tvis_kloster_moelle|4k,holstebro,Tvis_kloster_moelle,andet_løv,1954.0,16.1,17.46,1.36
+aarhus|197b,aarhus,aarhus,bøg,1948.0,25.8,27.15,1.35
+aarhus|9b,aarhus,aarhus,andet_løv,1966.0,26.7,25.35,-1.35
+aarhus|130w,aarhus,aarhus,bøg,1838.0,28.0,29.35,1.35
+holstebro|Trandum_plantage|1f,holstebro,Trandum_plantage,fyr,1979.0,16.4,17.74,1.34
+holstebro|Østerlund plantage|2b|1,holstebro,Østerlund plantage,gran,1977.6,15.9,17.24,1.34
+aarhus|128e,aarhus,aarhus,eg,1950.0,25.3,26.64,1.34
+aarhus|52l,aarhus,aarhus,eg,1850.0,26.2,27.54,1.34
+holstebro|Vestre plantage|1d,holstebro,Vestre plantage,eg,2006.0,7.0,8.34,1.34
+aarhus|245b,aarhus,aarhus,bøg,1927.0,28.4,27.07,-1.33
+holstebro|Ulfborg-Vemb plantage|7n,holstebro,Ulfborg-Vemb plantage,gran,1968.0,10.9,12.23,1.33
+holstebro|Bur_kommuneplantage|2f,holstebro,Bur_kommuneplantage,gran,1974.0,17.2,15.87,-1.33
+holstebro|Ryde plantage|4b,holstebro,Ryde plantage,gran,1926.5,18.85,17.52,-1.33
+holstebro|Oestre_plantage|2k,holstebro,Oestre_plantage,gran,1962.0,17.0,18.32,1.32
+aarhus|82a,aarhus,aarhus,bøg,1829.0,29.0,30.32,1.32
+holstebro|Tvis Nordre plantage|3g,holstebro,Tvis Nordre plantage,gran,1983.0,16.0,14.68,-1.32
+aarhus|133b,aarhus,aarhus,bøg,1941.0,27.2,28.52,1.32
+holstebro|Tvis_kloster_moelle|5c,holstebro,Tvis_kloster_moelle,eg,1954.0,12.3,13.61,1.31
+aarhus|127g,aarhus,aarhus,andet_løv,1946.0,26.1,27.41,1.31
+holstebro|Bur_kommuneplantage|3k,holstebro,Bur_kommuneplantage,eg,1994.0,10.75,12.06,1.31
+aarhus|150g,aarhus,aarhus,bøg,1908.0,28.9,27.6,-1.3
+aarhus|570m,aarhus,aarhus,andet_løv,1993.0,12.9,11.6,-1.3
+holstebro|Bur_kommuneplantage|1f,holstebro,Bur_kommuneplantage,gran,1985.0,14.0,12.7,-1.3
+holstebro|Vestre plantage|3f,holstebro,Vestre plantage,lærk,1987.0,9.75,8.45,-1.3
+aarhus|182h,aarhus,aarhus,gran,1979.0,22.3,23.6,1.3
+aarhus|132a,aarhus,aarhus,bøg,1826.0,31.6,30.3,-1.3
+aarhus|451a,aarhus,aarhus,bøg,1890.0,27.4,26.11,-1.29
+aarhus|243j,aarhus,aarhus,andet_løv,1960.0,25.7,26.99,1.29
+holstebro|Raasted_plantage|4n,holstebro,Raasted_plantage,fyr,2008.0,10.5,11.79,1.29
+aarhus|501h,aarhus,aarhus,andet_løv,1989.0,14.9,16.19,1.29
+aarhus|560a,aarhus,aarhus,andet_løv,2006.0,8.5,7.21,-1.29
+aarhus|465c,aarhus,aarhus,andet_løv,1996.0,10.8,12.08,1.28
+holstebro|Nørhede plantage|2b,holstebro,Nørhede plantage,gran,1983.0,13.0,11.72,-1.28
+aarhus|81b,aarhus,aarhus,ædelgran,1965.0,23.1,21.82,-1.28
+aarhus|50d,aarhus,aarhus,andet_løv,1932.0,27.5,26.23,-1.27
+aarhus|6c,aarhus,aarhus,andet_løv,1938.0,29.3,30.56,1.26
+aarhus|553a,aarhus,aarhus,eg,1994.0,13.7,14.96,1.26
+aarhus|128i,aarhus,aarhus,andet_løv,1942.0,24.3,25.56,1.26
+holstebro|Ulfborg-Vemb plantage|2o,holstebro,Ulfborg-Vemb plantage,gran,1979.0,18.8,20.06,1.26
+aarhus|464b,aarhus,aarhus,fyr,1996.0,13.8,15.05,1.25
+holstebro|Vestre plantage|5m,holstebro,Vestre plantage,lærk,1963.0,18.4,17.15,-1.25
+holstebro|Vestre plantage|3a,holstebro,Vestre plantage,eg,1991.1,8.3,9.55,1.25
+holstebro|Ulfborg-Vemb plantage|2e,holstebro,Ulfborg-Vemb plantage,gran,1986.0,17.0,15.75,-1.25
+holstebro|Østerlund plantage|2l,holstebro,Østerlund plantage,gran,1980.0,15.8,14.55,-1.25
+holstebro|Trandum_plantage|3g,holstebro,Trandum_plantage,gran,1988.0,16.0,17.24,1.24
+aarhus|236b,aarhus,aarhus,andet_løv,1953.0,24.7,25.94,1.24
+aarhus|433e,aarhus,aarhus,lærk,1954.0,28.8,27.56,-1.24
+aarhus|550m,aarhus,aarhus,bøg,1993.0,15.7,16.94,1.24
+aarhus|242e,aarhus,aarhus,andet_løv,1960.0,33.3,32.06,-1.24
+holstebro|Bur_kommuneplantage|3l,holstebro,Bur_kommuneplantage,eg,1975.0,10.0,8.76,-1.24
+aarhus|80k,aarhus,aarhus,andet_løv,1986.0,22.7,23.94,1.24
+aarhus|632b,aarhus,aarhus,eg,2016.0,3.5,4.73,1.23
+aarhus|183c,aarhus,aarhus,lærk,1982.0,24.5,25.73,1.23
+aarhus|199e,aarhus,aarhus,andet_løv,1946.0,26.2,27.43,1.23
+aarhus|140m,aarhus,aarhus,bøg,1970.0,24.3,25.53,1.23
+aarhus|194b,aarhus,aarhus,bøg,1900.0,22.3,23.52,1.22
+holstebro|Sahl kommuneplantage|2e,holstebro,Sahl kommuneplantage,fyr,1939.2,9.95,11.17,1.22
+holstebro|Trandum_plantage|2c,holstebro,Trandum_plantage,gran,1985.0,12.0,13.22,1.22
+holstebro|Ulfborg-Vemb plantage|1k,holstebro,Ulfborg-Vemb plantage,fyr,1984.0,13.0,11.78,-1.22
+aarhus|56g,aarhus,aarhus,eg,1927.0,24.2,25.42,1.22
+holstebro|Skov v. NOMI|1d,holstebro,Skov v. NOMI,andet_løv,1992.0,8.0,9.21,1.21
+aarhus|245i,aarhus,aarhus,bøg,1927.0,28.4,27.19,-1.21
+holstebro|Raasted_plantage|3l,holstebro,Raasted_plantage,ædelgran,1978.0,19.55,18.34,-1.21
+aarhus|144a,aarhus,aarhus,bøg,1899.0,30.7,29.49,-1.21
+aarhus|575a,aarhus,aarhus,eg,1991.0,14.1,15.31,1.21
+aarhus|634e,aarhus,aarhus,andet_løv,2016.0,4.9,6.11,1.21
+holstebro|Ulfborg-Vemb plantage|8a,holstebro,Ulfborg-Vemb plantage,fyr,1965.0,13.0,14.21,1.21
+aarhus|47b,aarhus,aarhus,andet_løv,1970.0,16.6,15.4,-1.2
+holstebro|Tvis Nordre plantage|3l,holstebro,Tvis Nordre plantage,ædelgran,1984.0,10.8,12.0,1.2
+holstebro|Tvis Nordre plantage|1d,holstebro,Tvis Nordre plantage,gran,1988.0,16.0,14.81,-1.19
+aarhus|240a,aarhus,aarhus,bøg,1909.0,30.9,29.71,-1.19
+aarhus|486b,aarhus,aarhus,andet_løv,1960.0,18.6,17.41,-1.19
+aarhus|81k,aarhus,aarhus,bøg,1962.0,26.0,27.19,1.19
+aarhus|244b,aarhus,aarhus,andet_løv,1949.0,26.5,27.69,1.19
+aarhus|124c,aarhus,aarhus,andet_løv,1936.0,25.6,24.41,-1.19
+holstebro|Krunderupskoven|1l,holstebro,Krunderupskoven,andet_løv,1960.0,15.0,16.19,1.19
+holstebro|Skov v. Bur skole|1f,holstebro,Skov v. Bur skole,bøg,1937.0,17.0,15.81,-1.19
+aarhus|91k,aarhus,aarhus,bøg,1967.0,26.4,25.22,-1.18
+holstebro|Tvis_kloster_moelle|1f,holstebro,Tvis_kloster_moelle,gran,1962.0,16.0,17.18,1.18
+holstebro|Ulfborg-Vemb plantage|8h,holstebro,Ulfborg-Vemb plantage,gran,1962.0,13.2,14.38,1.18
+holstebro|P. Jensens plantage|1a,holstebro,P. Jensens plantage,bøg,1996.0,10.3,9.12,-1.18
+aarhus|71h,aarhus,aarhus,gran,1944.0,27.3,28.47,1.17
+aarhus|420b,aarhus,aarhus,andet_løv,1936.0,27.2,28.37,1.17
+holstebro|Ryde plantage|2c|1,holstebro,Ryde plantage,gran,1982.0,18.0,19.17,1.17
+aarhus|575c,aarhus,aarhus,eg,1992.0,13.5,14.66,1.16
+holstebro|Tvis_kloster_moelle|3j,holstebro,Tvis_kloster_moelle,andet_løv,2010.0,8.5,7.34,-1.16
+holstebro|Ulfborg-Vemb plantage|5g,holstebro,Ulfborg-Vemb plantage,gran,1956.0,15.88,17.04,1.16
+aarhus|253h,aarhus,aarhus,andet_løv,1950.0,23.4,24.56,1.16
+holstebro|Ulfborg-Vemb plantage|2n,holstebro,Ulfborg-Vemb plantage,fyr,1986.0,14.0,12.85,-1.15
+holstebro|Ulfborg-Vemb plantage|4c,holstebro,Ulfborg-Vemb plantage,fyr,1954.0,12.56,11.42,-1.14
+aarhus|263a,aarhus,aarhus,eg,1960.0,20.4,21.54,1.14
+holstebro|Raasted_plantage|3h,holstebro,Raasted_plantage,andet_løv,1995.0,15.5,16.64,1.14
+holstebro|Ulfborg-Vemb plantage|3a,holstebro,Ulfborg-Vemb plantage,fyr,1954.0,11.1,12.23,1.13
+aarhus|243c,aarhus,aarhus,bøg,1929.0,28.5,27.37,-1.13
+holstebro|Raasted_plantage|1c,holstebro,Raasted_plantage,andet_nål,1969.8,16.12,14.99,-1.13
+aarhus|88b,aarhus,aarhus,bøg,1913.0,29.3,30.43,1.13
+aarhus|196c,aarhus,aarhus,andet_løv,1985.0,18.9,20.03,1.13
+aarhus|433d,aarhus,aarhus,bøg,1962.0,21.8,22.93,1.13
+holstebro|Ryde plantage|1a,holstebro,Ryde plantage,bøg,1920.0,20.4,21.53,1.13
+aarhus|255a,aarhus,aarhus,andet_løv,1980.0,24.1,25.23,1.13
+aarhus|31b,aarhus,aarhus,bøg,1951.0,28.9,30.03,1.13
+aarhus|631d,aarhus,aarhus,andet_løv,2016.0,4.9,3.78,-1.12
+aarhus|631b,aarhus,aarhus,andet_løv,2016.0,4.9,6.02,1.12
+aarhus|236c,aarhus,aarhus,bøg,1960.0,25.2,26.32,1.12
+aarhus|254f,aarhus,aarhus,eg,1940.0,26.7,25.58,-1.12
+holstebro|Nibsbjerg plantage|1f,holstebro,Nibsbjerg plantage,lærk,1986.0,17.0,15.89,-1.11
+holstebro|Nibsbjerg plantage|1h,holstebro,Nibsbjerg plantage,gran,1989.0,18.0,19.11,1.11
+holstebro|Vestre plantage|3c,holstebro,Vestre plantage,gran,1952.0,16.0,14.89,-1.11
+aarhus|125g,aarhus,aarhus,eg,1983.0,19.5,20.6,1.1
+holstebro|Tvis_kloster_moelle|4f,holstebro,Tvis_kloster_moelle,ædelgran,1977.2,14.4,15.5,1.1
+aarhus|574b,aarhus,aarhus,andet_løv,1991.0,13.1,14.2,1.1
+holstebro|Tvis_kloster_moelle|2d,holstebro,Tvis_kloster_moelle,gran,1953.0,16.0,17.09,1.09
+aarhus|555h,aarhus,aarhus,andet_løv,1995.0,13.4,12.31,-1.09
+holstebro|Bur_kommuneplantage|2d,holstebro,Bur_kommuneplantage,andet_løv,2005.5,7.5,8.59,1.09
+aarhus|140a,aarhus,aarhus,bøg,1844.0,26.8,27.89,1.09
+holstebro|Raasted_plantage|4a,holstebro,Raasted_plantage,andet_nål,1985.0,10.0,11.09,1.09
+holstebro|Ulfborg-Vemb plantage|2l,holstebro,Ulfborg-Vemb plantage,fyr,1955.0,12.5,13.58,1.08
+holstebro|Staby sparekasse|1b,holstebro,Staby sparekasse,bøg,1980.0,16.4,17.48,1.08
+holstebro|Ryde plantage|4e,holstebro,Ryde plantage,lærk,1982.0,18.7,17.63,-1.07
+aarhus|440i,aarhus,aarhus,andet_løv,1972.0,21.2,22.27,1.07
+aarhus|214d,aarhus,aarhus,andet_løv,1946.0,24.9,25.97,1.07
+holstebro|Raasted_plantage|8a,holstebro,Raasted_plantage,gran,1952.0,16.0,14.93,-1.07
+holstebro|Trandum_plantage|3h,holstebro,Trandum_plantage,eg,1977.0,12.75,11.68,-1.07
+holstebro|Sevel kommuneplantage|2i,holstebro,Sevel kommuneplantage,fyr,1984.0,12.0,13.06,1.06
+aarhus|124a,aarhus,aarhus,andet_løv,1929.0,24.1,23.04,-1.06
+holstebro|Tvis_kloster_moelle|2c,holstebro,Tvis_kloster_moelle,andet_løv,1957.8,13.75,12.69,-1.06
+aarhus|237f,aarhus,aarhus,andet_løv,1984.0,23.3,24.36,1.06
+aarhus|485h,aarhus,aarhus,andet_løv,1960.0,22.5,21.44,-1.06
+aarhus|142a,aarhus,aarhus,ædelgran,1990.0,15.2,14.14,-1.06
+holstebro|Vestre plantage|1q,holstebro,Vestre plantage,andet_nål,2013.0,4.7,5.76,1.06
+aarhus|41i,aarhus,aarhus,andet_løv,1952.0,25.4,26.45,1.05
+aarhus|631c,aarhus,aarhus,bøg,2016.0,3.6,4.65,1.05
+aarhus|8c,aarhus,aarhus,bøg,1969.0,29.1,30.14,1.04
+holstebro|Ryde plantage|1e,holstebro,Ryde plantage,gran,1982.0,20.0,18.96,-1.04
+aarhus|119d,aarhus,aarhus,andet_løv,1910.0,21.0,22.04,1.04
+holstebro|Tvis_kloster_moelle|3d,holstebro,Tvis_kloster_moelle,eg,1985.0,13.0,11.97,-1.03
+holstebro|Nibsbjerg plantage|3a,holstebro,Nibsbjerg plantage,eg,1957.0,16.78,15.75,-1.03
+holstebro|Raasted_plantage|7b,holstebro,Raasted_plantage,lærk,1980.0,16.6,15.57,-1.03
+holstebro|Raasted_plantage|4d,holstebro,Raasted_plantage,fyr,1945.0,17.8,16.77,-1.03
+aarhus|2b,aarhus,aarhus,andet_løv,1929.0,26.2,27.23,1.03
+aarhus|81a,aarhus,aarhus,bøg,1829.0,27.7,28.72,1.02
+aarhus|217c,aarhus,aarhus,andet_løv,1934.0,22.1,23.12,1.02
+aarhus|521a,aarhus,aarhus,eg,1989.0,18.0,16.98,-1.02
+holstebro|Ulfborg-Vemb plantage|3b,holstebro,Ulfborg-Vemb plantage,fyr,1925.0,8.4,7.38,-1.02
+holstebro|Sevel kommuneplantage|2b,holstebro,Sevel kommuneplantage,fyr,1984.0,14.4,15.41,1.01
+aarhus|574c,aarhus,aarhus,andet_løv,1991.0,14.0,15.01,1.01
+holstebro|Sahl kommuneplantage|2f,holstebro,Sahl kommuneplantage,gran,1978.0,12.4,11.39,-1.01
+aarhus|99c,aarhus,aarhus,bøg,1896.0,30.0,29.0,-1.0
+aarhus|178c,aarhus,aarhus,bøg,1946.0,26.3,27.3,1.0
+aarhus|186b,aarhus,aarhus,bøg,1911.0,28.3,29.3,1.0
+aarhus|450a,aarhus,aarhus,bøg,1890.0,27.1,26.1,-1.0
+aarhus|87d,aarhus,aarhus,eg,1978.0,21.6,22.6,1.0

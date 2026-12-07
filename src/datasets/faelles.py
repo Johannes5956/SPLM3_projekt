@@ -18,11 +18,28 @@ TARGETS = ["vedmasse_m3ha", "hoejde_m", "diameter_cm"]
 ART_KOLONNER = [f"art_{g}" for g in ARTSGRUPPER]
 
 
-def labels(split, kraev_kolonne, targets):
-    """Rækker i split, der har filen i kraev_kolonne og mindst ét target."""
+HOEJDE_KOLONNE = {"p90": "p90", "p95": "p95", "tophoejde": "tophoejde"}   # mål -> kolonnenavn fra s09
+
+
+def labels(split, kraev_kolonne, targets, maks_hoejde_afvig_m=None, hoejde_maal="tophoejde"):
+    """Rækker i split, der har filen i kraev_kolonne og mindst ét target.
+
+    maks_hoejde_afvig_m: udelad litra, hvor |LiDAR-højde - tabelhøjde| >= grænsen, med LiDAR-højden
+    efter hoejde_maal (p90, p95 eller tophoejde; kolonnen hoejde_afvig_<mål>_m fra s09).
+    None = ingen udeladelse. Tom afvigelse udelades ikke.
+    """
     lab = gpd.read_file(paths.LABELS, layer="labels")
     d = lab[(lab["split"] == split) & (lab[kraev_kolonne].fillna("") != "")]
     d = d[d[targets].notna().any(axis=1)]
+    if maks_hoejde_afvig_m is not None:
+        if hoejde_maal not in HOEJDE_KOLONNE:
+            raise ValueError(f"hoejde_maal skal være en af {list(HOEJDE_KOLONNE)}, ikke {hoejde_maal!r}")
+        kol = f"hoejde_afvig_{HOEJDE_KOLONNE[hoejde_maal]}_m"
+        if kol not in d.columns:
+            raise SystemExit(f"labels.gpkg mangler {kol}. Kør src/pipeline/s09_hoejdetjek.py.")
+        ud = d[kol].abs() >= maks_hoejde_afvig_m
+        print(f"{split}: {int(ud.sum())} litra udeladt (|{hoejde_maal} - tabelhøjde| >= {maks_hoejde_afvig_m} m)")
+        d = d[~ud]
     return d.reset_index(drop=True)
 
 

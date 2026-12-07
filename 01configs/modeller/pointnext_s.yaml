@@ -12,6 +12,8 @@ data:
   min_punkter: 1024         # små litra får mindst så mange (ellers er der < 4 punkter i sidste lag)
   features: [xyz]           # kun koordinater; x til modellen bliver [1, z / z_skala_m]
   z_skala_m: 40             # højde deles med 40 m som feature (som DPCR-AGB)
+  maks_hoejde_afvig_m: 10   # udelad litra med |LiDAR-højde - tabelhøjde| >= 10 m (fra s09) i train, val og test. null = alle
+  hoejde_maal: p90          # LiDAR-højden til afvigelsen: p90, p95 eller tophoejde (se k01 --maks-afvig 10)
 
 model:
   NAME: BaseCls

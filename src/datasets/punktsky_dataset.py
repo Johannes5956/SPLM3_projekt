@@ -23,6 +23,9 @@ Features (vælges i features-listen, "xyz" er altid med):
     baand        R, G, B, NIR + alle kombinationer fra 01configs/baandkombinationer.csv,
                  hver divideret med sin "skala"; vindue fra valgt_vindue.json (s05)
 
+maks_hoejde_afvig_m: udelad litra med |LiDAR-højde - tabelhøjde| >= grænsen (s09). None = alle.
+hoejde_maal: hvilken LiDAR-højde afvigelsen måles med: p90, p95 eller tophoejde.
+
 Train: punkter vælges og augmenteres efter augment_plan.csv (samme hver gang).
 Val/test: punkter vælges med et fast seed pr. litra, ingen augmentering.
 """
@@ -38,11 +41,12 @@ from src.datasets import faelles
 
 class PunktskyDataset(Dataset):
     def __init__(self, split, n_punkter=4096, features=("xyz",), targets=faelles.TARGETS,
-                 taethed_pr_m2=None, min_punkter=1024):
+                 taethed_pr_m2=None, min_punkter=1024, maks_hoejde_afvig_m=None,
+                 hoejde_maal="tophoejde"):
         self.split, self.n, self.targets = split, n_punkter, list(targets)
         self.taethed, self.min_punkter = taethed_pr_m2, min_punkter
         self.features = [f for f in features if f != "xyz"]
-        self.rows = faelles.labels(split, "punktsky", self.targets)
+        self.rows = faelles.labels(split, "punktsky", self.targets, maks_hoejde_afvig_m, hoejde_maal)
         self.plan = faelles.Plan() if split == "train" else None
         self.jitter = self.plan.cfg["punktsky"].get("jitter_m", 0) if self.plan else 0
         self.epoke = 0

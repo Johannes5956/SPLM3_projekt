@@ -4,6 +4,7 @@ Kør fra projektmappen:
     python src/trainers/train_pointnext.py                     # 01configs/modeller/pointnext_s.yaml
     python src/trainers/train_pointnext.py --config 01configs/modeller/andet.yaml
     python src/trainers/train_pointnext.py --hurtig            # 2 epoker på få litra + tidsestimat for fuld kørsel
+    python src/trainers/train_pointnext.py --epoker 2          # 2 epoker på alle data: måler den reelle tid
 
 Ctrl+C stopper træningen pænt: modellen gemmes, og val og test evalueres med bedste.pt.
 En gemt kørsel kan evalueres igen med src/trainers/evaluer_pointnext.py.
@@ -147,6 +148,8 @@ def main():
     ap.add_argument("--config", default=str(paths.MODELLER / "pointnext_s.yaml"))
     ap.add_argument("--hurtig", action="store_true",
                     help="2 epoker på 48 tilfældige litra: tjek opsætningen og estimér tiden for en fuld kørsel")
+    ap.add_argument("--epoker", type=int,
+                    help="kør dette antal epoker på alle data i stedet for configens (fx 2 for at måle tiden)")
     args = ap.parse_args()
 
     if not torch.cuda.is_available():
@@ -158,12 +161,13 @@ def main():
     if len(d.targets) != 1 or cfg.model.cls_args.num_classes != 1:
         raise ValueError("Opsætningen er til ét target (num_classes: 1).")
     seed_alt(t.seed)
-    epoker = 2 if args.hurtig else int(t.epoker)
+    epoker = 2 if args.hurtig else (args.epoker or int(t.epoker))
     val_hver = 1 if args.hurtig else int(t.get("val_hver", 1))
     amp = bool(t.get("amp", False))
 
     # ---- data
-    kw = dict(features=d.features, targets=d.targets, taethed_pr_m2=d.taethed_pr_m2, min_punkter=d.min_punkter)
+    kw = dict(features=d.features, targets=d.targets, taethed_pr_m2=d.taethed_pr_m2, min_punkter=d.min_punkter,
+              maks_hoejde_afvig_m=d.get("maks_hoejde_afvig_m"), hoejde_maal=d.get("hoejde_maal", "tophoejde"))
     train_ds, val_ds, test_ds = (PunktskyDataset(s, **kw) for s in ("train", "val", "test"))
     mid = float(train_ds.rows[d.targets[0]].mean())
     spr = float(train_ds.rows[d.targets[0]].std())
@@ -187,7 +191,8 @@ def main():
     loss_fn = LOSSES[t.loss]
 
     # ---- output
-    navn = datetime.now().strftime("%Y%m%d_%H%M") + ("_hurtig" if args.hurtig else "")
+    navn = datetime.now().strftime("%Y%m%d_%H%M") + ("_hurtig" if args.hurtig else
+                                                     f"_{epoker}ep" if args.epoker else "")
     ud = paths.RESULTS / cfg.navn / navn
     ud.mkdir(parents=True, exist_ok=True)
     shutil.copy(args.config, ud / "config.yaml")
@@ -260,6 +265,12 @@ def main():
         timer = ep * (pr_tr * alle_tr + pr_va * alle_va / vh) / 3600
         print(f"\nEstimat for fuld kørsel ({ep} epoker, val hver {vh}.): ca. {timer:.1f} timer "
               f"(ca. {pr_tr * alle_tr / 60:.1f} min træning pr. epoke, {pr_va * alle_va / 60:.1f} min pr. val)")
+
+    if args.epoker and not stoppet:                    # målt tid på alle data, sidste epoke
+        ep, vh = int(t.epoker), int(t.get("val_hver", 1))
+        timer = (ep * t_train + ep / vh * t_val) / 3600
+        print(f"\nMålt: {t_train / 60:.1f} min træning pr. epoke, {t_val / 60:.1f} min pr. val. "
+              f"Fuld kørsel ({ep} epoker, val hver {vh}.): ca. {timer:.1f} timer")
 
     # ---- evaluering. Efter Ctrl+C er DataLoader-arbejderne stoppet, så der læses uden arbejdere.
     if stoppet:

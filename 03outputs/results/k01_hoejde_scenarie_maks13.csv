@@ -1,0 +1,4 @@
+maal,udeladt,udeladt_aarhus,udeladt_holstebro,udeladt_train,udeladt_val,udeladt_test,beholdt,r,bias_m,rmse_m
+p90,85,85,0,71,9,5,1777,0.854,0.204,3.989
+p95,106,103,3,91,10,5,1756,0.857,1.312,4.145
+tophoejde,90,90,0,77,8,5,1772,0.841,1.164,4.322

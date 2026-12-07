@@ -55,7 +55,8 @@ def main():
     cfg = load_cfg(mappe / "config.yaml")
     d, t = cfg.data, cfg.traening
 
-    kw = dict(features=d.features, targets=d.targets, taethed_pr_m2=d.taethed_pr_m2, min_punkter=d.min_punkter)
+    kw = dict(features=d.features, targets=d.targets, taethed_pr_m2=d.taethed_pr_m2, min_punkter=d.min_punkter,
+              maks_hoejde_afvig_m=d.get("maks_hoejde_afvig_m"), hoejde_maal=d.get("hoejde_maal", "tophoejde"))
     val_ds, test_ds = PunktskyDataset("val", **kw), PunktskyDataset("test", **kw)
     lad = dict(collate_fn=saml, num_workers=int(t.workers), pin_memory=True)
     val_dl = DataLoader(val_ds, batch_size=int(t.batch), sampler=EpokeSampler(range(len(val_ds)), False, 0), **lad)
