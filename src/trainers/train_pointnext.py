@@ -6,7 +6,14 @@ Kør fra projektmappen:
     python src/trainers/train_pointnext.py --hurtig            # 2 epoker på få litra + tidsestimat for fuld kørsel
     python src/trainers/train_pointnext.py --epoker 2          # 2 epoker på alle data: måler den reelle tid
 
+Lange kørsler i bidder (samme script):
+    python src/trainers/train_pointnext.py --timer 8                             # pause efter ca. 8 timer
+    python src/trainers/train_pointnext.py --fortsaet <kørselsmappe> --timer 8   # fortsæt, hvor den slap
+Efter hver epoke gemmes genoptag.pt (model, optimizer, schedule, log, tilfældighed). --fortsaet
+bruger kørslens egen config.yaml, så ændringer i 01configs ikke blander sig midt i en kørsel.
+
 Ctrl+C stopper træningen pænt: modellen gemmes, og val og test evalueres med bedste.pt.
+Kørslen kan også fortsættes bagefter med --fortsaet (fra sidste hele epoke).
 En gemt kørsel kan evalueres igen med src/trainers/evaluer_pointnext.py.
 
 Opsætning (alt står i configen):
@@ -20,6 +27,7 @@ Skriver til 03outputs/results/<navn>/<dato_tid>/:
     log.csv              én række pr. epoke
     bedste.pt            model fra epoken med lavest val-RMSE
     seneste.pt           model efter sidste epoke
+    genoptag.pt          alt til at fortsætte kørslen (opdateres efter hver epoke)
     forudsigelser.csv    val og test med bedste model: id, kommune, split, sand, forudsagt
     metrikker.csv        R², RMSE, rRMSE, MAPE, bias pr. split og kommune
 """
@@ -150,7 +158,19 @@ def main():
                     help="2 epoker på 48 tilfældige litra: tjek opsætningen og estimér tiden for en fuld kørsel")
     ap.add_argument("--epoker", type=int,
                     help="kør dette antal epoker på alle data i stedet for configens (fx 2 for at måle tiden)")
+    ap.add_argument("--timer", type=float,
+                    help="hold pause efter den epoke, hvor der er gået så mange timer (kan fortsættes)")
+    ap.add_argument("--fortsaet", help="kørselsmappe med genoptag.pt: fortsæt den kørsel")
     args = ap.parse_args()
+    start_tid = time.time()
+    ck_gen = None
+    if args.fortsaet:
+        mappe = Path(args.fortsaet)
+        if not (mappe / "genoptag.pt").exists():
+            raise SystemExit(f"Findes ikke: {mappe / 'genoptag.pt'}")
+        args.config = str(mappe / "config.yaml")            # kørslens egen config
+        ck_gen = torch.load(mappe / "genoptag.pt", map_location="cpu", weights_only=False)
+        args.hurtig, args.epoker = ck_gen["hurtig"], ck_gen["epoker_arg"]
 
     if not torch.cuda.is_available():
         raise SystemExit("Kræver en GPU med CUDA (OpenPoints opretter tensorer direkte på GPU'en).")
@@ -192,11 +212,14 @@ def main():
     loss_fn = LOSSES[t.loss]
 
     # ---- output
-    navn = datetime.now().strftime("%Y%m%d_%H%M") + ("_hurtig" if args.hurtig else
-                                                     f"_{epoker}ep" if args.epoker else "")
-    ud = paths.RESULTS / cfg.navn / navn
-    ud.mkdir(parents=True, exist_ok=True)
-    shutil.copy(args.config, ud / "config.yaml")
+    if ck_gen is not None:
+        ud = Path(args.fortsaet)
+    else:
+        navn = datetime.now().strftime("%Y%m%d_%H%M") + ("_hurtig" if args.hurtig else
+                                                         f"_{epoker}ep" if args.epoker else "")
+        ud = paths.RESULTS / cfg.navn / navn
+        ud.mkdir(parents=True, exist_ok=True)
+        shutil.copy(args.config, ud / "config.yaml")
     print(f"{cfg.navn}: {sum(p.numel() for p in model.parameters()):,} parametre, "
           f"ops={model.backend}, amp={amp}, train/val/test = {len(tr)}/{len(va)}/{len(te)} litra, "
           f"target {d.targets[0]}: middel {mid:.1f}, spredning {spr:.1f}")
@@ -206,9 +229,28 @@ def main():
         torch.save({"model": model.state_dict(), "epoke": epoke, "mid": mid, "spr": spr,
                     "config": str(args.config)}, ud / fil)
 
-    log, bedste, stoppet, e = [], np.inf, False, -1
+    def gem_genoptag(epoke):
+        torch.save({"model": model.state_dict(), "opt": opt.state_dict(), "sched": sched.state_dict(),
+                    "epoke": epoke, "epoker": epoker, "bedste": bedste, "log": log, "mid": mid, "spr": spr,
+                    "hurtig": args.hurtig, "epoker_arg": args.epoker,
+                    "rng": {"torch": torch.get_rng_state(), "cuda": torch.cuda.get_rng_state_all(),
+                            "numpy": np.random.get_state(), "random": random.getstate()}},
+                   ud / "genoptag.tmp")
+        (ud / "genoptag.tmp").replace(ud / "genoptag.pt")       # aldrig en halvt skrevet fil
+
+    log, bedste, stoppet, pause, e, start_e = [], np.inf, False, False, -1, 0
+    if ck_gen is not None:
+        model.load_state_dict(ck_gen["model"])
+        opt.load_state_dict(ck_gen["opt"])
+        sched.load_state_dict(ck_gen["sched"])
+        log, bedste, start_e, e = ck_gen["log"], ck_gen["bedste"], ck_gen["epoke"] + 1, ck_gen["epoke"]
+        torch.set_rng_state(ck_gen["rng"]["torch"])
+        torch.cuda.set_rng_state_all(ck_gen["rng"]["cuda"])
+        np.random.set_state(ck_gen["rng"]["numpy"])
+        random.setstate(ck_gen["rng"]["random"])
+        print(f"Fortsætter efter epoke {ck_gen['epoke']} af {epoker} (bedste val-RMSE indtil nu: {bedste:.1f})")
     try:
-        for e in range(epoker):
+        for e in range(start_e, epoker):
             t0 = time.time()
             torch.cuda.reset_peak_memory_stats()
             train_s.set_epoke(e)
@@ -252,10 +294,18 @@ def main():
             val_txt = f"val RMSE {mv['rmse']:6.1f}  R² {mv['r2']:5.3f}  bias {mv['bias']:+6.1f}" if t_val else "val -"
             print(f"epoke {e:3d}  loss {tab / max(n, 1):.4f}  {val_txt}  train {t_train:4.0f} s "
                   f"(heraf data {t_data:3.0f} s)  val {t_val:3.0f} s  GPU {gb:4.1f} GB" + ("  *" if ny_bedste else ""))
+            gem_genoptag(e)
+            if args.timer and e < epoker - 1 and time.time() - start_tid >= args.timer * 3600:
+                pause = True
+                break
     except KeyboardInterrupt:
         stoppet = True
         print(f"\nStoppet med Ctrl+C under epoke {e}. Gemmer og evaluerer ...")
     gem("seneste.pt", e)
+    if pause:
+        print(f"\nPause efter epoke {e} af {epoker} ({(time.time() - start_tid) / 3600:.1f} timer). Fortsæt med:")
+        print(f"    python src/trainers/train_pointnext.py --fortsaet {ud} --timer {args.timer:g}")
+        return
 
     if args.hurtig and not stoppet:                    # estimat ud fra antal punkter (tiden følger punkterne)
         pkt = lambda ds, ix: sum(ds.antal(ds.rows.iloc[i]) for i in ix)  # noqa: E731
