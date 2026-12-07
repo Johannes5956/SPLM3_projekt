@@ -167,7 +167,8 @@ def main():
 
     # ---- data
     kw = dict(features=d.features, targets=d.targets, taethed_pr_m2=d.taethed_pr_m2, min_punkter=d.min_punkter,
-              maks_hoejde_afvig_m=d.get("maks_hoejde_afvig_m"), hoejde_maal=d.get("hoejde_maal", "tophoejde"))
+              maks_hoejde_afvig_m=d.get("maks_hoejde_afvig_m"), hoejde_maal=d.get("hoejde_maal", "tophoejde"),
+              intensitet_skala=d.get("intensitet_skala", 65535.0))
     train_ds, val_ds, test_ds = (PunktskyDataset(s, **kw) for s in ("train", "val", "test"))
     mid = float(train_ds.rows[d.targets[0]].mean())
     spr = float(train_ds.rows[d.targets[0]].std())

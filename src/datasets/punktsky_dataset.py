@@ -17,7 +17,7 @@ Returnerer pr. litra:
     id       bevoksning_id
 
 Features (vælges i features-listen, "xyz" er altid med):
-    intensitet   LiDAR-intensitet / 65535
+    intensitet   LiDAR-intensitet / intensitet_skala (standard 65535; configen bruger 5000)
     retur        return_number / number_of_returns
     rgb          punktskyens egen farve / 255
     baand        R, G, B, NIR + alle kombinationer fra 01configs/baandkombinationer.csv,
@@ -42,10 +42,11 @@ from src.datasets import faelles
 class PunktskyDataset(Dataset):
     def __init__(self, split, n_punkter=4096, features=("xyz",), targets=faelles.TARGETS,
                  taethed_pr_m2=None, min_punkter=1024, maks_hoejde_afvig_m=None,
-                 hoejde_maal="tophoejde"):
+                 hoejde_maal="tophoejde", intensitet_skala=65535.0):
         self.split, self.n, self.targets = split, n_punkter, list(targets)
         self.taethed, self.min_punkter = taethed_pr_m2, min_punkter
         self.features = [f for f in features if f != "xyz"]
+        self.intensitet_skala = float(intensitet_skala)
         self.rows = faelles.labels(split, "punktsky", self.targets, maks_hoejde_afvig_m, hoejde_maal)
         self.plan = faelles.Plan() if split == "train" else None
         self.jitter = self.plan.cfg["punktsky"].get("jitter_m", 0) if self.plan else 0
@@ -72,7 +73,7 @@ class PunktskyDataset(Dataset):
             d = np.load(paths.DATASET / row.punktsky)
         for f in self.features:
             if f == "intensitet":
-                cols.append(d["intensity"][idx, None] / 65535.0)
+                cols.append(d["intensity"][idx, None] / self.intensitet_skala)
             elif f == "retur":
                 cols.append((d["return_number"][idx] / np.maximum(d["number_of_returns"][idx], 1))[:, None])
             elif f == "rgb":

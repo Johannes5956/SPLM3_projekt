@@ -10,10 +10,11 @@ data:
   targets: [vedmasse_m3ha]
   taethed_pr_m2: 4.0        # ÆNDRET: samme punkttæthed i alle litra (antal = tæthed x areal). 8 -> radius 1.4
   min_punkter: 1024         # små litra får mindst så mange (ellers er der < 4 punkter i sidste lag)
-  features: [xyz]           # kun koordinater; x til modellen bliver [1, z / z_skala_m]
+  features: [xyz, intensitet, retur]   # ÆNDRET: x til modellen = [1, z / z_skala_m, intensitet, returnummer]
   z_skala_m: 40             # højde deles med 40 m som feature (som DPCR-AGB)
+  intensitet_skala: 5000    # intensitet deles med dette (99 %-fraktil er ca. 4300), så den ligger ca. 0-1
   maks_hoejde_afvig_m: 10   # udelad litra med |LiDAR-højde - tabelhøjde| >= 10 m (fra s09) i train, val og test. null = alle
-  hoejde_maal: p90          # LiDAR-højden til afvigelsen: p90, p95 eller tophoejde (se k01 --maks-afvig 10)
+  hoejde_maal: p90          # LiDAR-højden til afvigelsen: p90, p95 eller tophoejde (se k01 --maks-afvig 10) p90 virker bedst.
 
 model:
   NAME: BaseCls
@@ -22,14 +23,14 @@ model:
     blocks: [1, 1, 1, 1, 1, 1]
     strides: [1, 4, 4, 4, 4, 1]
     width: 32
-    in_channels: 2          # ÆNDRET: [1, z]  (standard: 4 = xyz + højde)
+    in_channels: 4          # [1, z, intensitet, retur] (PointNeXt-standard: 4 = xyz + højde). Skal = 2 + antal features
     sa_layers: 2
     sa_use_res: True
     radius: 2.0             # ÆNDRET: i meter. Ca. 15-35 naboer i alle lag ved 4 punkter/m² (radius ~ 4/sqrt(tæthed))
     radius_scaling: 2       # radius x2 pr. nedsampling (2, 4, 8, 16 m); tætheden /4, så antal naboer er stabilt
     nsample: 32
     expansion: 4
-    sampler: random         # ÆNDRET: standard er fps. Sæt fps, hvis CUDA-kernerne er kompileret
+    sampler: fps         # ÆNDRET: standard er fps. Sæt fps, hvis CUDA-kernerne er kompileret (var ændret til random)
     aggr_args:
       feature_type: dp_fj
       reduction: max
@@ -53,7 +54,7 @@ model:
 
 traening:
   seed: 0
-  epoker: 96                # multiplum af 8 (augmentation: én variant pr. epoke). Juster efter --hurtig-estimatet
+  epoker: 160                # multiplum af 8 (augmentation: én variant pr. epoke). Juster efter --hurtig-estimatet (160 epoker = 1,5-2 døgn på 1 GPU, fundet ved 8*20 for data er ganget med 8)
   val_hver: 8               # val hver 8. epoke (og altid sidste)
   amp: true                 # bfloat16 mixed precision: hurtigere og mindre GPU-hukommelse
   batch: 16
