@@ -30,7 +30,7 @@ model:
     radius_scaling: 2       # radius x2 pr. nedsampling (2, 4, 8, 16 m); tætheden /4, så antal naboer er stabilt
     nsample: 32
     expansion: 4
-    sampler: fps         # ÆNDRET: standard er fps. Sæt fps, hvis CUDA-kernerne er kompileret (var ændret til random)
+    sampler: random         # ÆNDRET: standard er fps. Sæt fps, hvis CUDA-kernerne er kompileret (random er hurtigere, men kan give lidt dårligere resultater) (fps = farthest point sampling)
     aggr_args:
       feature_type: dp_fj
       reduction: max
@@ -54,7 +54,7 @@ model:
 
 traening:
   seed: 0
-  epoker: 160                # multiplum af 8 (augmentation: én variant pr. epoke). Juster efter --hurtig-estimatet (160 epoker = 1,5-2 døgn på 1 GPU, fundet ved 8*20 for data er ganget med 8)
+  epoker: 80                # multiplum af 8 (augmentation: én variant pr. epoke). Juster efter --hurtig-estimatet (160 epoker = 1,5-2 døgn på 1 GPU, fundet ved 8*20 for data er ganget med 8)
   val_hver: 8               # val hver 8. epoke (og altid sidste)
   amp: true                 # bfloat16 mixed precision: hurtigere og mindre GPU-hukommelse
   batch: 16
